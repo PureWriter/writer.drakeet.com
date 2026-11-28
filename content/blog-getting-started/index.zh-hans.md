@@ -2,7 +2,7 @@
 title: 纯纯写作使用教程：十分钟上手 - 纯纯写作
 description: 纯纯写作使用教程，写给刚装上纯纯写作的人：按第一次打开之后的使用顺序，介绍书、卷与文章，快捷输入栏、版面调整、Markdown、历史记录、云备份、同步与导出在 Android 版、iOS 版与桌面版中的入口。
 date: 2026-11-13
-lastmod: 2026-11-13
+lastmod: 2026-11-28
 url: blog/getting-started/
 jsonld: article
 ---
@@ -53,7 +53,7 @@ jsonld: article
 
 - **Android 版**：在官网首页的[下载区](/zh-hans/#download-android)下载，或从 Google Play 安装。核心功能免费，部分功能需要纯纯写作 Pro。
 - **iOS 版**：在 [App Store](https://apps.apple.com/app/id6803257195) 下载，需要 iOS 26 或 iPadOS 26 及以上版本。下载后可以免费试用 7 天，期间全部功能可用；试用结束后，需要订阅或购买永久会员才能继续编辑和新建文章。介绍见 [iOS 版页面](/zh-hans/ios/)。
-- **桌面版**：在[纯纯写作桌面版](/zh-hans/desktop/)页面下载，目前免费使用。
+- **桌面版**：在[纯纯写作桌面版](/zh-hans/desktop/)页面下载，本身免费；与手机云同步需要在手机端开通纯纯写作 Pro。
 
 ## 书、卷与文章 {#books}
 
@@ -136,7 +136,7 @@ jsonld: article
 
 ### 纯纯写作有电脑版吗？
 
-有。纯纯写作桌面版适用于 Windows 与 macOS，目前免费使用，在[纯纯写作桌面版](/zh-hans/desktop/)页面下载，通过网盘与手机同步。
+有。纯纯写作桌面版适用于 Windows 与 macOS，本身免费，在[纯纯写作桌面版](/zh-hans/desktop/)页面下载；通过网盘与手机同步需要在手机端开通纯纯写作 Pro。
 
 ### 纯纯写作有 iOS 版（苹果版）吗？
 

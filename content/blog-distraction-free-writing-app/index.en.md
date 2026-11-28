@@ -2,7 +2,7 @@
 title: "What is a distraction-free writing app? How to choose one - Pure Writer"
 description: "A distraction-free writing app keeps everything but your text out of the way. What to check in a writing app on Android, iPhone, iPad or a computer, how to test each point, and what Pure Writer does and doesn’t do."
 date: 2026-11-13
-lastmod: 2026-11-13
+lastmod: 2026-11-28
 url: blog/distraction-free-writing-app/
 jsonld: article
 ---
@@ -138,7 +138,7 @@ A writing app designed to keep everything except your text out of the way: a scr
 
 ### Is there a distraction-free writing app for Android?
 
-Yes, many, and no single one is best for everyone. Try a few on your own phone: check for hidden bars, autosave and version history, offline writing and a quick start. Pure Writer for Android is one option; its editor, History, backups and cloud sync are free with no ads, while some features, such as preview and export, need Pure Writer Pro.
+Yes, many, and no single one is best for everyone. Try a few on your own phone: check for hidden bars, autosave and version history, offline writing and a quick start. Pure Writer for Android is one option; its editor, History, backups and cloud sync (except with Pure Writer Desktop) are free with no ads, while some features, such as preview and export, need Pure Writer Pro.
 
 ### Is there a distraction-free writing app for iPhone and iPad?
 

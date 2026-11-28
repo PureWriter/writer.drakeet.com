@@ -2,7 +2,7 @@
 title: How to sync writing between your phone and computer - Pure Writer
 description: "To write on your phone and continue on your computer, use an online editor, a cloud drive folder or a writing app that syncs. How they compare, how to avoid overwrites, and how to set it up in Pure Writer."
 date: 2026-11-13
-lastmod: 2026-11-13
+lastmod: 2026-11-28
 url: blog/sync-writing-between-phone-and-computer/
 jsonld: article
 ---
@@ -18,7 +18,7 @@ jsonld: article
   关于纯纯写作的事实与界面名称取自英文使用手册：「How does Pure Writer Desktop sync with my phone?」
   「Does Pure Writer sync automatically?」「Does sync happen in real time?」「Are backups merged automatically when I use
   several devices?」「How do I make sure I’m editing the latest version across devices?」「Why am I asked to update Pure Writer
-  on my other devices?」「Pure Writer Desktop won’t sync with my phone」「About cloud backup」「Which cloud services can I back up to?」
+  on my other devices?」「Pure Writer Desktop won’t sync with my phone」「Is Pure Writer Desktop free?」「About cloud backup」「Which cloud services can I back up to?」
   「How do I set up cloud backup?」。
   维护：手册改了上述各节的说法（同步时机、冲突的处理、手动同步的入口、支持的网盘、版本要求、排查顺序）或界面名称，这里跟着改。
 -->
@@ -62,7 +62,7 @@ So alongside sync, you need a backup that sync doesn’t change, such as backup 
 
 ## Syncing between phone and computer with Pure Writer
 
-Pure Writer for Android, iOS and desktop (Windows and macOS) syncs through your own cloud drive: connect each device to the same account of the same cloud drive and turn on cloud sync. All three apps support OneDrive, Dropbox and AliyunDrive. You don’t need a Pure Writer account, and your devices don’t need to be on the same Wi-Fi network or online at the same time.
+Pure Writer for Android, iOS and desktop (Windows and macOS) syncs through your own cloud drive: connect each device to the same account of the same cloud drive and turn on cloud sync. All three apps support OneDrive, Dropbox and AliyunDrive. You don’t need a Pure Writer account, and your devices don’t need to be on the same Wi-Fi network or online at the same time. Pure Writer Desktop itself is free; syncing it with your phone requires Pure Writer Pro on your phone (see [Is Pure Writer Desktop free?](/en/manual/#is-pure-writer-desktop-free) in the user manual).
 
 - **Desktop**: Click the cloud icon in the top-right corner of the window to open the “Backup and sync” window, click “Sign in to OneDrive”, “Sign in to Dropbox”, or “Sign in to AliyunDrive”, allow access in your browser, then return to Pure Writer and click “Continue”. Then check “Cloud sync”. The first time you turn it on, keep Pure Writer open until it shows “First sync complete”.
 - **Android**: In “Settings › Backup & cloud sync”, set “Cloud connection type” to the same cloud drive, sign in to the same account, then check “Cloud sync”.

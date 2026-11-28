@@ -2,7 +2,7 @@
 title: 純純寫作使用教學：十分鐘上手 - 純純寫作
 description: 純純寫作使用教學，寫給剛裝好純純寫作的人：依第一次開啟之後的使用順序，介紹書、卷與文章，以及快捷輸入欄、版面調整、Markdown、歷史記錄、雲端備份、同步與匯出在 Android 版、iOS 版與桌面版中的入口。
 date: 2026-11-13
-lastmod: 2026-11-13
+lastmod: 2026-11-28
 url: blog/getting-started/
 jsonld: article
 ---
@@ -16,7 +16,7 @@ jsonld: article
   - 下载：繁体首页的 Android 下载只有 Google Play，这里照写；
   - 去掉「中国大陆的用户推荐使用阿里云盘」，三家云端硬碟并列；
   - 常见问题「要註冊帳號嗎」不提支付宝，按繁体手册「在一個平台購買的會員，可以在其他平台使用嗎？」与「桌面版收費嗎？」改写
-    （Google Play 的购买由 Google 帐号管理，App Store 的购买由 Apple 帐号管理，桌面版目前免费、不需要登入纯纯写作帐号）；
+    （Google Play 的购买由 Google 帐号管理，App Store 的购买由 Apple 帐号管理，桌面版本身免费、与手机云同步所需的 Pro 在手机上开通、不需要登入纯纯写作帐号）；
     繁体手册不引导读者注册或登入纯纯写作帐号，这里同样不写登入的步骤；
   - Markdown 简明教程只有简体中文，链接时注明（簡體中文），另链到繁体手册的「純純寫作 Markdown 使用指南」。
   界面名称逐项照繁体手册（各端写法不同时分别写）：Android「建立新文章」（另见 Android values-zh-rTW 的 createNew）、
@@ -60,7 +60,7 @@ jsonld: article
 
 - **Android 版**：從 Google Play 安裝，連結見官網首頁的[下載](/zh-hant/#download-android-zh-hant)一節。核心功能免費，部分功能需要純純寫作 Pro。
 - **iOS 版**：在 [App Store](https://apps.apple.com/app/id6803257195) 下載，需要 iOS 26 或 iPadOS 26 以上版本。下載後可以免費試用 7 天，期間所有功能都可使用；試用結束後，需要訂閱或購買永久會員才能繼續編輯和新增文章。介紹見 [iOS 版頁面](/zh-hant/ios/)。
-- **桌面版**：在[純純寫作桌面版](/zh-hant/desktop/)頁面下載，目前免費使用。
+- **桌面版**：在[純純寫作桌面版](/zh-hant/desktop/)頁面下載，本身免費；與手機雲端同步需要在手機上開通純純寫作 Pro。
 
 ## 書、卷與文章 {#books}
 
@@ -139,11 +139,11 @@ jsonld: article
 
 ### 純純寫作需要註冊帳號嗎？
 
-寫作不需要註冊純純寫作帳號。會員方面，透過 Google Play 購買的由您的 Google 帳號管理，透過 App Store 購買的由您的 Apple 帳號管理；桌面版目前免費，也不需要登入純純寫作帳號。雲端備份與雲端同步使用的是您自己的雲端硬碟帳號，與純純寫作帳號無關。
+寫作不需要註冊純純寫作帳號。會員方面，透過 Google Play 購買的由您的 Google 帳號管理，透過 App Store 購買的由您的 Apple 帳號管理；桌面版本身免費，與手機雲端同步所需的純純寫作 Pro 在手機上開通即可，也不需要登入純純寫作帳號。雲端備份與雲端同步使用的是您自己的雲端硬碟帳號，與純純寫作帳號無關。
 
 ### 純純寫作有電腦版嗎？
 
-有。純純寫作桌面版適用於 Windows 與 macOS，目前免費使用，在[純純寫作桌面版](/zh-hant/desktop/)頁面下載，透過雲端硬碟與手機同步。
+有。純純寫作桌面版適用於 Windows 與 macOS，本身免費，在[純純寫作桌面版](/zh-hant/desktop/)頁面下載；透過雲端硬碟與手機同步需要在手機上開通純純寫作 Pro。
 
 ### 純純寫作有 iPhone、iPad 版嗎？
 

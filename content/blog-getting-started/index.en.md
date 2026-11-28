@@ -2,7 +2,7 @@
 title: "How to use Pure Writer: a ten-minute tutorial - Pure Writer"
 description: "A Pure Writer tutorial for new users: books and documents, the shortcut bar, layout, Markdown, History, cloud backup, sync and export, with where to find each on Android, iOS and desktop."
 date: 2026-11-13
-lastmod: 2026-11-13
+lastmod: 2026-11-28
 url: blog/getting-started/
 jsonld: article
 ---
@@ -57,7 +57,7 @@ Pure Writer is available for Android, iPhone and iPad, and desktop (Windows and 
 
 - **Android**: Install it from [Google Play](https://play.google.com/store/apps/details?id=com.drakeet.purewriter). The core features are free; some features require Pure Writer Pro.
 - **iPhone and iPad**: Download it from the [App Store](https://apps.apple.com/app/id6803257195). It requires iOS 26 or iPadOS 26 or later. You can try every feature free for 7 days. After the trial, you need a subscription or a lifetime membership to keep editing and creating documents, but you can still read, export and back up your existing documents. See [Pure Writer for iOS](/en/ios/).
-- **Desktop**: Download it from the [Pure Writer Desktop](/en/desktop/) page. It’s free for now.
+- **Desktop**: Download it from the [Pure Writer Desktop](/en/desktop/) page. It’s free on its own; syncing it with your phone requires Pure Writer Pro on your phone.
 
 ## Books, folders and documents {#books}
 
@@ -140,7 +140,7 @@ No, you don’t need an account to write. Purchases made through Google Play or 
 
 ### Is there a desktop version of Pure Writer?
 
-Yes. Pure Writer Desktop for Windows and macOS is free for now and syncs with your phone through a cloud drive. Download it from the [Pure Writer Desktop](/en/desktop/) page.
+Yes. Pure Writer Desktop for Windows and macOS is free on its own. With Pure Writer Pro on your phone, the two sync through a cloud drive. Download it from the [Pure Writer Desktop](/en/desktop/) page.
 
 ### Is Pure Writer available for iPhone and iPad?
 

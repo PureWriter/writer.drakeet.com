@@ -1,7 +1,7 @@
 ---
 title: Pure Writer User Manual
 description: This manual introduces the features of Pure Writer for Android, iOS, and desktop (Windows and macOS), and helps you troubleshoot and solve problems you run into in everyday use.
-lastmod: 2026-11-07
+lastmod: 2026-11-28
 ---
 
 <!--
@@ -519,7 +519,7 @@ These settings gather options that relatively few people need, or that the devel
 
 Only Fine-tuning on Android requires payment. The features in it were never meant to be offered; they were built with extra time and effort at the strong request of some users, much like features made to order for a small group. That’s why changing Fine-tuning settings on Android requires Pure Writer Pro (apart from a few items such as “Show dot for current document”).
 
-The core features of Pure Writer for Android are free, including basic writing and editing, History, automatic backups and the other protections against losing your writing, and cloud backup and cloud sync. Pure Writer for iOS doesn’t divide its features into free and premium tiers, and Advanced Options aren’t charged separately; Pure Writer Desktop is free for now. For how paying works on each app, see [Can I use Pure Writer without buying Pro?](#is-there-a-huge-feature-loss-without-pure-writer-pro)
+The core features of Pure Writer for Android are free, including basic writing and editing, History, automatic backups and the other protections against losing your writing, and cloud backup and cloud sync (except cloud sync with Pure Writer Desktop). Pure Writer for iOS doesn’t divide its features into free and premium tiers, and Advanced Options aren’t charged separately; Pure Writer Desktop itself is free, and syncing it with your phone requires Pure Writer Pro. For how paying works on each app, see [Can I use Pure Writer without buying Pro?](#is-there-a-huge-feature-loss-without-pure-writer-pro)
 
 ### Colors look wrongly inverted (Android) {#the-interface-gets-abnormally-color-inverted}
 
@@ -545,9 +545,9 @@ Pure Writer for iOS doesn’t divide its features into free and premium tiers, s
 
 It depends on the app:
 
-- **Android**: Yes. Pure Writer for Android has free features and Pure Writer Pro. The editor, History, automatic backups, cloud backup, cloud sync, and more are free to use, with no ads; preview and export, custom paper backgrounds and fonts, and some other features belong to Pro.
+- **Android**: Yes. Pure Writer for Android has free features and Pure Writer Pro. The editor, History, automatic backups, cloud backup, cloud sync (except with Pure Writer Desktop), and more are free to use, with no ads; preview and export, custom paper backgrounds and fonts, and some other features belong to Pro.
 - **iOS**: Pure Writer for iOS doesn’t have separate free and premium tiers. After you download it, you can try every feature free for 7 days. After the trial, you need a subscription or a lifetime membership to keep editing and creating documents, but you can still read, export, and back up your existing documents.
-- **Desktop**: Free for now, including cloud sync and cloud backup.
+- **Desktop**: Free on its own; syncing with your phone requires Pure Writer Pro on your phone. See [Is Pure Writer Desktop free?](#is-pure-writer-desktop-free)
 
 ### Why do my custom paper backgrounds stay in the list? (Android) {#how-does-this-app-keep-my-custom-wallpapers}
 
@@ -664,7 +664,7 @@ Purchases on each platform are separate:
 
 - **Google Play**: Managed by your Google account. On another Android device, sign in with the same Google account and install Pure Writer from Google Play to keep using it. It can’t be transferred to iOS.
 - **App Store**: Managed by your Apple Account. On an iPhone or iPad signed in with the same Apple Account, tap “Restore Purchases” on the Pro page to use it. It can’t be transferred to other platforms.
-- **Desktop**: Free for now; no membership is needed.
+- **Desktop**: Free on its own; syncing with your phone requires Pure Writer Pro on your phone. See [Is Pure Writer Desktop free?](#is-pure-writer-desktop-free)
 
 ### Google Play payment won’t start when I try to buy (Android)
 
@@ -1277,11 +1277,15 @@ Please download and update Pure Writer Desktop only from our website, so you don
 
 ### Is Pure Writer Desktop free?
 
-Pure Writer Desktop is free for now, including cloud sync and cloud backup, and it doesn’t need a Pure Writer account.
+Pure Writer Desktop itself is free. It doesn’t need a Pure Writer account, and cloud backup is free too.
+
+Cloud sync between Pure Writer Desktop and your phone is part of Pure Writer Pro. Once you have Pro on your phone, Pure Writer Desktop confirms it automatically, with no payment or sign-in on your computer. If your phone doesn’t have Pro yet, Pure Writer Desktop first gives you 7 days of normal use. After that, while its cloud sync is on, you can’t edit or create documents in Pure Writer Desktop, but you can still read, export, and back up what you have, and cloud sync keeps running.
+
+If you only write on your computer and don’t sync with a phone, you can turn off cloud sync in Pure Writer Desktop and keep using it for free. Cloud sync between phones isn’t affected.
 
 ### How does Pure Writer Desktop sync with my phone? {#connect-to-desktop}
 
-Pure Writer Desktop syncs with your phone through a cloud drive: connect your computer and your phone to the same account of the same cloud drive and turn on cloud sync on both, and they sync with each other. You don’t need a Pure Writer account, and your phone and computer don’t need to be online at the same time or on the same Wi-Fi network. Pure Writer Desktop supports OneDrive, Dropbox, and AliyunDrive.
+Pure Writer Desktop syncs with your phone through a cloud drive: connect your computer and your phone to the same account of the same cloud drive and turn on cloud sync on both, and they sync with each other. You don’t need a Pure Writer account, and your phone and computer don’t need to be online at the same time or on the same Wi-Fi network. Pure Writer Desktop supports OneDrive, Dropbox, and AliyunDrive. Syncing with your phone requires Pure Writer Pro on your phone; see [Is Pure Writer Desktop free?](#is-pure-writer-desktop-free).
 
 - **On your computer**: Click the cloud icon in the top-right corner of the window to open the “Backup and sync” window, click “Sign in to OneDrive”, “Sign in to Dropbox”, or “Sign in to AliyunDrive”, and sign in and allow access in your browser as prompted. Then check “Cloud sync”, read the explanation, and confirm. The first time you turn it on, keep Pure Writer open until it shows “First sync complete”.
 - **Android**: In “Settings › Backup & cloud sync”, set “Cloud connection type” to the same cloud drive, sign in to the same account, then turn on “Cloud sync”.

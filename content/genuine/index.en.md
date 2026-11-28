@@ -1,7 +1,7 @@
 ---
 title: Looking for a Pure Writer Mod APK? Please Use the Genuine App
 description: Pure Writer mod APKs and cracked copies come from unknown sources and may contain malware. The core features of Pure Writer for Android are free. Download it from official sources.
-lastmod: 2026-11-13
+lastmod: 2026-11-28
 ---
 
 <!--
@@ -22,9 +22,9 @@ Mod APKs and cracked copies come from unknown sources. They can carry malware th
 
 ## The core features are free
 
-There’s no need to take that risk. The core features of Pure Writer for Android are free to use, with no ads: the editor, History, automatic backups, cloud backup, cloud sync, and more. Preview and export, custom paper backgrounds and fonts, and some other features belong to Pure Writer Pro.
+There’s no need to take that risk. The core features of Pure Writer for Android are free to use, with no ads: the editor, History, automatic backups, cloud backup, cloud sync (except with Pure Writer Desktop), and more. Preview and export, custom paper backgrounds and fonts, and some other features belong to Pure Writer Pro.
 
-Pure Writer for iOS can be tried free for 7 days with every feature, and Pure Writer Desktop is free for now. For details, see [Can I use Pure Writer without buying Pro?](/en/manual/#is-there-a-huge-feature-loss-without-pure-writer-pro) in the user manual.
+Pure Writer for iOS can be tried free for 7 days with every feature, and Pure Writer Desktop itself is free, while syncing it with your phone requires Pure Writer Pro. For details, see [Can I use Pure Writer without buying Pro?](/en/manual/#is-there-a-huge-feature-loss-without-pure-writer-pro) in the user manual.
 
 ## Official downloads
 
@@ -50,4 +50,4 @@ We recommend installing Pure Writer for Android from Google Play. APK files repo
 
 ### Is Pure Writer for Android free?
 
-Yes. The editor, History, automatic backups, cloud backup, cloud sync, and more are free to use, with no ads. Pure Writer Pro adds features such as preview and export, and custom paper backgrounds and fonts.
+Yes. The editor, History, automatic backups, cloud backup, cloud sync (except with Pure Writer Desktop), and more are free to use, with no ads. Pure Writer Pro adds features such as preview and export, and custom paper backgrounds and fonts.
