@@ -1,7 +1,7 @@
 ---
 title: Desktop Privacy Policy
-description: Pure Writer desktop does not collect your private information. This policy covers the error logs, usage statistics and device information it reports, the folder it creates, cloud backups and cloud drive accounts, Aliyun Drive, update checks, Fanhuaji conversion, and how to contact us.
-lastmod: 2026-11-08
+description: Pure Writer desktop does not collect your private information. This policy covers the error logs, usage statistics and device information it reports, the folder it creates, cloud backups and cloud drive accounts, Aliyun Drive, membership status, update checks, Fanhuaji conversion, and how to contact us.
+lastmod: 2026-11-28
 url: desktop/privacy/
 ---
 
@@ -18,6 +18,9 @@ url: desktop/privacy/
     阿里同步索引的请求另用独立的客户端，只带阿里用户 ID 与签名，不带这些请求头，也不带阿里的令牌。
   - 「Checking for Updates」里服务器记下的字段，对应服务端 RawJsonResource 的 updateDesktopDeviceRecord（按设备标识每次检查更新时更新一条）。
   - 局域网同步在增量发布开着时不启动，不会向服务器发布本机的局域网地址与连接口令，所以本页没写；服务端关掉增量发布开关之前，要先把这件事补进来。
+  另新增「Membership Status」一节（读同步数据里的会员状态标记，确认与手机云同步的权益），更新日期随之改动，id 按标题写。
+  「makes no network requests of its own」指桌面版不为确认权益另发请求：标记来自一轮云同步本来就会读到的同步数据
+  （用阿里云盘时，就是上一节所说、存在我们服务器上的同步索引）。
   2026-11-08 末尾的署名由 Drakeet, Inc. 改为 Drakeet Co., Ltd.（全站的署名：简体中文写苏州小白迷雾科技有限公司，其余语言写 Drakeet Co., Ltd.），更新日期随之改动。
   末尾三个日期在旧页里各占一行（Typora 导出的段落保留换行），这里用行尾的反斜杠写成换行，保持同样的显示。
   结构按全站写法统一（docs/content.md 第八节）：标题 h1、章节 h2、小节 h3；正文与锚点不变。
@@ -63,6 +66,10 @@ Aliyun Drive's authorization goes through our server. After you sign in and auth
 
 With Aliyun Drive, cloud sync keeps its sync index on our server instead of in your Aliyun Drive. The sync index records backup file names, device names, document IDs and sync times, but not the content of your documents, and is identified by your Aliyun Drive user ID. Requests about the sync index, including the check Pure Writer desktop makes before clearing old backups from your Aliyun Drive, carry your Aliyun Drive user ID and backup file names, but not your access token.
 
+## Membership Status {#membership-status}
+
+When cloud sync is on, Pure Writer desktop reads the membership status markers in your sync data to confirm your benefits. It makes no network requests of its own for this, and the result is stored only on your computer.
+
 ## Checking for Updates {#checking-for-updates}
 
 Pure Writer desktop checks our server for updates when it starts and from time to time while it's running. Besides the device information described above, the request includes the installed version and whether GitHub can be reached from your computer: when it starts, Pure Writer desktop tries connecting to a few GitHub addresses to find out, and those requests carry no information about you. Our server uses this to choose a suitable update and download source, and keeps a record for each device identifier with your computer's name, the operating system and its version, the processor architecture, the app version, when the device first and last checked for updates, and how many times it has checked. When a new version is available, Pure Writer desktop downloads it from our servers and starts using it the next time you open it.
@@ -81,6 +88,6 @@ If you have any questions about this policy, or encounter any problems and sugge
 
 <p class="meta">Published Date: Dec 11, 2024<br>
 Effective Date: Dec 11, 2024<br>
-Update Date: Nov 8, 2026</p>
+Update Date: Nov 28, 2026</p>
 
 <p class="company">Drakeet Co., Ltd.</p>

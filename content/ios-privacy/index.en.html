@@ -1,7 +1,7 @@
 ---
 title: Pure Writer for iOS Privacy Policy
 description: This policy explains what information the App handles, why, who it is shared with, how long it is kept, and how you can manage it.
-lastmod: 2026-11-05
+lastmod: 2026-11-28
 url: ios/privacy/
 iosBanner: true
 ---
@@ -12,10 +12,12 @@ iosBanner: true
   五种语言各有一份 index.<语言>.html：修改正文时五种语言须同步修改，并与 App 的实际行为及 App Store 中的
   「App 隐私」信息保持一致，同时更新各语言的更新日期与 front matter 的 lastmod。日期写这一版上线生效的那天
   （提交后延至随别的部署上线时，以上线那天为准）；只为对齐用词、改正错字一类的编辑性更正，不改日期。
+  2.5「Membership status sync」虽然也讲网盘里的标记，仍放在第 2 节而不是第 3 节：它会向我们的服务器发送内容，
+  第 2 节末条的访问日志也要覆盖这一请求。
 -->
 
 <h1>Pure Writer for iOS Privacy Policy</h1>
-<p class="meta">Last updated: November 5, 2026 · Effective: November 5, 2026</p>
+<p class="meta">Last updated: November 28, 2026 · Effective: November 28, 2026</p>
 
 <p>Pure Writer for iOS (the “App”, for iPhone and iPad) is developed and operated by Drakeet Co., Ltd. (“we” or “us”). This policy explains what information the App handles, why, who it is shared with, how long it is kept, and how you can manage it.</p>
 
@@ -47,7 +49,10 @@ iosBanner: true
 <p>If you connect AliyunDrive, your authorization credentials pass through our server to complete authorization. Our server does not store them.</p>
 <p>Once connected, to coordinate sync across your devices and to avoid cleaning up backups that your other devices still use, the App sends your AliyunDrive user ID and the relevant backup file names to our server. If you turn on Cloud Sync, our server stores your AliyunDrive user ID and sync records (including backup file names and the folders that contain them, device models, and sync times; folder names are randomly generated identifiers). These do not include your writing or your AliyunDrive sign-in credentials.</p>
 
-<h3>2.5 Server access logs</h3>
+<h3>2.5 Membership status sync</h3>
+<p>If you turn on Cloud Sync and connect Dropbox, OneDrive, or AliyunDrive, your membership status is synced across your devices so that Pure Writer Desktop can confirm your benefits. The membership status marker is stored with your sync data in your own cloud drive; with AliyunDrive, it is stored on our server along with the sync records described above. When this device has Pure Writer Pro, the App sends our server a one-way hash computed from your cloud drive account identifier to obtain a time-limited token. This request contains none of your purchase records or writing, and our server does not store the hash.</p>
+
+<h3>2.6 Server access logs</h3>
 <p>Like most online services, our servers keep access logs, such as IP addresses and access times, when handling the requests above. These logs are used only to keep the service running and secure.</p>
 
 <h2>3. Content sent directly to third-party services at your choice</h2>

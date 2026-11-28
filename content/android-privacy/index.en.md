@@ -1,7 +1,7 @@
 ---
 title: Privacy Policy
-description: Pure Writer does not collect your private information. This policy covers what the Android app queries, its permissions, third-party SDKs, backups, Fanhuaji conversion, and account cancellation.
-lastmod: 2026-11-08
+description: Pure Writer does not collect your private information. This policy covers what the Android app queries, its permissions, third-party SDKs, backups, membership status sync, Fanhuaji conversion, and account cancellation.
+lastmod: 2026-11-28
 url: android/privacy/
 ---
 
@@ -14,6 +14,8 @@ url: android/privacy/
   2026-11-08 补齐简体版有、英文版一直缺的三段，按简体版的原意翻译：「Basic Statement」里读取局域网 IP、纯纯写作账号邮箱两条，
   「Third-party SDKs Used」里的支付宝 SDK 一条（Android 版只有一个正式渠道，各市场的安装包依赖相同，Google Play 的版本里也有支付宝 SDK）。
   隐私政策各语言的披露要一致：改简体版的披露时，英文版同一笔改动里跟着改。
+  新增「Membership Status Sync」一节（与简体版的「会员状态的同步」同步新增），更新日期随之改动；这一节在旧页里没有，id 按标题写。
+  阿里云盘照 Android 版英文界面写作 Aliyun Drive。
   AI 功能不写进本政策：开启 AI 服务时 App 会先显示单独的条款（继续使用即视为接受），本政策不重复，只用「Basic Statement」末尾那一段概括这类另有条款的功能，不点名。
   「Links」一节列出链接到本页的地方：应用首页（旧地址 /home_en，已改为新的英文首页）与 Google Cloud 控制台的 OAuth 同意屏幕。
   Google 审核 OAuth 应用时会核对首页上有没有隐私政策的链接，所以英文首页要一直保留指向本页的链接。
@@ -67,6 +69,10 @@ By default, Pure Writer does not automatically perform cloud backups. Pure Write
 
 If you register a Pure Writer account in the app (this is not necessary), your password will be stored as a digest on the Pure Writer server. We do not store your password in plain text, and the digest cannot be reverse-engineered to your original password. In other words, no one can know your original password because we have not stored it anywhere. Without storage, there is no possibility of leakage or being viewed by others.
 
+## Membership Status Sync {#membership-status-sync}
+
+If you turn on cloud sync and connect Dropbox, OneDrive, or Aliyun Drive, your membership status is synced across your devices so that Pure Writer Desktop can confirm your benefits. The membership status marker is stored with your sync data in your own cloud drive; with Aliyun Drive, the sync index is kept by Pure Writer's index service. When this device has Pure Writer Pro, Pure Writer sends the Pure Writer server an irreversible digest computed from your cloud drive account identifier to obtain a time-limited token. This request contains none of your purchase records or documents, and the server does not store the digest.
+
 ## Fanhuaji Conversion {#fanhuaji-conversion}
 
 When the app language is Simplified Chinese, Formatting options include "台灣化（繁化姬）". When you use it (or the one-tap "Format" action, if you've added it there), Pure Writer sends the text of the current document over HTTPS to Fanhuaji (<https://zhconvert.org>), a third-party service, to convert it into Traditional Chinese with Taiwanese usage. Pure Writer explains this and asks for your consent before the first use. The request contains no account or device information. Nothing is sent to Fanhuaji unless you use this option; the other Chinese conversions in Formatting options run on your device and don't need a connection.
@@ -95,6 +101,6 @@ If you have any questions about this policy, or encounter any problems and sugge
 
 <p class="meta">Published Date: July 1, 2017<br>
 Effective Date: July 1, 2017<br>
-Update Date: November 8, 2026</p>
+Update Date: November 28, 2026</p>
 
 <p class="company">Drakeet Co., Ltd.</p>
