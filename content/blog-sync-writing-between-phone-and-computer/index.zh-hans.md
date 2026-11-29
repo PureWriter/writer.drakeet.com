@@ -2,7 +2,7 @@
 title: 手机和电脑同步写作怎么设置？ - 纯纯写作
 description: 手机和电脑同步写作，常见的办法有在线文档、网盘同步文件夹和自带同步的写作软件三种。本文对比三者的特点，说明冲突、覆盖等常见问题，以及在纯纯写作桌面版、Android 版与 iOS 版上设置云同步的步骤。
 date: 2026-11-13
-lastmod: 2026-11-28
+lastmod: 2026-11-29
 url: blog/sync-writing-between-phone-and-computer/
 jsonld: article
 ---

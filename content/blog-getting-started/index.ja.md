@@ -2,7 +2,7 @@
 title: 純純執筆（Pure Writer）の使い方ガイド - 純純執筆
 description: 純純執筆（Pure Writer）の使い方を、インストールしたばかりの方向けに使い始める順にまとめました。本と文章の作り方、ショートカットバー、Markdown、履歴、クラウドバックアップ、同期、書き出しの入り口を版ごとに紹介します。
 date: 2026-11-13
-lastmod: 2026-11-28
+lastmod: 2026-11-29
 url: blog/getting-started/
 jsonld: article
 ---
@@ -35,7 +35,7 @@ jsonld: article
     backupCloudDriveRow クラウドドライブ；backupICloudTitle iCloud にバックアップ；bookExportTitle まとめて書き出す；booksTrashName ゴミ箱；
   - 桌面版（res/Japanese.kt）：settings 設定；insertNewTextBelow この下に新しい文章を挿入；toggleBottomDrawer ボトムバーの切り替え；
     redo やり直し；font フォント；paragraphSpacing 段落間隔；formatterOptionsTooltip 書式設定オプション（F5：一括整形）（顶栏按钮的提示文字；正文只引用前半，F5 快捷键手册没写，不提）；
-    plainText プレーンテキスト；history 履歴；cloudBackupScreenTitle バックアップとクラウド同期。
+    plainText プレーンテキスト；history 履歴；cloudBackupScreenTitle バックアップとクラウド同期；libraryExportMenu すべての内容を書き出す…。
   Android 顶栏的「⋮」与 iOS 的「…」按日文 iOS 支持页的写法用符号表示，不引用名称。
   维护：手册改了相关说法（入口、菜单名、各端差异、导出格式、Pro 的范围），或三端的日文界面文字改了，这里跟着改。
   页内目录是手写的，各节的 id 写在标题后面，改标题时不必改 id。
@@ -128,7 +128,7 @@ jsonld: article
 ## 書き出し {#export}
 
 - **Android 版・iOS 版**：1 つの文章は、Android 版は「プレビュー ＆ エクスポート（PDF、長い画像、docx、epub）…」、iOS 版は「プレビュー / PDF・縦長画像・DOCX・EPUB として保存…」から、TXT、MD、PDF、DOCX、EPUB、画像として保存できます。本をまるごと書き出すには、サイドバーのメニューで「本を一つのファイルにまとめて出力」（Android 版）、「まとめて書き出す」（iOS 版）を選びます（TXT、DOCX、EPUB）。Android 版のこの 2 つには純純執筆 Pro が必要です。
-- **パソコン版**：今のところ文章を書き出すことはできません。
+- **パソコン版**：「バックアップとクラウド同期」ウィンドウの下にある「すべての内容を書き出す…」から、ゴミ箱以外のすべての本を 1 つの ZIP ファイルに書き出せます。本とフォルダごとにフォルダが分かれ、文章は TXT または MD ファイルになります。Markdown の文章で使っている画像も一緒に書き出されます。1 つの文章だけを書き出すことや、DOCX・EPUB での書き出しにはまだ対応していません。
 
 詳しくは[マニュアル](/en/manual/#is-it-possible-to-save-the-article-as-docx-or-epub)（英語）をご覧ください。
 

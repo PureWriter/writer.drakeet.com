@@ -2,7 +2,7 @@
 title: How to sync writing between your phone and computer - Pure Writer
 description: "To write on your phone and continue on your computer, use an online editor, a cloud drive folder or a writing app that syncs. How they compare, how to avoid overwrites, and how to set it up in Pure Writer."
 date: 2026-11-13
-lastmod: 2026-11-28
+lastmod: 2026-11-29
 url: blog/sync-writing-between-phone-and-computer/
 jsonld: article
 ---

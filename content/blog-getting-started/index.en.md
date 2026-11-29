@@ -2,7 +2,7 @@
 title: "How to use Pure Writer: a ten-minute tutorial - Pure Writer"
 description: "A Pure Writer tutorial for new users: books and documents, the shortcut bar, layout, Markdown, History, cloud backup, sync and export, with where to find each on Android, iOS and desktop."
 date: 2026-11-13
-lastmod: 2026-11-28
+lastmod: 2026-11-29
 url: blog/getting-started/
 jsonld: article
 ---
@@ -124,7 +124,7 @@ Connect each device to the same account of the same cloud drive and turn on clou
 ## Export {#export}
 
 - **Android and iOS**: Save a document as a TXT, MD, PDF, DOCX or EPUB file, or as images, from “Preview & export…” in “More” (⋮) on Android, or “Preview & Save as PDF, Long Image, DOCX, EPUB…” in the “⋯” panel on iOS. To export a whole book as TXT, DOCX or EPUB, choose “Export as one book” on Android or “Merge and Export Book” on iOS from the sidebar menu. On Android, both require Pure Writer Pro.
-- **Desktop**: Documents can’t be exported for now.
+- **Desktop**: Click “Export All Content…” at the bottom of the “Backup and sync” window to export every book except the Trash as one ZIP file. Books and folders are kept as folders, documents become TXT or MD files, and images used in Markdown documents are included. You can’t export a single document or export to DOCX or EPUB yet.
 
 See [Can I export to .docx, .epub, or other formats?](/en/manual/#is-it-possible-to-save-the-article-as-docx-or-epub)
 

@@ -2,7 +2,7 @@
 title: 纯纯写作使用教程：十分钟上手 - 纯纯写作
 description: 纯纯写作使用教程，写给刚装上纯纯写作的人：按第一次打开之后的使用顺序，介绍书、卷与文章，快捷输入栏、版面调整、Markdown、历史记录、云备份、同步与导出在 Android 版、iOS 版与桌面版中的入口。
 date: 2026-11-13
-lastmod: 2026-11-28
+lastmod: 2026-11-29
 url: blog/getting-started/
 jsonld: article
 ---
@@ -120,7 +120,7 @@ jsonld: article
 ## 导出 {#export}
 
 - **Android 版、iOS 版**：单篇文章在「预览 & 另存为」中保存为 TXT、MD、PDF、DOCX、EPUB 或图片；整本书在侧栏的菜单中选择「合并成书导出」，导出为 TXT、DOCX 或 EPUB。Android 版的这两项需要纯纯写作 Pro。
-- **桌面版**：目前不能导出文章。
+- **桌面版**：在「备份、云备份、云同步」窗口底部点按「导出所有内容…」，把废纸篓以外的所有书导出为一个 ZIP 文件，按书与卷分成文件夹，文章是 TXT 或 MD 文件，Markdown 文章引用的图片也会一并导出。还不能单独导出某一篇文章，也不能导出为 DOCX 或 EPUB。
 
 详见[可以导出 .docx 或 .epub 等格式吗？](/zh-hans/manual/#可以导出-docx-或-epub-等格式吗)
 

@@ -2,7 +2,7 @@
 title: "What is a distraction-free writing app? How to choose one - Pure Writer"
 description: "A distraction-free writing app keeps everything but your text out of the way. What to check in a writing app on Android, iPhone, iPad or a computer, how to test each point, and what Pure Writer does and doesn’t do."
 date: 2026-11-13
-lastmod: 2026-11-28
+lastmod: 2026-11-29
 url: blog/distraction-free-writing-app/
 jsonld: article
 ---
@@ -32,7 +32,7 @@ jsonld: article
     「How do I change the font and font size?」。
   - 桌面版：最大行宽（手册「How do I adjust the left and right margins?」）、History（手册「How do I restore an earlier
     version of a document from History?」）、「Keep the last edited line near the center」（手册「What is typewriter mode?」，
-    只写名字，与已上线的打字机模式一文相同）；没有淡化效果、不渲染 Markdown、不能导出：手册「What is typewriter mode?」
+    只写名字，与已上线的打字机模式一文相同）；没有淡化效果、不渲染 Markdown、只能一键导出所有内容（TXT 与 MD 文件）：手册「What is typewriter mode?」
     「Can I write Markdown in Pure Writer Desktop?」「Can I export to .docx, .epub, or other formats?」。
   - iOS 版系统要求、7 天试用与之后的会员：英文首页 #ios-en、手册「Can I use Pure Writer without buying Pro?」。不写价格。
   - 不支持富文本、加粗与图片要用 Markdown：手册「Can I make text bold or insert images?」。
@@ -124,7 +124,7 @@ With an external keyboard, Pure Writer for Android inserts shortcuts with Alt or
 
 ### Where it falls short
 
-- Pure Writer Desktop has no dimming effect, doesn’t render Markdown, and can’t export documents for now.
+- Pure Writer Desktop has no dimming effect, doesn’t render Markdown, and can only export all your content at once, as TXT and MD files.
 - Pure Writer for iOS requires iOS 26 or iPadOS 26 or later, and its Typewriter Mode doesn’t work in Markdown documents. After the 7-day free trial, you need a subscription or a lifetime membership to keep editing.
 - There’s no rich text: to make text bold or add images, switch a document to Markdown.
 

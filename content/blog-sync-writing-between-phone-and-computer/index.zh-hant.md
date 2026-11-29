@@ -2,7 +2,7 @@
 title: 手機和電腦同步寫作怎麼設定？ - 純純寫作
 description: 手機和電腦同步寫作，常見的做法有線上文件、雲端硬碟同步資料夾，以及內建同步的寫作軟體三種。本文比較三者的特點，說明衝突、覆蓋等常見問題，以及在純純寫作桌面版、Android 版與 iOS 版上設定雲端同步的步驟。
 date: 2026-11-13
-lastmod: 2026-11-28
+lastmod: 2026-11-29
 url: blog/sync-writing-between-phone-and-computer/
 jsonld: article
 ---

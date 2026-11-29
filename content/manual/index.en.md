@@ -1,7 +1,7 @@
 ---
 title: Pure Writer User Manual
 description: This manual introduces the features of Pure Writer for Android, iOS, and desktop (Windows and macOS), and helps you troubleshoot and solve problems you run into in everyday use.
-lastmod: 2026-11-28
+lastmod: 2026-11-29
 ---
 
 <!--
@@ -453,7 +453,7 @@ For more about typewriter mode, see [What is typewriter mode?](#typewriter-mode)
 - **Android and iOS**: Yes.
   - A single document: on Android, tap “More” (⋮) on the top bar and choose “Preview & export…”; on iOS, tap “⋯” on the right of the top bar to open the panel and choose “Preview & Save as PDF, Long Image, DOCX, EPUB…”. You can save it as a TXT, MD, PDF, DOCX, or EPUB file, or as a long image or a set of short images. On Android, this requires Pure Writer Pro (you can try it once without Pro).
   - A whole book: choose “Export as one book” on Android or “Merge and Export Book” on iOS from the sidebar menu to export it as a TXT, DOCX, or EPUB file. On Android, this requires Pure Writer Pro and manual sorting.
-- **Desktop**: Documents can’t be exported for now.
+- **Desktop**: For now, you can only export all your content at once; you can’t export a single document or export to DOCX or EPUB. Click “Export All Content…” at the bottom of the “Backup and sync” window to export every book except the Trash as one ZIP file: each book and folder becomes a folder, plain text documents become TXT files, Markdown documents become MD files, and images used in a Markdown document go into an Assets folder next to it. The exported file is for reading and using in other apps. It isn’t a backup, so you can’t restore from it.
 
 ### Exported TXT files show garbled text in a reader app {#articles-exported-by-this-app-cannot-be-displayed-correctly-in-other-apps}
 
