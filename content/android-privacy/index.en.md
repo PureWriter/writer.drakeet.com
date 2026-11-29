@@ -1,7 +1,7 @@
 ---
 title: Privacy Policy
 description: Pure Writer does not collect your private information. This policy covers what the Android app queries, its permissions, third-party SDKs, backups, membership status sync, Fanhuaji conversion, and account cancellation.
-lastmod: 2026-11-28
+lastmod: 2026-11-29
 url: android/privacy/
 ---
 
@@ -101,6 +101,6 @@ If you have any questions about this policy, or encounter any problems and sugge
 
 <p class="meta">Published Date: July 1, 2017<br>
 Effective Date: July 1, 2017<br>
-Update Date: November 28, 2026</p>
+Update Date: November 29, 2026</p>
 
 <p class="company">Drakeet Co., Ltd.</p>

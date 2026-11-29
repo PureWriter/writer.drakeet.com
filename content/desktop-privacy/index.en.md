@@ -1,7 +1,7 @@
 ---
 title: Desktop Privacy Policy
 description: Pure Writer desktop does not collect your private information. This policy covers the error logs, usage statistics and device information it reports, the folder it creates, cloud backups and cloud drive accounts, Aliyun Drive, membership status, update checks, Fanhuaji conversion, and how to contact us.
-lastmod: 2026-11-28
+lastmod: 2026-11-29
 url: desktop/privacy/
 ---
 
@@ -88,6 +88,6 @@ If you have any questions about this policy, or encounter any problems and sugge
 
 <p class="meta">Published Date: Dec 11, 2024<br>
 Effective Date: Dec 11, 2024<br>
-Update Date: Nov 28, 2026</p>
+Update Date: Nov 29, 2026</p>
 
 <p class="company">Drakeet Co., Ltd.</p>
