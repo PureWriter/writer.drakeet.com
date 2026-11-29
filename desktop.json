@@ -1,73 +1,79 @@
 {
-  "version": "5.8.0",
-  "released": "2026-11-26",
+  "version": "6.0.0",
+  "released": "2026-11-29",
   "files": {
     "windows-x64": {
-      "name": "PureWriter-5.8.0-Windows-x64.exe",
-      "url": "https://kuromi.drakeet.cn/PureWriter-5.8.0-Windows-x64.exe",
-      "size": 95400248,
-      "sha256": "ca4032b56aaab3132627a702b62b12fd648222be763b998670aada9ef3138f08"
+      "name": "PureWriter-6.0.0-Windows-x64.exe",
+      "url": "https://kuromi.drakeet.cn/PureWriter-6.0.0-Windows-x64.exe",
+      "size": 95891768,
+      "sha256": "2392d0cacff4d4e929297da3ee6b4bb860cbdbe2abde3e5a9a0fec641c0809f8"
     },
     "macos-aarch64": {
-      "name": "PureWriter-5.8.0-macOS-aarch64.dmg",
-      "url": "https://kuromi.drakeet.cn/PureWriter-5.8.0-macOS-aarch64.dmg",
-      "size": 91614790,
-      "sha256": "4f3230c68f1bf2dc3b651dc76203efd2baa192d97080cd885215eb94cb11a7e2"
+      "name": "PureWriter-6.0.0-macOS-aarch64.dmg",
+      "url": "https://kuromi.drakeet.cn/PureWriter-6.0.0-macOS-aarch64.dmg",
+      "size": 92033313,
+      "sha256": "132691e17d128ad2191b224864c22ed0bebe2b7dc59c16f6798f080591a2c53a"
     },
     "macos-x64": {
-      "name": "PureWriter-5.8.0-macOS-x64.dmg",
-      "url": "https://kuromi.drakeet.cn/PureWriter-5.8.0-macOS-x64.dmg",
-      "size": 93121855,
-      "sha256": "6cdb78941be48caea296ba6978a376092c5b91840afe2d4f8d49ab1d8acf5394"
+      "name": "PureWriter-6.0.0-macOS-x64.dmg",
+      "url": "https://kuromi.drakeet.cn/PureWriter-6.0.0-macOS-x64.dmg",
+      "size": 93557901,
+      "sha256": "7bf287a88e844cbacedc1579014d9692edff2e31c7f7862db229be662240ad98"
     }
   },
   "notes": {
     "zh-Hans": {
-      "version": "5.8.0",
+      "version": "6.0.0",
       "items": [
-        "修复切换主题后，再打开之前关掉的文章时文字颜色没有跟着更新、几乎看不清的问题。",
-        "修复 Windows 上窗口贴靠在屏幕左半或右半边（Win+←／→）时关闭，下次启动位置略有偏移的问题；窗口放在外接屏幕上时，下次启动也会回到那块屏幕。",
-        "修复查找替换时，连续点「替换」只有第一次生效的问题。"
+        "新增「导出所有内容」：一键把所有书和文章打包成一个 ZIP 文件，纯文本文章存为 TXT，Markdown 文章存为 MD 并带上文中的图片，与手机上导出的一致。入口在「备份、云备份、云同步」窗口的最下方。",
+        "纯纯写作桌面版本身免费，云备份也是免费的；从这一版起，与手机之间的云同步需要在手机端开通纯纯写作 Pro。关闭云同步后，仍可照常免费使用。",
+        "Markdown 预览中段落之间的间距可以调整了：在设置菜单的「Markdown 选项」→「段间距」里选择。",
+        "修复 Windows 11 上窗口贴靠在屏幕左半或右半边时关闭，下次启动四角变成圆角、看起来没有贴住屏幕边的问题。"
       ]
     },
     "zh-Hant": {
-      "version": "5.8.0",
+      "version": "6.0.0",
       "items": [
-        "修正切換主題後，再開啟之前關掉的文章時文字顏色沒有跟著更新、幾乎看不清楚的問題。",
-        "修正 Windows 上視窗貼齊在螢幕左半或右半邊（Win+←／→）時關閉，下次啟動位置略有偏移的問題；視窗放在外接螢幕上時，下次啟動也會回到那個螢幕。",
-        "修正尋找並替換時，連續按「替換」只有第一次有效的問題。"
+        "新增「匯出所有內容」：一鍵把所有書和文章打包成一個 ZIP 檔，純文字文章存為 TXT，Markdown 文章存為 MD 並附上文中的圖片，與手機上匯出的一致。入口在「備份、雲備份、雲同步」視窗的最下方。",
+        "純純寫作桌面版本身免費，雲備份也是免費的；從這一版起，與手機之間的雲同步需要在手機端開通純純寫作 Pro。關閉雲同步後，仍可照常免費使用。",
+        "Markdown 預覽中段落之間的間距可以調整了：在設定選單的「Markdown 選項」→「段落間距」裡選擇。",
+        "修正 Windows 11 上視窗貼齊在螢幕左半或右半邊時關閉，下次啟動四角變成圓角、看起來沒有貼住螢幕邊緣的問題。"
       ]
     },
     "zh-HK": {
-      "version": "5.8.0",
+      "version": "6.0.0",
       "items": [
-        "修正切換主題後，再開啟之前關閉的文章時文字顏色沒有跟著更新、幾乎看不清楚的問題。",
-        "修正 Windows 上視窗貼齊在螢幕左半或右半邊（Win+←／→）時關閉，下次啟動位置略有偏移的問題；視窗放在外接螢幕上時，下次啟動也會回到該螢幕。",
-        "修正尋找並替換時，連續按「替換」只有第一次有效的問題。"
+        "新增「匯出所有內容」：一鍵把所有書和文章打包成一個 ZIP 檔案，純文字文章存為 TXT，Markdown 文章存為 MD 並附上文中的圖片，與手機上匯出的一致。入口在「備份、雲備份、雲同步」視窗的最下方。",
+        "純純寫作桌面版本身免費，雲備份也是免費的；從這一版起，與手機之間的雲同步需要在手機端開通純純寫作 Pro。關閉雲同步後，仍可照常免費使用。",
+        "Markdown 預覽中段落之間的間距可以調整了：在設置選單的「Markdown 選項」→「段落間距」中選擇。",
+        "修正 Windows 11 上視窗貼齊在螢幕左半或右半邊時關閉，下次啟動四角變成圓角、看起來沒有貼住螢幕邊緣的問題。"
       ]
     },
     "en": {
-      "version": "5.8.0",
+      "version": "6.0.0",
       "items": [
-        "Fixed text keeping the previous theme’s color, and being almost unreadable, when you reopen a document that was closed before you switched themes.",
-        "Fixed the window ending up slightly out of place on the next launch after being closed while snapped to the left or right half of the screen (Win+←/→) on Windows. A window left on an external display now also reopens on that display.",
-        "Fixed “Replace” in find and replace only working the first time when clicked several times in a row."
+        "Added “Export All Content”: pack all your books and documents into a single ZIP file in one go. Plain-text documents are saved as TXT, and Markdown documents as MD together with their images, the same as exports on your phone. You’ll find it at the bottom of the “Backup and sync” window.",
+        "Pure Writer Desktop itself is free, including cloud backup. Starting with this version, cloud sync with your phone requires Pure Writer Pro on your phone. With cloud sync turned off, you can keep using the desktop app for free as before.",
+        "You can now adjust the spacing between paragraphs in the Markdown preview: choose it in the Settings menu under “Markdown options” → “Paragraph spacing”.",
+        "Fixed a window closed while snapped to the left or right half of the screen on Windows 11 reopening with rounded corners, so that it no longer looked flush with the screen edge."
       ]
     },
     "ja": {
-      "version": "5.8.0",
+      "version": "6.0.0",
       "items": [
-        "テーマを切り替えたあと、前に閉じた文章を開き直すと文字の色が切り替わらず、ほとんど読めなくなる問題を修正しました。",
-        "Windows で、ウィンドウを画面の左半分または右半分にスナップ（Win+←／→）した状態で終了すると、次回起動時に位置が少しずれる問題を修正しました。外部ディスプレイに置いたウィンドウも、次回はそのディスプレイで開きます。",
-        "検索と置換で、「置換」を続けてクリックしても最初の 1 回しか置換されない問題を修正しました。"
+        "「すべての内容を書き出す」を追加しました。すべての本と文章をワンクリックで 1 つの ZIP ファイルにまとめられます。プレーンテキストの文章は TXT、Markdown の文章は文中の画像と一緒に MD として保存され、スマートフォンで書き出したものと同じ構成です。「バックアップとクラウド同期」ウィンドウのいちばん下にあります。",
+        "純純執筆デスクトップ版そのものは無料で、クラウドバックアップも無料です。このバージョンから、スマートフォンとのクラウド同期を使うには、スマートフォンで純純執筆 Pro にアップグレードする必要があります。クラウド同期をオフにすれば、これまでどおり無料で使えます。",
+        "Markdown のプレビューで段落の間隔を調整できるようになりました。設定メニューの「Markdown オプション」→「段落の間隔」で選べます。",
+        "Windows 11 で、ウィンドウを画面の左半分または右半分にスナップした状態で終了すると、次回起動時に四隅が丸くなり、画面の端にぴったり付いていないように見える問題を修正しました。"
       ]
     },
     "ru": {
-      "version": "5.8.0",
+      "version": "6.0.0",
       "items": [
-        "Исправлено: после смены темы текст в повторно открытом документе, закрытом ранее, сохранял цвет прежней темы и был почти не виден.",
-        "Исправлено: в Windows окно, закрытое в прикреплённом к левой или правой половине экрана состоянии (Win+←/→), при следующем запуске оказывалось немного смещённым. Окно, оставленное на внешнем экране, теперь тоже открывается на нём.",
-        "Исправлено: при поиске и замене кнопка «Заменить» при нескольких нажатиях подряд срабатывала только в первый раз."
+        "Добавлен «Экспорт всего содержимого»: все книги и документы одним нажатием упаковываются в один ZIP-файл. Документы с простым текстом сохраняются в TXT, документы Markdown — в MD вместе с изображениями, так же как при экспорте на телефоне. Функция находится в самом низу окна «Резервные копии и синхронизация».",
+        "Сам Pure Writer Desktop бесплатен, включая резервное копирование в облако. Начиная с этой версии для облачной синхронизации с телефоном нужен Pure Writer Pro на телефоне. Если отключить облачную синхронизацию, настольной версией можно по-прежнему пользоваться бесплатно.",
+        "Интервал между абзацами в предпросмотре Markdown теперь можно настроить: выберите его в меню «Настройки» → «Параметры Markdown» → «Интервал между абзацами».",
+        "Исправлено: в Windows 11 окно, закрытое в прикреплённом к левой или правой половине экрана состоянии, при следующем запуске открывалось со скруглёнными углами и переставало выглядеть прижатым к краю экрана."
       ]
     }
   }
