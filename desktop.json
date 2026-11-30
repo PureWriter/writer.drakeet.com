@@ -1,79 +1,61 @@
 {
-  "version": "6.0.0",
-  "released": "2026-11-29",
+  "version": "6.0.1",
+  "released": "2026-11-30",
   "files": {
     "windows-x64": {
-      "name": "PureWriter-6.0.0-Windows-x64.exe",
-      "url": "https://kuromi.drakeet.cn/PureWriter-6.0.0-Windows-x64.exe",
-      "size": 95891768,
-      "sha256": "2392d0cacff4d4e929297da3ee6b4bb860cbdbe2abde3e5a9a0fec641c0809f8"
+      "name": "PureWriter-6.0.1-Windows-x64.exe",
+      "url": "https://kuromi.drakeet.cn/PureWriter-6.0.1-Windows-x64.exe",
+      "size": 95928624,
+      "sha256": "ce2e873cc1405e85057dc77f73e4ad1672b6f8af62c43463b2b202ed3b632a44"
     },
     "macos-aarch64": {
-      "name": "PureWriter-6.0.0-macOS-aarch64.dmg",
-      "url": "https://kuromi.drakeet.cn/PureWriter-6.0.0-macOS-aarch64.dmg",
-      "size": 92033313,
-      "sha256": "132691e17d128ad2191b224864c22ed0bebe2b7dc59c16f6798f080591a2c53a"
+      "name": "PureWriter-6.0.1-macOS-aarch64.dmg",
+      "url": "https://kuromi.drakeet.cn/PureWriter-6.0.1-macOS-aarch64.dmg",
+      "size": 92042643,
+      "sha256": "06b86303418fb3f77ad4b8467a47a118592a3222c622aacd2be9185e17acfae1"
     },
     "macos-x64": {
-      "name": "PureWriter-6.0.0-macOS-x64.dmg",
-      "url": "https://kuromi.drakeet.cn/PureWriter-6.0.0-macOS-x64.dmg",
-      "size": 93557901,
-      "sha256": "7bf287a88e844cbacedc1579014d9692edff2e31c7f7862db229be662240ad98"
+      "name": "PureWriter-6.0.1-macOS-x64.dmg",
+      "url": "https://kuromi.drakeet.cn/PureWriter-6.0.1-macOS-x64.dmg",
+      "size": 93631061,
+      "sha256": "00755cc6f5e66f75a18e9f176faab45cfe8b6539e1b93e44c41af99a5ba1f355"
     }
   },
   "notes": {
     "zh-Hans": {
-      "version": "6.0.0",
+      "version": "6.0.1",
       "items": [
-        "新增「导出所有内容」：一键把所有书和文章打包成一个 ZIP 文件，纯文本文章存为 TXT，Markdown 文章存为 MD 并带上文中的图片，与手机上导出的一致。入口在「备份、云备份、云同步」窗口的最下方。",
-        "纯纯写作桌面版本身免费，云备份也是免费的；从这一版起，与手机之间的云同步需要在手机端开通纯纯写作 Pro。关闭云同步后，仍可照常免费使用。",
-        "Markdown 预览中段落之间的间距可以调整了：在设置菜单的「Markdown 选项」→「段间距」里选择。",
-        "修复 Windows 11 上窗口贴靠在屏幕左半或右半边时关闭，下次启动四角变成圆角、看起来没有贴住屏幕边的问题。"
+        "Markdown 文章没有填标题时，正文开头的一级标题会作为它的名字，显示在标签页、侧栏、搜索结果等处，导出时也用作文件名。"
       ]
     },
     "zh-Hant": {
-      "version": "6.0.0",
+      "version": "6.0.1",
       "items": [
-        "新增「匯出所有內容」：一鍵把所有書和文章打包成一個 ZIP 檔，純文字文章存為 TXT，Markdown 文章存為 MD 並附上文中的圖片，與手機上匯出的一致。入口在「備份、雲備份、雲同步」視窗的最下方。",
-        "純純寫作桌面版本身免費，雲備份也是免費的；從這一版起，與手機之間的雲同步需要在手機端開通純純寫作 Pro。關閉雲同步後，仍可照常免費使用。",
-        "Markdown 預覽中段落之間的間距可以調整了：在設定選單的「Markdown 選項」→「段落間距」裡選擇。",
-        "修正 Windows 11 上視窗貼齊在螢幕左半或右半邊時關閉，下次啟動四角變成圓角、看起來沒有貼住螢幕邊緣的問題。"
+        "Markdown 文章沒有填標題時，正文開頭的一級標題會作為它的名稱，顯示在分頁標籤、側欄、搜尋結果等處，匯出時也用作檔案名稱。"
       ]
     },
     "zh-HK": {
-      "version": "6.0.0",
+      "version": "6.0.1",
       "items": [
-        "新增「匯出所有內容」：一鍵把所有書和文章打包成一個 ZIP 檔案，純文字文章存為 TXT，Markdown 文章存為 MD 並附上文中的圖片，與手機上匯出的一致。入口在「備份、雲備份、雲同步」視窗的最下方。",
-        "純純寫作桌面版本身免費，雲備份也是免費的；從這一版起，與手機之間的雲同步需要在手機端開通純純寫作 Pro。關閉雲同步後，仍可照常免費使用。",
-        "Markdown 預覽中段落之間的間距可以調整了：在設置選單的「Markdown 選項」→「段落間距」中選擇。",
-        "修正 Windows 11 上視窗貼齊在螢幕左半或右半邊時關閉，下次啟動四角變成圓角、看起來沒有貼住螢幕邊緣的問題。"
+        "Markdown 文章沒有填標題時，正文開頭的一級標題會作為它的名稱，顯示在分頁標籤、側欄、搜尋結果等處，匯出時也用作檔案名稱。"
       ]
     },
     "en": {
-      "version": "6.0.0",
+      "version": "6.0.1",
       "items": [
-        "Added “Export All Content”: pack all your books and documents into a single ZIP file in one go. Plain-text documents are saved as TXT, and Markdown documents as MD together with their images, the same as exports on your phone. You’ll find it at the bottom of the “Backup and sync” window.",
-        "Pure Writer Desktop itself is free, including cloud backup. Starting with this version, cloud sync with your phone requires Pure Writer Pro on your phone. With cloud sync turned off, you can keep using the desktop app for free as before.",
-        "You can now adjust the spacing between paragraphs in the Markdown preview: choose it in the Settings menu under “Markdown options” → “Paragraph spacing”.",
-        "Fixed a window closed while snapped to the left or right half of the screen on Windows 11 reopening with rounded corners, so that it no longer looked flush with the screen edge."
+        "A Markdown document with no title now takes its name from the level 1 heading at the start of its text. The name appears on its tab, in the sidebar, in search results and elsewhere, and is used as the file name when you export."
       ]
     },
     "ja": {
-      "version": "6.0.0",
+      "version": "6.0.1",
       "items": [
-        "「すべての内容を書き出す」を追加しました。すべての本と文章をワンクリックで 1 つの ZIP ファイルにまとめられます。プレーンテキストの文章は TXT、Markdown の文章は文中の画像と一緒に MD として保存され、スマートフォンで書き出したものと同じ構成です。「バックアップとクラウド同期」ウィンドウのいちばん下にあります。",
-        "純純執筆デスクトップ版そのものは無料で、クラウドバックアップも無料です。このバージョンから、スマートフォンとのクラウド同期を使うには、スマートフォンで純純執筆 Pro にアップグレードする必要があります。クラウド同期をオフにすれば、これまでどおり無料で使えます。",
-        "Markdown のプレビューで段落の間隔を調整できるようになりました。設定メニューの「Markdown オプション」→「段落の間隔」で選べます。",
-        "Windows 11 で、ウィンドウを画面の左半分または右半分にスナップした状態で終了すると、次回起動時に四隅が丸くなり、画面の端にぴったり付いていないように見える問題を修正しました。"
+        "タイトルが空の Markdown の文章は、本文の先頭にあるレベル 1 の見出しを名前として使うようになりました。タブやサイドバー、検索結果などに表示され、書き出すときのファイル名にもなります。"
       ]
     },
     "ru": {
-      "version": "6.0.0",
+      "version": "6.0.1",
       "items": [
-        "Добавлен «Экспорт всего содержимого»: все книги и документы одним нажатием упаковываются в один ZIP-файл. Документы с простым текстом сохраняются в TXT, документы Markdown — в MD вместе с изображениями, так же как при экспорте на телефоне. Функция находится в самом низу окна «Резервные копии и синхронизация».",
-        "Сам Pure Writer Desktop бесплатен, включая резервное копирование в облако. Начиная с этой версии для облачной синхронизации с телефоном нужен Pure Writer Pro на телефоне. Если отключить облачную синхронизацию, настольной версией можно по-прежнему пользоваться бесплатно.",
-        "Интервал между абзацами в предпросмотре Markdown теперь можно настроить: выберите его в меню «Настройки» → «Параметры Markdown» → «Интервал между абзацами».",
-        "Исправлено: в Windows 11 окно, закрытое в прикреплённом к левой или правой половине экрана состоянии, при следующем запуске открывалось со скруглёнными углами и переставало выглядеть прижатым к краю экрана."
+        "Документ Markdown без названия теперь получает имя из заголовка первого уровня в начале текста. Это имя видно на вкладке, на боковой панели, в результатах поиска и в других местах, а при экспорте используется как имя файла."
       ]
     }
   }
