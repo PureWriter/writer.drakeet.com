@@ -131,12 +131,12 @@
 # 干净的地址（见后面「清理杂字符」）。
 # ======================================================================================================================
 # 简体中文首页带 ICP 备案号、指向 beian.miit.gov.cn 的链接与公安备案号（5.5）；其他语言的页面不带（AGENTS.md 的市场约定）。
-# 各语言首页都有一条指向 OCAT 对应语言页面的链接（docs/content.md 第十一节）。
-/zh-hans/	-	200	-	text/html	Cache-Control == no-cache	闽ICP备2021006387号-1 | https://beian.miit.gov.cn/ | 苏公网安备32050602012178号 | <a href=https://ocat.app/zh>OCAT</a>
-/zh-hant/	-	200	-	text/html	Cache-Control == no-cache	<html lang=zh-Hant-TW | !beian.miit.gov.cn | <a href=https://ocat.app/zh-tw>OCAT</a>
-/zh-hk/	-	200	-	text/html	Cache-Control == no-cache	<html lang=zh-Hant-HK | !beian.miit.gov.cn | <a href=https://ocat.app/zh-tw>OCAT</a>
-/en/	-	200	-	text/html	Cache-Control == no-cache	<html lang=en | !beian.miit.gov.cn | <a href=https://ocat.app/>OCAT</a>
-/ja/	-	200	-	text/html	Cache-Control == no-cache	<html lang=ja | !beian.miit.gov.cn | <a href=https://ocat.app/ja>OCAT</a>
+# 各语言首页都有指向 OCAT 与 AF 对应语言页面的链接（docs/content.md 第十一节）。
+/zh-hans/	-	200	-	text/html	Cache-Control == no-cache	闽ICP备2021006387号-1 | https://beian.miit.gov.cn/ | 苏公网安备32050602012178号 | <a href=https://ocat.app/zh>OCAT</a> | <a href=https://myaf.app/zh-hans/>AF</a>
+/zh-hant/	-	200	-	text/html	Cache-Control == no-cache	<html lang=zh-Hant-TW | !beian.miit.gov.cn | <a href=https://ocat.app/zh-tw>OCAT</a> | <a href=https://myaf.app/zh-hant/>AF</a>
+/zh-hk/	-	200	-	text/html	Cache-Control == no-cache	<html lang=zh-Hant-HK | !beian.miit.gov.cn | <a href=https://ocat.app/zh-tw>OCAT</a> | <a href=https://myaf.app/zh-hant/>AF</a>
+/en/	-	200	-	text/html	Cache-Control == no-cache	<html lang=en | !beian.miit.gov.cn | <a href=https://ocat.app/>OCAT</a> | <a href=https://myaf.app/en/>AF</a>
+/ja/	-	200	-	text/html	Cache-Control == no-cache	<html lang=ja | !beian.miit.gov.cn | <a href=https://ocat.app/ja>OCAT</a> | <a href=https://myaf.app/ja/>AF</a>
 # 带前缀的地址不看语言头与 ?lang=。
 /zh-hans/	Accept-Language: en-US	200	-	text/html	-	<html lang=zh-Hans
 /en/?lang=zh-Hans	Accept-Language: zh-CN	200	-	text/html	-	<html lang=en
