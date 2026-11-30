@@ -1,7 +1,7 @@
 ---
 title: Privacy Policy
 description: Pure Writer does not collect your private information. This policy covers what the Android app queries, its permissions, third-party SDKs, backups, membership status sync, Fanhuaji conversion, and account cancellation.
-lastmod: 2026-11-29
+lastmod: 2026-11-30
 url: android/privacy/
 ---
 
@@ -15,6 +15,7 @@ url: android/privacy/
   「Third-party SDKs Used」里的支付宝 SDK 一条（Android 版只有一个正式渠道，各市场的安装包依赖相同，Google Play 的版本里也有支付宝 SDK）。
   隐私政策各语言的披露要一致：改简体版的披露时，英文版同一笔改动里跟着改。
   新增「Membership Status Sync」一节（与简体版的「会员状态的同步」同步新增），更新日期随之改动；这一节在旧页里没有，id 按标题写。
+  2026-11-30 「Pure Writer account email」一条末尾新增几句（与简体版同步新增）：会向账号邮箱发送少量产品动态邮件、每封可退订，经阿里云邮件推送（Alibaba Cloud Direct Mail）发出、只提供邮箱本身，更新日期随之改动。
   阿里云盘照 Android 版英文界面写作 Aliyun Drive。
   AI 功能不写进本政策：开启 AI 服务时 App 会先显示单独的条款（继续使用即视为接受），本政策不重复，只用「Basic Statement」末尾那一段概括这类另有条款的功能，不点名。
   「Links」一节列出链接到本页的地方：应用首页（旧地址 /home_en，已改为新的英文首页）与 Google Cloud 控制台的 OAuth 同意屏幕。
@@ -41,7 +42,7 @@ Pure Writer does not collect your private information. It only queries the follo
 
 - Reading IP information: To connect automatically to [Pure Writer Desktop](/en/desktop/) over your local network and sync documents with it, the Android app reads your local network (LAN) IP address after it starts. Your LAN IP address can only be reached from within your local network, and when connecting to the desktop app, Pure Writer generates two key pairs to verify each other's signatures and encrypt the data before anything is synced, so this is secure and does not touch your privacy. Until it connects to the desktop app, Pure Writer may read your LAN IP address from time to time. Rest assured, once it has connected to the desktop app, it stops reading the IP address, and if it never manages to connect, it automatically reads it less often.
 
-- Pure Writer account email: If you register a Pure Writer account in the app (this is not necessary), your email address will be collected; otherwise we could not keep a record of your Pro status. Registering a Pure Writer account currently requires only your email address as the account name, not your gender, nickname, or any other private information, so your email address is just an email address and is not linked to any other information related to your privacy.
+- Pure Writer account email: If you register a Pure Writer account in the app (this is not necessary), your email address will be collected; otherwise we could not keep a record of your Pro status. Registering a Pure Writer account currently requires only your email address as the account name, not your gender, nickname, or any other private information, so your email address is just an email address and is not linked to any other information related to your privacy. We occasionally send a small number of product update emails about Pure Writer (for example, a new platform or a major new feature) to this address. Every such email includes an unsubscribe link; one click unsubscribes you, and you will not receive them again. These emails are sent through Alibaba Cloud's Direct Mail service, and for this purpose we share only the email address itself with that service: it is just an email address, with no other information related to your privacy attached or linked to it.
 
 Some features of Pure Writer may come with their own terms. When you use these features, those terms take precedence.
 
@@ -101,6 +102,6 @@ If you have any questions about this policy, or encounter any problems and sugge
 
 <p class="meta">Published Date: July 1, 2017<br>
 Effective Date: July 1, 2017<br>
-Update Date: November 29, 2026</p>
+Update Date: November 30, 2026</p>
 
 <p class="company">Drakeet Co., Ltd.</p>
