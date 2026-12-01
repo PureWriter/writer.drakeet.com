@@ -1,61 +1,61 @@
 {
-  "version": "6.0.1",
-  "released": "2026-11-30",
+  "version": "6.0.2",
+  "released": "2026-12-01",
   "files": {
     "windows-x64": {
-      "name": "PureWriter-6.0.1-Windows-x64.exe",
-      "url": "https://kuromi.drakeet.cn/PureWriter-6.0.1-Windows-x64.exe",
-      "size": 95928624,
-      "sha256": "ce2e873cc1405e85057dc77f73e4ad1672b6f8af62c43463b2b202ed3b632a44"
+      "name": "PureWriter-6.0.2-Windows-x64.exe",
+      "url": "https://kuromi.drakeet.cn/PureWriter-6.0.2-Windows-x64.exe",
+      "size": 95932728,
+      "sha256": "0244d6884f9d67e6d609898e6382be6cc69a388e945341c78cf4f55ab288234e"
     },
     "macos-aarch64": {
-      "name": "PureWriter-6.0.1-macOS-aarch64.dmg",
-      "url": "https://kuromi.drakeet.cn/PureWriter-6.0.1-macOS-aarch64.dmg",
-      "size": 92042643,
-      "sha256": "06b86303418fb3f77ad4b8467a47a118592a3222c622aacd2be9185e17acfae1"
+      "name": "PureWriter-6.0.2-macOS-aarch64.dmg",
+      "url": "https://kuromi.drakeet.cn/PureWriter-6.0.2-macOS-aarch64.dmg",
+      "size": 93910758,
+      "sha256": "e71230c6157ecc68a28ec896b505865805c6ff75082b98e447245c72b720d145"
     },
     "macos-x64": {
-      "name": "PureWriter-6.0.1-macOS-x64.dmg",
-      "url": "https://kuromi.drakeet.cn/PureWriter-6.0.1-macOS-x64.dmg",
-      "size": 93631061,
-      "sha256": "00755cc6f5e66f75a18e9f176faab45cfe8b6539e1b93e44c41af99a5ba1f355"
+      "name": "PureWriter-6.0.2-macOS-x64.dmg",
+      "url": "https://kuromi.drakeet.cn/PureWriter-6.0.2-macOS-x64.dmg",
+      "size": 95208943,
+      "sha256": "c554301e665d3e2b49971b4f35b357bdeeaebe075ae3d009fb395e5e6788c4ad"
     }
   },
   "notes": {
     "zh-Hans": {
-      "version": "6.0.1",
+      "version": "6.0.2",
       "items": [
-        "Markdown 文章没有填标题时，正文开头的一级标题会作为它的名字，显示在标签页、侧栏、搜索结果等处，导出时也用作文件名。"
+        "macOS：应用图标适配了 macOS 26 及更新版本，不再被系统加上玻璃效果，深色模式下也有专门的深色图标。需要从官网重新下载完整的安装包安装才能看到新图标，自动更新无法更新图标。"
       ]
     },
     "zh-Hant": {
-      "version": "6.0.1",
+      "version": "6.0.2",
       "items": [
-        "Markdown 文章沒有填標題時，正文開頭的一級標題會作為它的名稱，顯示在分頁標籤、側欄、搜尋結果等處，匯出時也用作檔案名稱。"
+        "macOS：應用程式圖示已配合 macOS 26 或以上版本調整，不再被系統加上玻璃效果，深色模式下也有專屬的深色圖示。需要從官網重新下載完整的安裝檔安裝才看得到新圖示，自動更新無法更新圖示。"
       ]
     },
     "zh-HK": {
-      "version": "6.0.1",
+      "version": "6.0.2",
       "items": [
-        "Markdown 文章沒有填標題時，正文開頭的一級標題會作為它的名稱，顯示在分頁標籤、側欄、搜尋結果等處，匯出時也用作檔案名稱。"
+        "macOS：應用程式圖示已配合 macOS 26 或以上版本調整，不再被系統加上玻璃效果，深色模式下亦有專屬的深色圖示。需要從官網重新下載完整的安裝程式安裝才會看到新圖示，自動更新無法更新圖示。"
       ]
     },
     "en": {
-      "version": "6.0.1",
+      "version": "6.0.2",
       "items": [
-        "A Markdown document with no title now takes its name from the level 1 heading at the start of its text. The name appears on its tab, in the sidebar, in search results and elsewhere, and is used as the file name when you export."
+        "macOS: the app icon is updated for macOS 26 and later. The system no longer adds a glass effect to it, and it has its own dark version in Dark Mode. To get the new icon, download the full installer from our website again and reinstall; automatic updates can’t update the icon."
       ]
     },
     "ja": {
-      "version": "6.0.1",
+      "version": "6.0.2",
       "items": [
-        "タイトルが空の Markdown の文章は、本文の先頭にあるレベル 1 の見出しを名前として使うようになりました。タブやサイドバー、検索結果などに表示され、書き出すときのファイル名にもなります。"
+        "macOS：アプリのアイコンを macOS 26 以降に合わせて更新しました。システムによってガラス効果が加えられることがなくなり、ダークモードでは専用のダークアイコンになります。新しいアイコンにするには、公式サイトからインストーラー全体を改めてダウンロードし、インストールし直す必要があります。自動アップデートではアイコンは更新されません。"
       ]
     },
     "ru": {
-      "version": "6.0.1",
+      "version": "6.0.2",
       "items": [
-        "Документ Markdown без названия теперь получает имя из заголовка первого уровня в начале текста. Это имя видно на вкладке, на боковой панели, в результатах поиска и в других местах, а при экспорте используется как имя файла."
+        "macOS: значок приложения обновлён для macOS 26 и новее. Система больше не добавляет к нему эффект стекла, а в тёмном режиме у него есть собственный тёмный вариант. Чтобы получить новый значок, заново скачайте полный установщик с нашего сайта и переустановите приложение: автоматическое обновление не может заменить значок."
       ]
     }
   }
