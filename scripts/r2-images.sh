@@ -75,6 +75,8 @@ load_manifest() {
 	[[ -f "$MANIFEST" ]] || die "找不到清单 $MANIFEST"
 	while IFS= read -r line || [[ -n "$line" ]]; do
 		line_no=$((line_no + 1))
+		# 这一行之后的文件只由本站提供、不进 R2（清单文件头写了为什么）：上传与核对都只认它之前的条目。
+		[[ "$line" == "# r2: 以下不上传"* ]] && break
 		if [[ -z "${line//[[:space:]]/}" || "$line" == "#"* ]]; then
 			continue
 		fi

@@ -99,7 +99,7 @@ scripts/deploy.sh --indexnow-only   # 不部署，把正式站当前版本的全
 
 ### 5.3 R2 上的旧图片副本
 
-- `static/images/` 下的旧图片（清单 `ops/images.sha256`，43 个文件、7,214,775 字节）在 R2 的 kuromi 存储桶里有一份副本：对象键是 `writer/` 加清单里的路径，公开地址是 `https://kuromi.drakeet.cn/writer/images/…`，Content-Type 与 Cache-Control（`public, max-age=604800`）与本站 `/images/` 相同。2026-11-07 首次上传并核对通过。
+- `static/images/` 下的旧图片（清单 `ops/images.sha256`，43 个文件、7,214,775 字节）在 R2 的 kuromi 存储桶里有一份副本：对象键是 `writer/` 加清单里的路径，公开地址是 `https://kuromi.drakeet.cn/writer/images/…`，Content-Type 与 Cache-Control（`public, max-age=604800`）与本站 `/images/` 相同。2026-11-07 首次上传并核对通过。清单文末「r2: 以下不上传」一行之后的文件（2026-12-01 起有 Android Pro 页的两张桌面版配图）只由本站提供、不进 R2：中国大陆的用户可能连不通 Cloudflare，这两张由 Android 尽力预热、取不到时实时从本站加载；脚本读到那一行就停。
 - 用途：Android 从带新图片加载器的版本起先从这里取稿纸与 Pro 图片，失败或字节不对再回到本站（`docs/egress-offloading.md` 第七节）。本站的 `/images/` 照旧原样提供，旧版本与站外引用不受这份副本影响。
 - 在官网仓库主目录里运行，需要本机 aws CLI 配好 `cloudflare-r2` profile（Drakeet 的 Mac）：
 
