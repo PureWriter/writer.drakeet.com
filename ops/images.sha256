@@ -7,6 +7,10 @@
 # 来源：42 个与旧站提交 069a297 的 images/ 逐字节一致；86e2ff85gy1gqlo1gmetxj21kw0rs46f.jpg 是 2026-10-27 从首页撤下的横幅，
 # 从 git 历史取回，与引入它的旧提交 9287f64 逐字节一致（4.8）。不要为了让检查通过而重新生成这份清单。
 #
+# 2026-12-01 新增 images/pro/desktop-dark-zh.webp 与 desktop-dark-en.webp：Android 付费页「Pro 特权介绍」的桌面版配图，按固定地址写进 APK，
+# 理由同上，只能按原路径、原字节发布。字节取自下载页截图经 Hugo 处理后的产物（当时的 img/desktop2dark_hu_10abe8c1f16dc13a.webp、
+# img/desktop2dark_en_hu_30f04d436a6f39fe.webp），带指纹的地址会随处理参数变化，不能写进 APK。
+#
 # 格式：每行「sha256  路径」，路径相对于构建产物的根目录（也就是相对于 static/）；以 # 开头的行与空行是注释。
 b1b705e86ab4732b2c8e4fc36deca38590a01439422fa8dab0a35ab3934a22ae  images/002t9pMVgy1guwmyramybj61pa0vy4a102.jpg
 53b8f21832be8d2e4a3c25d9d2d663f31e86b805b544390d32d340d4fd52b092  images/002t9pMVgy1guwmytse9hj61f80q6wkt02.jpg
@@ -51,3 +55,5 @@ d5d83296c8850dd6bc22937503091cdf8d45ae9175f8510bb17eabae1182083d  images/pro/en/
 7e0f54c43fa3082e22b55ea43524fc2047e7af601e425f812b8ed1b9c0218daa  images/pro/en/6.webp
 7550b21022fddd2e5072821e94f1d354f3e3ed0b89eb57eec0a64946d25c9a33  images/pro/en/PureWriterDesktop.webp
 cb2578240e22b1cac77c9051abbedd7c2c2b6f2062ca6f4b1201824437e00383  images/pro/en/PureWriterDesktopDark.webp
+abcae37c5250115a63489bf4a728228eeef96b5dffe938162df721902e091e31  images/pro/desktop-dark-en.webp
+709149ba980e937a7220fd88c0a2c2ce4517e7f06ae062c6baf6a45475a71bba  images/pro/desktop-dark-zh.webp

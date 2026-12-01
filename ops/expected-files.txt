@@ -68,6 +68,8 @@ images/pro/5.webp
 images/pro/6.webp
 images/pro/PureWriterDesktop.webp
 images/pro/PureWriterDesktopDark.webp
+images/pro/desktop-dark-en.webp
+images/pro/desktop-dark-zh.webp
 images/pro/en/0.webp
 images/pro/en/1.webp
 images/pro/en/2.webp
