@@ -1,67 +1,61 @@
 {
-  "version": "6.0.3",
+  "version": "6.0.4",
   "released": "2026-12-03",
   "files": {
     "windows-x64": {
-      "name": "PureWriter-6.0.3-Windows-x64.exe",
-      "url": "https://kuromi.drakeet.cn/PureWriter-6.0.3-Windows-x64.exe",
-      "size": 85033264,
-      "sha256": "ae907a81c7c2edb1df21b000869521840a37c4d68488993c879c5a00a950f4d9"
+      "name": "PureWriter-6.0.4-Windows-x64.exe",
+      "url": "https://kuromi.drakeet.cn/PureWriter-6.0.4-Windows-x64.exe",
+      "size": 90906936,
+      "sha256": "c1280a2fb053d9c59f6fa64ab2eda995f4f7c4513f115346aef19cdcbf4459b7"
     },
     "macos-aarch64": {
-      "name": "PureWriter-6.0.3-macOS-aarch64.dmg",
-      "url": "https://kuromi.drakeet.cn/PureWriter-6.0.3-macOS-aarch64.dmg",
-      "size": 82977791,
-      "sha256": "81202bb60ffdeced68d0c140d9b0e5b8dc68354268b09e07072e4f5b360a9896"
+      "name": "PureWriter-6.0.4-macOS-aarch64.dmg",
+      "url": "https://kuromi.drakeet.cn/PureWriter-6.0.4-macOS-aarch64.dmg",
+      "size": 88876575,
+      "sha256": "5c3856644ef326280c110ad6c9852922c11bd9b8eea68ca25d39f4af6398c25d"
     },
     "macos-x64": {
-      "name": "PureWriter-6.0.3-macOS-x64.dmg",
-      "url": "https://kuromi.drakeet.cn/PureWriter-6.0.3-macOS-x64.dmg",
-      "size": 84239324,
-      "sha256": "bce7553eaa1269a54b959d9f47a18d828305f691e1d6a06d8787e4d158f78ee2"
+      "name": "PureWriter-6.0.4-macOS-x64.dmg",
+      "url": "https://kuromi.drakeet.cn/PureWriter-6.0.4-macOS-x64.dmg",
+      "size": 90140287,
+      "sha256": "76c0192e36ffc9f21189238b221f2319a8c74b95b6d8c70529f55a3e4b7024dd"
     }
   },
   "notes": {
     "zh-Hans": {
-      "version": "6.0.3",
+      "version": "6.0.4",
       "items": [
-        "双击侧栏里的文章或标签页，就能修改文章的标题。",
-        "修复 Markdown 预览中，图片与文字同在一段或前面带缩进时，图片下方多出大片空白的问题。"
+        "修复从旧版本自动更新到 6.0.3 之后无法启动的问题。"
       ]
     },
     "zh-Hant": {
-      "version": "6.0.3",
+      "version": "6.0.4",
       "items": [
-        "按兩下側欄裡的文章或分頁標籤，就能修改文章的標題。",
-        "修正 Markdown 預覽中，圖片與文字在同一段或前面有縮排時，圖片下方多出大片空白的問題。"
+        "修正從舊版本自動更新到 6.0.3 之後無法啟動的問題。"
       ]
     },
     "zh-HK": {
-      "version": "6.0.3",
+      "version": "6.0.4",
       "items": [
-        "雙擊側欄裡的文章或分頁標籤，就能修改文章的標題。",
-        "修正 Markdown 預覽中，圖片與文字在同一段或前面有縮排時，圖片下方多出大片空白的問題。"
+        "修正從舊版本自動更新到 6.0.3 之後無法啟動的問題。"
       ]
     },
     "en": {
-      "version": "6.0.3",
+      "version": "6.0.4",
       "items": [
-        "Double-click a document in the sidebar, or its tab, to edit its title.",
-        "Fixed a large blank space below an image in the Markdown preview when the image shares a paragraph with text or is indented."
+        "Fixed an issue where the app couldn’t start after updating automatically from an earlier version to 6.0.3."
       ]
     },
     "ja": {
-      "version": "6.0.3",
+      "version": "6.0.4",
       "items": [
-        "サイドバーの文章やタブをダブルクリックすると、タイトルを編集できます。",
-        "Markdown のプレビューで、画像が文字と同じ段落にあるときや字下げされているときに、画像の下に大きな空白ができる問題を修正しました。"
+        "以前のバージョンから 6.0.3 に自動アップデートした後、アプリを起動できなくなる問題を修正しました。"
       ]
     },
     "ru": {
-      "version": "6.0.3",
+      "version": "6.0.4",
       "items": [
-        "Двойным щелчком по документу на боковой панели или по его вкладке теперь можно изменить его название.",
-        "Исправлено большое пустое место под изображением в предпросмотре Markdown, когда изображение стоит в одном абзаце с текстом или с отступом."
+        "Исправлена ошибка, из-за которой приложение не запускалось после автоматического обновления с предыдущей версии до 6.0.3."
       ]
     }
   }
