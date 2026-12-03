@@ -1,61 +1,67 @@
 {
-  "version": "6.0.2",
-  "released": "2026-12-01",
+  "version": "6.0.3",
+  "released": "2026-12-03",
   "files": {
     "windows-x64": {
-      "name": "PureWriter-6.0.2-Windows-x64.exe",
-      "url": "https://kuromi.drakeet.cn/PureWriter-6.0.2-Windows-x64.exe",
-      "size": 95932728,
-      "sha256": "0244d6884f9d67e6d609898e6382be6cc69a388e945341c78cf4f55ab288234e"
+      "name": "PureWriter-6.0.3-Windows-x64.exe",
+      "url": "https://kuromi.drakeet.cn/PureWriter-6.0.3-Windows-x64.exe",
+      "size": 85033264,
+      "sha256": "ae907a81c7c2edb1df21b000869521840a37c4d68488993c879c5a00a950f4d9"
     },
     "macos-aarch64": {
-      "name": "PureWriter-6.0.2-macOS-aarch64.dmg",
-      "url": "https://kuromi.drakeet.cn/PureWriter-6.0.2-macOS-aarch64.dmg",
-      "size": 93910758,
-      "sha256": "e71230c6157ecc68a28ec896b505865805c6ff75082b98e447245c72b720d145"
+      "name": "PureWriter-6.0.3-macOS-aarch64.dmg",
+      "url": "https://kuromi.drakeet.cn/PureWriter-6.0.3-macOS-aarch64.dmg",
+      "size": 82977791,
+      "sha256": "81202bb60ffdeced68d0c140d9b0e5b8dc68354268b09e07072e4f5b360a9896"
     },
     "macos-x64": {
-      "name": "PureWriter-6.0.2-macOS-x64.dmg",
-      "url": "https://kuromi.drakeet.cn/PureWriter-6.0.2-macOS-x64.dmg",
-      "size": 95208943,
-      "sha256": "c554301e665d3e2b49971b4f35b357bdeeaebe075ae3d009fb395e5e6788c4ad"
+      "name": "PureWriter-6.0.3-macOS-x64.dmg",
+      "url": "https://kuromi.drakeet.cn/PureWriter-6.0.3-macOS-x64.dmg",
+      "size": 84239324,
+      "sha256": "bce7553eaa1269a54b959d9f47a18d828305f691e1d6a06d8787e4d158f78ee2"
     }
   },
   "notes": {
     "zh-Hans": {
-      "version": "6.0.2",
+      "version": "6.0.3",
       "items": [
-        "macOS：应用图标适配了 macOS 26 及更新版本，不再被系统加上玻璃效果，深色模式下也有专门的深色图标。需要从官网重新下载完整的安装包安装才能看到新图标，自动更新无法更新图标。"
+        "双击侧栏里的文章或标签页，就能修改文章的标题。",
+        "修复 Markdown 预览中，图片与文字同在一段或前面带缩进时，图片下方多出大片空白的问题。"
       ]
     },
     "zh-Hant": {
-      "version": "6.0.2",
+      "version": "6.0.3",
       "items": [
-        "macOS：應用程式圖示已配合 macOS 26 或以上版本調整，不再被系統加上玻璃效果，深色模式下也有專屬的深色圖示。需要從官網重新下載完整的安裝檔安裝才看得到新圖示，自動更新無法更新圖示。"
+        "按兩下側欄裡的文章或分頁標籤，就能修改文章的標題。",
+        "修正 Markdown 預覽中，圖片與文字在同一段或前面有縮排時，圖片下方多出大片空白的問題。"
       ]
     },
     "zh-HK": {
-      "version": "6.0.2",
+      "version": "6.0.3",
       "items": [
-        "macOS：應用程式圖示已配合 macOS 26 或以上版本調整，不再被系統加上玻璃效果，深色模式下亦有專屬的深色圖示。需要從官網重新下載完整的安裝程式安裝才會看到新圖示，自動更新無法更新圖示。"
+        "雙擊側欄裡的文章或分頁標籤，就能修改文章的標題。",
+        "修正 Markdown 預覽中，圖片與文字在同一段或前面有縮排時，圖片下方多出大片空白的問題。"
       ]
     },
     "en": {
-      "version": "6.0.2",
+      "version": "6.0.3",
       "items": [
-        "macOS: the app icon is updated for macOS 26 and later. The system no longer adds a glass effect to it, and it has its own dark version in Dark Mode. To get the new icon, download the full installer from our website again and reinstall; automatic updates can’t update the icon."
+        "Double-click a document in the sidebar, or its tab, to edit its title.",
+        "Fixed a large blank space below an image in the Markdown preview when the image shares a paragraph with text or is indented."
       ]
     },
     "ja": {
-      "version": "6.0.2",
+      "version": "6.0.3",
       "items": [
-        "macOS：アプリのアイコンを macOS 26 以降に合わせて更新しました。システムによってガラス効果が加えられることがなくなり、ダークモードでは専用のダークアイコンになります。新しいアイコンにするには、公式サイトからインストーラー全体を改めてダウンロードし、インストールし直す必要があります。自動アップデートではアイコンは更新されません。"
+        "サイドバーの文章やタブをダブルクリックすると、タイトルを編集できます。",
+        "Markdown のプレビューで、画像が文字と同じ段落にあるときや字下げされているときに、画像の下に大きな空白ができる問題を修正しました。"
       ]
     },
     "ru": {
-      "version": "6.0.2",
+      "version": "6.0.3",
       "items": [
-        "macOS: значок приложения обновлён для macOS 26 и новее. Система больше не добавляет к нему эффект стекла, а в тёмном режиме у него есть собственный тёмный вариант. Чтобы получить новый значок, заново скачайте полный установщик с нашего сайта и переустановите приложение: автоматическое обновление не может заменить значок."
+        "Двойным щелчком по документу на боковой панели или по его вкладке теперь можно изменить его название.",
+        "Исправлено большое пустое место под изображением в предпросмотре Markdown, когда изображение стоит в одном абзаце с текстом или с отступом."
       ]
     }
   }
