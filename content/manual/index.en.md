@@ -1,7 +1,7 @@
 ---
 title: Pure Writer User Manual
 description: This manual introduces the features of Pure Writer for Android, iOS, and desktop (Windows and macOS), and helps you troubleshoot and solve problems you run into in everyday use.
-lastmod: 2026-11-29
+lastmod: 2026-12-11
 ---
 
 <!--
@@ -137,7 +137,7 @@ The manual has five parts: [Pure Writer Q&A](#pure-writer-qa), [Pure Writer Back
   - [How do I restore documents from my old device on a new one?](#restore-articles-from-old-device-to-new-device)
   - [Why do I still see the starting documents after restoring a backup on a new device?](#only-initial-articles-are-present-after-restoring-a-backup-on-new-device)
   - [What’s the difference between incremental and full backups in the backup list?](#whats-the-difference-between-incremental-and-full-backups-in-the-backup-list)
-  - [Why don’t images in Markdown documents show after I restore a backup?](#why-dont-images-in-markdown-documents-show-after-i-restore-a-backup)
+  - [Why don’t images in my documents show up after I restore a backup?](#why-dont-images-in-markdown-documents-show-after-i-restore-a-backup)
   - [Does Pure Writer sync automatically?](#does-pure-writer-support-automatic-sync)
   - [Does sync happen in real time?](#why-there-isnt-a-fully-automatic-cloud-sync-mode)
   - [Are backups merged automatically when I use several devices?](#is-backup-content-automatically-merged-when-using-multiple-devices)
@@ -418,7 +418,7 @@ For now, the editors in Pure Writer for Android, iOS, and desktop have no option
 - **iOS**: The text color in the editor follows Light or Dark Mode and can’t be customized.
 - **Desktop**: The text color follows the theme you choose and can’t be changed on its own.
 
-To change the color of only part of a document, use the `<font color>` tag in a Markdown document. It works in the Markdown preview on Android and iOS; see [Text color](#text-color) for how to write it.
+To change the color of only part of a document, use the `<font color>` tag in a Markdown document. The tag works in all three apps’ Markdown previews; see [Text color](#text-color) for how to write it.
 
 ### How do I redo something I undid by mistake? {#redo-content-that-was-mistakenly-undone}
 
@@ -451,10 +451,12 @@ For more about typewriter mode, see [What is typewriter mode?](#typewriter-mode)
 ### Can I export to .docx, .epub, or other formats? {#is-it-possible-to-save-the-article-as-docx-or-epub}
 
 - **Android and iOS**: Yes.
-  - A single document: on Android, tap “More” (⋮) on the top bar and choose “Preview & export…”; on iOS, tap “⋯” on the right of the top bar to open the panel and choose “Preview & Save as PDF, Long Image, DOCX, EPUB…”. You can save it as a TXT, MD, PDF, DOCX, or EPUB file, or as a long image or a set of short images. On Android, this requires Pure Writer Pro (you can try it once without Pro).
-  - A whole book: choose “Export as one book” on Android or “Merge and Export Book” on iOS from the sidebar menu to export it as a TXT, DOCX, or EPUB file. On Android, this requires Pure Writer Pro and manual sorting.
-  - All content (Android 31.1.0 and iOS 1.0.8 or later): tap “Export all content” in “Settings › Backup & cloud sync” on Android, or “Export All Content” in “Settings › Backup & Cloud Sync” on iOS, to export every book except the Trash as one ZIP file, organized the same way as on desktop (see below). Pure Writer Pro isn’t required.
-- **Desktop** (6.0.0 or later): For now, you can only export all your content at once; you can’t export a single document or export to DOCX or EPUB. Click “Export All Content…” at the bottom of the “Backup and sync” window to export every book except the Trash as one ZIP file: each book and folder becomes a folder, plain text documents become TXT files, Markdown documents become MD files, and images used in a Markdown document go into an Assets folder next to it. The exported file is for reading and using in other apps. It isn’t a backup, so you can’t restore from it.
+  - A single document — on Android, tap “More” (⋮) on the top bar and choose “Preview & export…”. On iOS, tap “⋯” on the right of the top bar to open the panel and choose “Preview & Save as PDF, Long Image, DOCX, EPUB…”. You can save the document as TXT or MD, depending on its format, or export it as PDF, DOCX, EPUB, a long image, or a set of short images. On Android, this requires Pure Writer Pro (you can try it once without Pro). Starting with Android 33.0.0 and iOS 1.0.23, images in plain text documents also appear in the preview and in long images, sets of short images, PDFs, DOCX files, and EPUBs. Saving or sharing a single plain text document as TXT keeps only the text.
+  - A whole book — choose “Export as one book” on Android or “Merge and Export Book” on iOS from the sidebar menu to export it as a TXT, DOCX, or EPUB file. On Android, this requires Pure Writer Pro and manual sorting. Starting with Android 33.0.0 and iOS 1.0.23, book exports to DOCX and EPUB also include images from plain text documents.
+  - All content (Android 31.1.0 and iOS 1.0.8 or later) — tap “Export all content” in “Settings › Backup & cloud sync” on Android, or “Export All Content” in “Settings › Backup & Cloud Sync” on iOS, to export every book except the Trash as one ZIP file. Pure Writer Pro isn’t required. Starting with Android 33.0.0 and iOS 1.0.23, the ZIP also includes images from plain text documents, organized the same way as on desktop (see below).
+- **Desktop** (6.0.0 or later) — Click “Export All Content…” at the bottom of the “Backup and sync” window to export every book except the Trash as one ZIP file. Books and sections have their own folders, plain text documents are saved as TXT, and Markdown documents are saved as MD. Local images used in Markdown documents go in an `Assets` folder alongside those documents. With 7.0.0 or later, this also includes local images used in plain text documents. Desktop currently has no single-document export or export to PDF, DOCX, EPUB, long images, or sets of short images.
+
+To bring your documents and their packaged images back into Pure Writer, open the ZIP from “Export All Content” with “Import from other apps”. Use a Pure Writer backup file if you’re restoring a backup.
 
 ### Exported TXT files show garbled text in a reader app {#articles-exported-by-this-app-cannot-be-displayed-correctly-in-other-apps}
 
@@ -596,7 +598,7 @@ When you export to a text file, Markdown documents are exported as .md and plain
 - **Android**: Tap the `M↓` icon on the right of the top bar (it shows that the document is in Markdown) to switch it to plain text.
 - **iOS**: Tap the button that shows `M↓` in the top-right corner of the editor and choose “Switch to Plain Text” from the menu.
 
-Switching to plain text doesn’t remove the Markdown marks from the text.
+Switching to plain text keeps the Markdown marks in the document. With Android 33.0.0 and iOS 1.0.23 or later, saving or sharing a single document as TXT removes references to local images.
 
 ### Can I use Markdown and LaTeX in Pure Writer? {#use-markdown--latex-in-the-app}
 
@@ -604,7 +606,7 @@ Yes. Each document can be switched between plain text and Markdown (see [What is
 
 - **Android**: Supports Markdown, some HTML tags (such as underline, `<u>text</u>`), and LaTeX formulas, both inline and on their own lines (see [Formulas](#formulas) for how to write them). To see the rendered result, tap the small `M↓` button next to ⊕ in the bottom-right corner to switch between editing and preview.
 - **iOS**: Markdown syntax is highlighted while you edit; images, LaTeX formulas, tables, and some HTML tags are rendered in preview and export. To see the rendered result, tap “⋯” on the right of the top bar to open the panel and choose “Preview & Save as PDF, Long Image, DOCX, EPUB…”.
-- **Desktop**: You can switch a document to Markdown and edit its source, but rendered preview isn’t available for now.
+- **Desktop** (5.4.0 or later): Open “Editor and Preview” at the right end of the tab bar to see the formatted result as you write. The preview supports images, tables, LaTeX formulas, and some HTML tags.
 
 If you’d like to try Markdown, you can read the [Markdown tutorial](/zh-hans/markdown/) written by the developer (in Chinese), or the [Pure Writer Markdown User Guide](#pure-writer-markdown-user-guide) in this manual. For more questions about using Markdown, see the [Pure Writer Markdown FAQ](#pure-writer-markdown-faq).
 
@@ -618,11 +620,11 @@ The Markdown panel gathers common Markdown marks, such as headings, bold, italic
 
 ### Can Pure Writer render Markdown as I type? {#is-it-possible-to-render-markdown-in-real-time-in-this-app}
 
-For now, none of the three apps offers WYSIWYG editing that hides Markdown marks as you write; while editing, you always see the Markdown source:
+All three apps keep the original Markdown marks visible while you edit. Open the preview to see the formatted result.
 
 - **Android**: The editor shows the Markdown source, and you can switch to preview at any time to see the rendered result.
 - **iOS**: Markdown syntax is highlighted while you edit, so headings, emphasis, code, quotes, and links stand out, but the marks stay visible. Images, formulas, and tables are rendered on the preview and export page.
-- **Desktop**: You edit the Markdown source only, and rendered preview isn’t available for now.
+- **Desktop** (5.4.0 or later): Click “Editor and Preview” at the right end of the tab bar. The formatted preview beside the editor updates as you write.
 
 ### The app takes a long time to open {#it-takes-too-much-time-to-open-the-app}
 
@@ -640,12 +642,10 @@ Please don’t uninstall and reinstall Pure Writer because of this. On iOS, dele
 
 ### Can I make text bold or insert images? {#is-it-possible-to-insert-bold-text-or-images-in-articles}
 
-Pure Writer saves your text as plain text, and its editor doesn’t support rich text: you can’t make text bold or embed images in it the way you can in a word processor. Rich text would make the editor far more complex, and the more complex it is, the more likely things go wrong, so Pure Writer focuses on plain text writing and has no plans to support rich text editing for now.
+Pure Writer saves your text as plain text, and its editor doesn’t support rich text: you can’t make text bold the way you can in a word processor. Rich text would make the editor far more complex, and the more complex it is, the more likely things go wrong, so Pure Writer focuses on plain text writing and has no plans to support rich text editing for now.
 
-When you need bold text, images, or other formatting, you can switch the document to Markdown, which marks formatting with plain text, such as `**bold**`:
-
-- **Android and iOS**: You can insert images into Markdown documents (see [Insert images](#insert-images)). Images you pick from your device are saved in Pure Writer’s “Image Assets”, and once you connect a cloud drive, they go to your cloud drive with backups and cloud sync. The preview page and export (long images, PDF, DOCX, EPUB, and more) show the formatted result; on Android, they require Pure Writer Pro. You can also copy the text as rich text or HTML to paste into other apps.
-- **Desktop**: You can edit Markdown source and insert images, but the formatted result isn’t displayed for now, and images aren’t shown in the text.
+- **Make text bold**: Switch the document to Markdown, mark the text with `**bold**`, then open the preview to see the result. On Android and iOS, you can also copy Markdown text as rich text or HTML to paste it into another app.
+- **Insert images**: Starting with Android 33.0.0, iOS 1.0.23, and Desktop 7.0.0, you can insert local images in both plain text and Markdown documents. In plain text documents, the images appear right in the editor. See [Insert images](#insert-images) for instructions for each app.
 
 If you’d like to try Markdown, you can read the [Markdown tutorial](/zh-hans/markdown/) written by the developer (in Chinese), or the [Pure Writer Markdown User Guide](#pure-writer-markdown-user-guide) in this manual.
 
@@ -774,7 +774,7 @@ If you don’t set up cloud backup for now, please regularly save copies of your
 - **iOS**: Dropbox, OneDrive, and AliyunDrive. There’s also “Back Up to iCloud”: when iCloud is available on the system, it’s on by default and automatically saves a copy of your backups to your own iCloud, for restoring after you switch devices or reinstall the app. It can be used together with a cloud drive, but it can be restored only in Pure Writer for iOS, and it doesn’t sync what you’re editing.
 - **Desktop**: OneDrive, Dropbox, and AliyunDrive.
 
-OneDrive, Dropbox, and AliyunDrive are supported on all three apps, and they’re also the only services that support cloud backup and cloud sync of images in Markdown documents. To sync between devices, every device must use the same cloud drive and sign in to the same account.
+OneDrive, Dropbox, and AliyunDrive are supported on all three apps, and they’re also the only services that support cloud backup and cloud sync of images in your documents. To sync between devices, every device must use the same cloud drive and sign in to the same account.
 
 Apart from the services above, Pure Writer doesn’t support other cloud drives.
 
@@ -846,9 +846,9 @@ The backup list has two groups, “Incremental backups” and “Full backups”
 
 Incremental backup files can’t be used on their own to restore. To keep a moment for the long term, or to take it to another device, save it as a full backup: on Android, touch and hold the row and tap “Save as full backup” in “Details”; on iOS, tap “⋯” next to the row in “Cloud Drive › Cloud Backups”; on desktop, right-click the row. Saved full backups aren’t cleaned up automatically; they’re kept until you delete them.
 
-### Why don’t images in Markdown documents show after I restore a backup?
+### Why don’t images in my documents show up after I restore a backup? {#why-dont-images-in-markdown-documents-show-after-i-restore-a-backup}
 
-Images inserted into Markdown documents aren’t in the backup file: a backup only records which images there are, and the images themselves are uploaded separately to your connected cloud drive (OneDrive, Dropbox, or AliyunDrive). After you connect the same cloud drive account on the new device, images are downloaded automatically when they need to be shown, or you can tap “Download All” in “Image Assets”. If images are still missing, make sure the images on the old device were uploaded to the cloud drive: on phones, images are uploaded automatically only over Wi-Fi by default.
+A backup file contains the text of your documents and their image references, but it doesn’t include the images themselves. The local images you insert are uploaded separately to your connected cloud drive (OneDrive, Dropbox, or AliyunDrive). When you connect the same cloud drive account on your new device, images are downloaded as needed if your network settings allow it. You can also tap “Download All” in “Image Assets”. If images are still missing, check that they were uploaded from your old device. By default, phones upload images automatically only over Wi-Fi.
 
 WebDAV and Google Drive on Android, and “Back Up to iCloud” on iOS, don’t save images, so if you back up only in these ways, images don’t come back with the backup. For other problems with images syncing between devices, see [Why don’t images show on my other device?](#why-dont-images-show-on-my-other-device)
 
@@ -978,10 +978,10 @@ If you use cloud sync on several devices, switch first on the device with the la
 Markdown is a way of marking formatting in plain text: you still write plain text, using symbols such as `#` and `*` to mark headings, bold text, and other formatting, and the text is shown neatly formatted when you preview or export it. In Pure Writer, you can choose plain text or Markdown for each document separately.
 
 - **Android**: Tap the `TXT` icon on the right of the top bar. When the icon changes to `M↓`, the document has switched to Markdown. In a Markdown document, tap the `M↓` icon at the left end of the shortcut bar to open the Markdown panel, and tap the small `M↓` button next to ⊕ in the bottom-right corner to switch between editing and preview. “Preview & export…” also shows the formatted result.
-- **iOS**: Tap the button in the top-right corner of the editor (it normally shows the format of the current document) and choose “Switch to Markdown”. In a Markdown document, tap the leftmost button on the shortcut bar to open the “Markdown Panel”. While you edit, headings, emphasis, code, quotes, and links are colored, and the marks stay visible; if you don’t want this, turn off “Highlight Markdown Syntax While Editing” in “Settings › Markdown Options”. To see the formatted result, use “Preview & Save as PDF, Long Image, DOCX, EPUB…”.
-- **Desktop**: Click the button that shows “Plain text” in the status bar at the bottom of the window and choose “Markdown”; you can also right-click a document in the sidebar, or the editor’s tab, and choose “Switch to Markdown”. Pure Writer Desktop doesn’t render Markdown for now; the text is shown as is.
+- **iOS**: Tap the button in the top-right corner of the editor (it normally shows the format of the current document) and choose “Switch to Markdown”. In a Markdown document, tap the leftmost button on the shortcut bar to open the “Markdown Panel”. While you edit, headings, emphasis, code, quotes, and links are colored, and the marks stay visible; if you don’t want this, turn off “Highlight Markdown Syntax While Editing” in “Settings › Markdown Options”. Tap the `M↓` button at the bottom of the editor to see the formatted result. “Preview & Save as PDF, Long Image, DOCX, EPUB…” also shows it.
+- **Desktop**: Click the button that shows “Plain text” in the status bar at the bottom of the window and choose “Markdown”; you can also right-click a document in the sidebar, or the editor’s tab, and choose “Switch to Markdown”. In 5.4.0 or later, you can open “Editor and Preview” at the right end of the tab bar.
 
-The results described below refer to preview and export on Android and iOS; where the two differ, it’s noted.
+The examples below describe the Markdown preview in all three apps and export on Android and iOS. Differences between the apps are noted where relevant.
 
 #### Note {#note}
 
@@ -1005,7 +1005,7 @@ The results described below refer to preview and export on Android and iOS; wher
    Second paragraph
    ```
 
-   In Pure Writer, treating a single line break as a line break is on by default, so pressing Enter once breaks the line when rendered, and this guide is written with this setting on. When it’s off, two lines separated by just one line break are joined into one line. On iOS, this setting is “Treat Single Newlines as Line Breaks” in “Settings › Markdown Options”; on Android, it’s called “GFM line breaks / Soft break adds new line” in Fine-tuning.
+   In Pure Writer, treating a single line break as a line break is on by default, so pressing Enter once breaks the line when rendered, and this guide is written with this setting on. When it’s off, two lines separated by just one line break are joined into one line. On iOS, this setting is “Treat Single Newlines as Line Breaks” in “Settings › Markdown Options”. On desktop, it’s “Treat single newlines as line breaks” under “Markdown options” in the Settings menu. On Android, it’s “GFM line breaks / Soft break adds new line” in Fine-tuning.
 
 ### Syntax at a glance {#guide}
 
@@ -1077,7 +1077,7 @@ Start a line with a greater-than sign `>` and a space: `> Quoted text`.
 
 Markdown itself has no syntax for superscript or subscript; use HTML tags instead: `<sup>…</sup>` for superscript and `<sub>…</sub>` for subscript, as in `a quotation<sup>[1]</sup>` and `C<sub>2</sub>H<sub>5</sub>OH`.
 
-Only the preview on Android supports these two tags; when exporting to EPUB or DOCX, they’re written out as is. Pure Writer for iOS shows them as is.
+These two tags work in the Android and desktop previews. EPUB and DOCX exports on Android keep the original tags. Pure Writer for iOS shows them as written.
 
 #### Aligning text left, center, or right {#text-alignment}
 
@@ -1095,19 +1095,27 @@ On Android, a paragraph that starts with such a tag is displayed as HTML: Markdo
 
 #### Insert images {#insert-images}
 
-The format is `![image description](image address)`: write a description of the image in the brackets, which can be left empty, and the address of the image in the parentheses, which can be a link to an online image or an image in Pure Writer’s “Image Assets”. To set the display width, use an HTML tag, such as `<img src="image address" width="300">`.
+Starting with Android 33.0.0, iOS 1.0.23, and Desktop 7.0.0, you can insert local images in both plain text and Markdown documents.
 
-- **Android**: Tap the image item in the Markdown panel to enter a link to an online image, or choose one from Image Assets or your local images.
-- **iOS**: Tap “Image” in the Markdown panel to choose from Photos, Files, or Image Assets, or enter a link to an image. Pure Writer for iOS shows only online images whose addresses start with `https`.
-- **Desktop**: Right-click in the text of a Markdown document and choose “Insert image…”; you can also drag an image into the text or paste it. Pure Writer Desktop doesn’t show images in the text.
+- **Android**: In a plain text document, tap the image button at the far left of the shortcut bar. In either format, you can choose “Insert image” from the editing menu, paste an image, insert one from your keyboard app, or drag one in from another app. The image item in the Markdown panel lets you enter a link to an online image or pick an image from Image Assets or your device. Inserting and replacing local images are Pure Writer Pro features. The 10 free tries are shared across both formats. Images you’ve already inserted and online image addresses you enter manually are unaffected.
+- **iOS**: In a plain text document, tap the image button at the far left of the shortcut bar. In either format, you can choose “Insert Image” from the editing menu or paste an image directly. In the Markdown panel, tap “Image” to choose an image from Photos, Files, or Image Assets, or enter a link. Pure Writer for iOS displays only online images with `https` addresses.
+- **Desktop**: Right-click in the text and choose “Insert image…”, or drag or paste an image into the document. Inserting and replacing images is free.
 
-An image you choose from your device is copied into “Image Assets” and written as `Assets/file name` in the text, so moving or deleting the original image file afterward doesn’t affect it. Once you connect a cloud drive, Image Assets go to your cloud drive with backups and cloud sync, so you can get them back on other devices too. Pure Writer for Android doesn’t sync images when using Google Drive or WebDAV, and “Back Up to iCloud” on iOS doesn’t include images.
+Images you pick from your device are copied to “Image Assets”. The document is still saved as text, with a reference such as `![description](Assets/file-name)` pointing to the image. You can move or delete the original file afterward and the image will still display. Images don’t count toward the word count in either format.
 
-Images inserted with a local path on the phone in early versions of Pure Writer for Android aren’t synced to your cloud drive. When this happens, the Image Assets page tells you, and you can use “Move Markdown images into Image Assets” to bring them into Image Assets.
+In a **plain text document**, an image appears right in the text and moves with it like a character. You can copy, cut, paste, or drag it, and undo inserting, replacing, or removing an image in one step. A placeholder appears while an image is waiting to download. If you’ve connected a cloud drive that supports image sync, the image downloads automatically when your network settings allow it.
 
-Saving as an .md file includes only the text, not the images. To take the images to another app as well, export your Image Assets in “Settings › Image Assets” on Android or iOS.
+Touch and hold an image on Android or iOS, or right-click it on desktop, to view it, copy it, replace it, show it in Image Assets, remove it, or adjust its corners. You can also share the image on Android or iOS. On desktop, you can choose “Show in Finder” or “Show in File Explorer”. Removing an image from the document removes that occurrence and keeps the image in Image Assets.
 
-When you use online images, preview and export download them from their addresses. Please choose an image host you can trust, and take care to protect your privacy.
+Images have smooth, rounded corners by default. Choose “Adjust corners” on Android or “Adjust Corners” on iOS from the image menu, or open “Image corners” or “Image Corners” from the main Settings screen. On desktop, choose “Adjust corners…” from the image menu or “Image corners…” just below “Suggest compression when inserting” in the Settings menu. You can change the radius and smoothness, or set the radius to 0 for square corners. This setting applies to all documents on this device, including previews and the long images, sets of short images, and PDFs you export on Android or iOS.
+
+In a **Markdown document**, open the preview to view images. On all three platforms, the editor shows only the image markup. To write the markup yourself, use `![image description](image address)`. You can leave the description empty and put an Image Assets path or an online image link in parentheses. To set the display width, use an HTML tag such as `<img src="image address" width="300">`. Previews and mobile exports load online images from their addresses, so choose a source you trust.
+
+If you open a plain text document with images in an older version, you’ll see text such as `![](Assets/…)`. The document’s text stays intact. Update to the versions listed above and any images already on the device will display.
+
+To back up or sync images, connect a supported cloud drive. See [Which cloud services can I back up to?](#which-cloud-services-can-i-back-up-to). Images inserted with a local path on the phone in early Android versions won’t sync. Use “Move Markdown images into Image Assets” on the Image Assets page to bring them into Image Assets.
+
+Saving a standalone MD file keeps the text and image references. To take local images to another app, export them from “Settings › Image Assets” on Android or iOS, or use [Export All Content](#is-it-possible-to-save-the-article-as-docx-or-epub).
 
 #### Insert links {#insert-links}
 
@@ -1174,7 +1182,7 @@ On the “Preview & export…” page on Android, tapping a link that points to 
 
 Longer headings work the same way: for example, the heading `## Chapter One: The Beginning` has the link address `#chapteronethebeginning`. If no matching heading is found, the link doesn’t go anywhere.
 
-Pure Writer for iOS and Pure Writer Desktop don’t support in-page links.
+You can use the same links in the desktop preview and in iOS 1.0.13 or later. On iOS, open the preview with the `M↓` button at the bottom of the editor.
 
 #### Horizontal rules {#horizontal-rules}
 
@@ -1199,13 +1207,13 @@ You can mix HTML tags into Markdown, but Pure Writer’s Markdown editor isn’t
 - Supported on both Android and iOS (in preview and export): `<p align>` and `<div align>` (alignment), `<font color>` (text color), `<u>` (underline), and `<img>` (images).
 - The preview on Android also supports `<sup>` and `<sub>` (superscript and subscript), `<ins>` (underline), `<b>` and `<strong>` (bold), `<i>` and `<em>` (italic), `<s>` and `<del>` (strikethrough), and other tags; when exporting to EPUB or DOCX, these tags are written out as is. HTML tags inside tables don’t display correctly on Android.
 - Pure Writer for iOS shows unsupported tags as is.
-- Pure Writer Desktop doesn’t render HTML.
+- The desktop Markdown preview also supports the tags listed above.
 
 #### Code blocks {#code-blocks}
 
 Put multiple lines of code between two lines of three backticks `` ``` ``. For inline code, wrap it in one backtick `` ` ``, as in `` `print()` ``. Content inside code is shown as is, and Markdown marks in it aren’t parsed.
 
-Write a language name after the opening three backticks, and the preview on Android colors the code for that language; languages it doesn’t recognize are shown as is. On iOS, code blocks are shown in a monospaced font on a shaded background, without coloring by language.
+Write a language name after the opening three backticks, and the previews on Android and desktop color the code for that language. Code in an unrecognized language is shown as written. On iOS, code blocks are shown in a monospaced font on a shaded background, without coloring by language.
 
 ````md
 ```js
@@ -1222,7 +1230,7 @@ def square(x):
 
 #### Formulas
 
-Pure Writer for Android and iOS support LaTeX formulas, and the Markdown panel has items for them:
+The Markdown preview in all three apps supports LaTeX formulas. On Android and iOS, the Markdown panel has items for inserting them:
 
 - For a formula on its own line, wrap it in two dollar signs `$$`, for example:
 
@@ -1234,15 +1242,13 @@ Pure Writer for Android and iOS support LaTeX formulas, and the Markdown panel h
 
 - For an inline formula, wrap it in one dollar sign `$`, as in `$E = mc^2$`. Each `$` must be right next to the formula on the inside; on Android, the outside of each `$` must also be a space, a punctuation mark, or the start or end of a line, so a `$` right next to a letter or Chinese character on the outside isn’t recognized as a formula.
 
-Pure Writer Desktop doesn’t render formulas.
-
 ## Pure Writer Markdown FAQ {#pure-writer-markdown-faq}
 
 ### About Markdown standards and compatibility in Pure Writer {#about-markdown-standards-in-this-app}
 
 Pure Writer’s Markdown is based on the [CommonMark spec](https://spec.commonmark.org/0.29/) (version 0.29), with added support for tables, task lists, strikethrough, LaTeX formulas, and a few HTML tags (see [Other HTML tags and syntax](#other-html-tags-and-syntax)).
 
-You can try out the basic syntax in CommonMark’s official [online dingus](https://spec.commonmark.org/dingus/), but it doesn’t support the extensions above, and it follows the spec in not breaking a line at a single line break, unlike Pure Writer, which treats a single line break as a line break by default. Pure Writer for Android and iOS use different parsers, so a few kinds of syntax may display slightly differently; Pure Writer Desktop doesn’t render Markdown.
+You can try out the basic syntax in CommonMark’s official [online dingus](https://spec.commonmark.org/dingus/), but it doesn’t support the extensions above, and it follows the spec in not breaking a line at a single line break, unlike Pure Writer, which treats a single line break as a line break by default. Some syntax may look slightly different from one device to another.
 
 ### Why don’t highlighting and some other syntax work? {#some-markdown-syntax-are-not-rendered-in-the-app}
 
@@ -1256,15 +1262,15 @@ Pure Writer doesn’t support the `<center>` tag (it has long been obsolete in H
 
 ### Why don’t images show on my other device?
 
-Check the following:
+For images in either plain text or Markdown documents, check the following.
 
 - Images and text are transferred separately: after the text has synced, the images may still be uploading or downloading. On Android and iOS, images are transferred automatically only over Wi-Fi by default; to transfer them over cellular data, turn on “Use Cellular Data for Images” (on Android in “Settings › Backup & cloud sync”, on iOS in “Settings › Backup & Cloud Sync”). You can check the progress under “Transfer Status” in “Image Assets”.
 - Pure Writer for Android doesn’t sync images when using Google Drive or WebDAV.
 - Images inserted with a local path on the phone in early versions of Pure Writer for Android aren’t synced; first bring them into Image Assets with “Move Markdown images into Image Assets”.
 - Pure Writer for iOS shows only online images whose addresses start with `https`.
-- Pure Writer Desktop doesn’t show images in the text; this doesn’t mean they haven’t synced.
+- If you see image markup in a Markdown document, open the preview to view the image. If a plain text document shows `![](Assets/…)` where the image should be, check that the device is running a [version that supports images in plain text](#insert-images).
 
-If images don’t show after you restore a backup on a new device, see also [Why don’t images in Markdown documents show after I restore a backup?](#why-dont-images-in-markdown-documents-show-after-i-restore-a-backup)
+If images don’t show after you restore a backup on a new device, see also [Why don’t images in my documents show up after I restore a backup?](#why-dont-images-in-markdown-documents-show-after-i-restore-a-backup)
 
 ## Pure Writer Desktop FAQ {#pure-writer-desktop-alpha-faq}
 
@@ -1323,7 +1329,7 @@ Pure Writer Desktop downloads updates automatically in the background. When the 
 
 ### Can I write Markdown in Pure Writer Desktop?
 
-You can switch a document to Markdown (see [What is Markdown?](#whats-markdown)), but Pure Writer Desktop doesn’t render Markdown for now: the text is shown as is, there’s no preview, and images aren’t shown in the text. After a Markdown document written on desktop syncs to your phone, you can preview it there.
+Yes. First, switch the document to Markdown (see [What is Markdown?](#whats-markdown)). In 5.4.0 or later, click “Editor and Preview” at the right end of the tab bar to see the formatted result as you write, or click “Editor Only” to return to the editor. In 7.0.0 or later, choose “Preview Only” to read the document.
 
 ### Can I still use “Connect to desktop app” in Pure Writer for Android?
 
