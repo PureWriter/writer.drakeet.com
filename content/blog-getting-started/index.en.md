@@ -75,7 +75,7 @@ To find a document later, type something you remember from it into search: on An
 
 ## Make typing easier {#input}
 
-- **Shortcut bar**: a bar above the keyboard for text you use often, such as character names or a pair of quotation marks, and for actions such as undo and redo. To add a shortcut, tap “⊕ New text shortcut” on the shortcut bar on Android, or “+ Shortcut” on iOS. On desktop, the “Show/hide shortcut bar” button on the left of the top bar shows the shortcuts, and from version 5.7.0 you can add and edit them right on the bar. See [How to use the shortcut bar](/en/manual/#shortcut-bar).
+- **Shortcut bar**: a bar above the keyboard for text you use often, such as character names or a pair of quotation marks, and for actions such as undo and redo. To add a shortcut, tap “⊕ New text shortcut” on the shortcut bar on Android, or “+ Shortcut” on iOS. On desktop, the “Show/hide shortcut bar” button on the left of the top bar shows the shortcuts, and you can add and edit them right on the bar. See [How to use the shortcut bar](/en/manual/#shortcut-bar).
 - **Find and replace**: on Android, choose “Find & replace”, and on iOS, “Find & Replace”, in the panel that “⋯” in the top-right corner opens. You can replace across documents (on Android, replacing requires Pure Writer Pro). On desktop, press Ctrl+F (Command+F on macOS); the find bar works on the current document only. See [How do I find and replace text?](/en/manual/#find--replace-in-texts)
 - **Undo and redo**: on Android and iOS, touch and hold the undo button in the top-left corner while editing and choose “Redo”. On desktop, “Redo” is in the editor’s right-click menu. See [How do I redo something I undid by mistake?](/en/manual/#redo-content-that-was-mistakenly-undone)
 
@@ -99,7 +99,7 @@ Pure Writer saves your text as plain text, so you can’t make text bold directl
 
 - **Android**: Tap the button in the top-right corner that shows `TXT` and choose “Switch to Markdown mode” from the menu. To preview, tap the `M↓` button next to “+” in the bottom-right corner.
 - **iOS**: Tap the button in the top-right corner that shows `TXT` and choose “Switch to Markdown” from the menu. To preview, tap the `M↓` button next to “+” in the bottom-right corner.
-- **Desktop**: Click “Plain text” in the status bar at the bottom of the window and choose “Markdown”. From version 5.4.0 you can also click “Editor and Preview” on the right of the tab bar to see the formatted result as you write.
+- **Desktop**: Click “Plain text” in the status bar at the bottom of the window and choose “Markdown”. You can then click “Editor and Preview” on the right of the tab bar to see the formatted result as you write.
 
 To learn the basics, see the [Pure Writer Markdown User Guide](/en/manual/#pure-writer-markdown-user-guide) in the manual.
 

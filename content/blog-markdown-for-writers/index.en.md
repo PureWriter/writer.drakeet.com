@@ -146,7 +146,7 @@ Pure Writer is a plain text editor for writing. It doesn’t support rich text; 
 
 - **Android**: Tap the button in the top-right corner that shows `TXT` and choose “Switch to Markdown mode” from the menu; the button changes to `M↓`. Tap the `M↓` button next to “+” in the bottom-right corner to switch between editing and preview.
 - **iOS**: Tap the button in the top-right corner that shows `TXT` and choose “Switch to Markdown” from the menu. Headings, emphasis and the like are colored as you edit, with the marks still visible; tap the `M↓` button next to “+” in the bottom-right corner to switch between editing and preview.
-- **Desktop**: Click the button that shows “Plain text” in the status bar and choose “Markdown”. From version 5.4.0 you can click “Editor and Preview” on the right of the tab bar to see the formatted result as you write, and from version 7.0.0 you can also choose “Preview Only”.
+- **Desktop**: Click the button that shows “Plain text” in the status bar and choose “Markdown”. You can then click “Editor and Preview” on the right of the tab bar to see the formatted result as you write, or choose “Preview Only”.
 
 None of the three hides the marks as you type. On Android and iOS, the `M↓` button at the left end of the shortcut bar opens the Markdown panel for inserting headings, lists, tables and more; the desktop version has no panel.
 

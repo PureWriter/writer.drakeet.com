@@ -23,10 +23,8 @@ lastmod: 2026-12-21
   Android 的 AI 服务照英文界面写：简体界面的「自行提供的国产 AI 服务」，英文界面叫「OpenAI」。
   改动记录在 iOS 仓库不入库的 evidence/website-rebuild-2026-11/manual-review/（简体的改动总览与逐条记录）。
 
-  Android 界面的写法：34.0.0 起默认是液态玻璃界面（英文称 the Liquid Glass interface），正文的按钮位置一律按它写，不在每一处都括注旧界面；
-  旧界面（英文称 the Material Design interface，34.0.0 以前的版本，以及换回 Material Design 的用户）的位置集中写在
-  「Where did the buttons go in the new interface? (Android)」一条的对照表里。
-  只有两种界面的操作步骤不同（不只是位置不同）时，才在原处另写旧界面的做法。
+  以各端最新的正式版为准，与简体同一口径：Android 版只写默认的液态玻璃界面，不标版本门槛，不写旧版本才有的情形
+  （docs/content.md 第七节）。
 
   写法：
   - 只写各端已经发布的现行行为，与简体同一口径。几端都适用的问答按端分写，用「**Android**:」「**iOS**:」「**Desktop**:」
@@ -63,14 +61,11 @@ lastmod: 2026-12-21
 
 This manual introduces the features of Pure Writer for Android, iOS, and desktop (Windows and macOS), and helps you troubleshoot and solve problems you run into in everyday use. Features and steps differ between the apps, so the answers cover each app separately where needed; a question that concerns only one app names it at the end of its title.
 
-Pure Writer for Android has used the Liquid Glass interface by default since version 34.0.0, and this manual describes where the buttons are in that interface. If you’re using an earlier version, or you’ve switched back to the Material Design interface, see [Where did the buttons go in the new interface? (Android)](#where-did-the-buttons-go-in-the-new-interface-android).
-
 The manual has five parts: [Pure Writer Q&A](#pure-writer-qa), [Pure Writer Backup & Sync FAQ](#pure-writer-backup--sync-faq), [Pure Writer Markdown User Guide](#pure-writer-markdown-user-guide), [Pure Writer Markdown FAQ](#pure-writer-markdown-faq), and [Pure Writer Desktop FAQ](#pure-writer-desktop-alpha-faq).
 
 <p id="table-of-contents---omit-in-toc---">To find a question, use your browser’s find-in-page feature: press Ctrl+F on a computer (Command+F on a Mac); in a mobile browser, look for an option such as “Find in page” in the menu.</p>
 
 - [Pure Writer Q&A](#pure-writer-qa)
-  - [Where did the buttons go in the new interface? (Android)](#where-did-the-buttons-go-in-the-new-interface-android)
   - [About the word count options](#about-different-modes-of-word-count)
   - [Using Pure Writer in landscape](#about-landscape-mode)
   - [Why is paragraph spacing turned off in very long documents? (Android)](#why-is-paragraph-spacing-turned-off-in-very-long-documents-android)
@@ -199,27 +194,8 @@ The manual has five parts: [Pure Writer Q&A](#pure-writer-qa), [Pure Writer Back
   - [Pure Writer Desktop won’t sync with my phone](#cannot-connect-the-android-device-to-the-desktop-device)
   - [How do I update Pure Writer Desktop?](#how-do-i-update-pure-writer-desktop)
   - [Can I write Markdown in Pure Writer Desktop?](#can-i-write-markdown-in-pure-writer-desktop)
-  - [Can I still use “Connect to old desktop app” in Pure Writer for Android?](#can-i-still-use-connect-to-old-desktop-app-in-pure-writer-for-android)
 
 ## Pure Writer Q&A {#pure-writer-qa}
-
-### Where did the buttons go in the new interface? (Android)
-
-Starting with version 34.0.0, Pure Writer for Android uses the Liquid Glass interface by default: there’s no full-width top bar, and the buttons float over the paper. Here is where the common buttons are:
-
-| Function | Liquid Glass interface | Material Design interface |
-| --- | --- | --- |
-| Function panel (search, History, Formatting options, and more) | “⋯” in the top-right corner | “More” (⋮) on the top bar |
-| Settings | The gear at the bottom right of the function panel, or the menu of “+” in the bottom-right corner | The gear at the bottom right of the function panel |
-| Switch between plain text and Markdown | The format button in the top-right corner (showing `TXT` or `M↓`); choose in its menu | Tap the `TXT` or `M↓` icon on the top bar to switch directly |
-| Backup and cloud sync | The menu of the same format button | The cloud icon on the top bar |
-| Undo | The button in the top-left corner while editing; touch and hold it to choose “Redo” | The Undo button pinned to the shortcut bar |
-| Book name (tap to open the book list) | Bottom left | Top |
-| New document | “+” in the bottom-right corner | ⊕ in the bottom-right corner |
-
-Until you’ve connected a cloud drive, the format button in the top-right corner shows as a cloud with a red dot; tapping it opens the same menu.
-
-You can adjust the transparency in “Settings › Liquid Glass”. To go back to the Material Design interface, turn off Liquid Glass there; Pure Writer restarts. Going back to the old interface requires Pure Writer Pro.
 
 ### About the word count options {#about-different-modes-of-word-count}
 
@@ -251,7 +227,7 @@ The shortcut bar sits above the keyboard. You can put frequently used text on it
 
 - **Android**: Tap “⊕ New text shortcut” at the end of the shortcut bar to create a shortcut; touch and hold a shortcut to edit or delete it. To reorder shortcuts, use more than one shortcut bar, or turn the shortcut bar off, go to “Settings › Shortcut bar”: drag a shortcut to reorder it or move it to another bar, and turn off all the bars to hide the shortcut bar. Using more than one shortcut bar at a time requires Pure Writer Pro. The leftmost button on the shortcut bar inserts an image in a plain text document and opens the Markdown panel in a Markdown document (see [About the Markdown panel](#markdown-panel)).
 - **iOS**: Tap “+ Shortcut” on the shortcut bar to create a shortcut; touch and hold a shortcut to “Edit”, “Reorder”, or “Delete” it. Each row can be turned on or off in “Settings › Shortcut Bar”; turn off all the rows to hide the shortcut bar. The leftmost button on the shortcut bar inserts an image in a plain text document and opens the Markdown Panel in a Markdown document.
-- **Desktop**: The “Show/hide shortcut bar” button on the left of the top bar shows or hides the shortcut bar below the editor; click a shortcut in it to insert it. Starting with 5.7.0, click “+” at the end of the bar to create a shortcut, and right-click a shortcut to choose “Edit…”, “Reorder…”, or “Delete”; to drag shortcuts to reorder them, move them to other bars, or choose which bars to show, go to “Settings › Shortcut bar…”.
+- **Desktop**: The “Show/hide shortcut bar” button on the left of the top bar shows or hides the shortcut bar below the editor; click a shortcut in it to insert it. Click “+” at the end of the bar to create a shortcut, and right-click a shortcut to choose “Edit…”, “Reorder…”, or “Delete”; to drag shortcuts to reorder them, move them to other bars, or choose which bars to show, go to “Settings › Shortcut bar…”.
 
 When you create a shortcut, where you leave the cursor in its text decides where the cursor lands after the shortcut is inserted; see [Where does the cursor land after a shortcut is inserted?](#about-cursors-position-of-text-shortcuts)
 
@@ -266,9 +242,9 @@ When you create a shortcut, you can choose a shortcut action instead of text. Pu
 - Copy: “Copy selection or all text” on Android, “Copy” on iOS;
 - Searching for documents: “Find a document” on Android, “Search Documents” on iOS.
 
-Android also offers “Move cursor”, which you can choose directly when you create a shortcut. In the Material Design interface, first choose “In the shortcut bar, drag directly to move” in “Settings › Fine-tuning › Cursor control mode & position” (requires Pure Writer Pro) to add it to the shortcut bar.
+Android also offers “Move cursor”, which you can choose directly when you create a shortcut.
 
-Pure Writer Desktop (5.7.0 or later) can create shortcut actions too, and shows and runs the ones synced from your phone, except “Move cursor”.
+Pure Writer Desktop can create shortcut actions too, and shows and runs the ones synced from your phone, except “Move cursor”.
 
 ### Where does the cursor land after a shortcut is inserted? {#about-cursors-position-of-text-shortcuts}
 
@@ -383,7 +359,7 @@ The document list in the sidebar has two display modes: a compact list and a det
 ### How do I open an external file? {#opening-external-documents}
 
 - **Android**: In a file manager or another app, choose to open a TXT or Markdown (.md) file with Pure Writer, then confirm with “New document”. The file’s content is saved as a new document in the current book, and the original file isn’t changed. Some file managers may not offer Pure Writer; try another file manager.
-- **iOS** (1.0.22 or later): In Files or another app, share a TXT or Markdown (.md) file and choose Pure Writer. It opens the “Import from Other Apps” preview, and after you confirm, the file is saved as a new document; the original file isn’t changed. If you don’t see Pure Writer, tap “More” at the end of the row of app icons to find it.
+- **iOS**: In Files or another app, share a TXT or Markdown (.md) file and choose Pure Writer. It opens the “Import from Other Apps” preview, and after you confirm, the file is saved as a new document; the original file isn’t changed. If you don’t see Pure Writer, tap “More” at the end of the row of app icons to find it.
 
 All three apps have “Import from other apps” in their settings, which imports text files (TXT and Markdown), folders, or zip files, as well as files exported from some other writing apps, in one go. On Android and iOS, it’s in “Settings › Import from other apps”; on desktop, it’s in the “Settings” menu. Before importing, you see a preview where you can choose what to import, rename items, and change their order, and the original files aren’t changed. Importing the same file again creates another copy of its content; it doesn’t merge with or overwrite existing documents.
 
@@ -479,10 +455,10 @@ For more about typewriter mode, see [What is typewriter mode?](#typewriter-mode)
 ### Can I export to .docx, .epub, or other formats? {#is-it-possible-to-save-the-article-as-docx-or-epub}
 
 - **Android and iOS**: Yes.
-  - A single document — tap “⋯” in the top-right corner to open the function panel and choose “Preview & export…” on Android, or “Preview & Save as PDF, Long Image, DOCX, EPUB…” on iOS. You can save the document as TXT or MD, depending on its format, or export it as PDF, DOCX, EPUB, a long image, or a set of short images. On Android, this requires Pure Writer Pro (you can try it once without Pro). Starting with Android 33.0.0 and iOS 1.0.23, images in plain text documents also appear in the preview and in long images, sets of short images, PDFs, DOCX files, and EPUBs. Saving or sharing a single plain text document as TXT keeps only the text.
-  - A whole book — choose “Export as one book” on Android or “Merge and Export Book” on iOS from the sidebar menu to export it as a TXT, DOCX, or EPUB file. On Android, this requires Pure Writer Pro and manual sorting. Starting with Android 33.0.0 and iOS 1.0.23, book exports to DOCX and EPUB also include images from plain text documents.
-  - All content (Android 31.1.0 and iOS 1.0.8 or later) — tap “Export all content” in “Settings › Backup & cloud sync” on Android, or “Export All Content” in “Settings › Backup & Cloud Sync” on iOS, to export every book except the Trash as one ZIP file. Pure Writer Pro isn’t required. Starting with Android 33.0.0 and iOS 1.0.23, the ZIP also includes images from plain text documents, organized the same way as on desktop (see below).
-- **Desktop** (6.0.0 or later) — Click “Export All Content…” at the bottom of the “Backup and sync” window to export every book except the Trash as one ZIP file. Books and sections have their own folders, plain text documents are saved as TXT, and Markdown documents are saved as MD. Local images used in Markdown documents go in an `Assets` folder alongside those documents. With 7.0.0 or later, this also includes local images used in plain text documents. Desktop currently has no single-document export or export to PDF, DOCX, EPUB, long images, or sets of short images.
+  - A single document — tap “⋯” in the top-right corner to open the function panel and choose “Preview & export…” on Android, or “Preview & Save as PDF, Long Image, DOCX, EPUB…” on iOS. You can save the document as TXT or MD, depending on its format, or export it as PDF, DOCX, EPUB, a long image, or a set of short images. On Android, this requires Pure Writer Pro (you can try it once without Pro). Images in plain text documents also appear in the preview and in long images, sets of short images, PDFs, DOCX files, and EPUBs. Saving or sharing a single plain text document as TXT keeps only the text.
+  - A whole book — choose “Export as one book” on Android or “Merge and Export Book” on iOS from the sidebar menu to export it as a TXT, DOCX, or EPUB file. On Android, this requires Pure Writer Pro and manual sorting. Book exports to DOCX and EPUB also include images from plain text documents.
+  - All content — tap “Export all content” in “Settings › Backup & cloud sync” on Android, or “Export All Content” in “Settings › Backup & Cloud Sync” on iOS, to export every book except the Trash as one ZIP file. Pure Writer Pro isn’t required. The ZIP also includes images from plain text documents, organized the same way as on desktop (see below).
+- **Desktop** — Click “Export All Content…” at the bottom of the “Backup and sync” window to export every book except the Trash as one ZIP file. Books and sections have their own folders, plain text documents are saved as TXT, and Markdown documents are saved as MD. Local images used in Markdown and plain text documents go in an `Assets` folder alongside those documents. Desktop currently has no single-document export or export to PDF, DOCX, EPUB, long images, or sets of short images.
 
 To bring your documents and their packaged images back into Pure Writer, open the ZIP from “Export All Content” with “Import from other apps”. Use a Pure Writer backup file if you’re restoring a backup.
 
@@ -534,7 +510,7 @@ To turn off advanced read-only mode, open the menu of “+” in the bottom-righ
 
 ### How do I lock a document to prevent accidental edits? (iOS)
 
-Tap “⋯” in the top-right corner to open the function panel and choose “Lock Document” (1.0.19 or later). Once a document is locked, you can still scroll, select, copy, and have it read aloud, but its title and text can’t be changed.
+Tap “⋯” in the top-right corner to open the function panel and choose “Lock Document”. Once a document is locked, you can still scroll, select, copy, and have it read aloud, but its title and text can’t be changed.
 
 - To keep editing, tap the pencil button at the bottom of the editor, or choose “Unlock Document” in the function panel.
 - After you’ve locked a plain text document once, a lock button stays at the bottom of the editor so it’s easy to use again; on iPhone Duo, every plain text document has this button, and the function panel no longer lists this item.
@@ -544,7 +520,7 @@ The lock is remembered only on this device; it doesn’t travel to your other de
 
 ### How do I view two documents side by side?
 
-- **Android** (34.0.0 or later): Tap “⋯” in the top-right corner to open the function panel and choose “Split View”; two editors sit side by side. Split View requires the Liquid Glass interface and is a Pure Writer Pro feature; without Pro, you can try it for free 3 times.
+- **Android**: Tap “⋯” in the top-right corner to open the function panel and choose “Split View”; two editors sit side by side. Split View is a Pure Writer Pro feature; without Pro, you can try it for free 3 times.
 - **iOS**: Tap “⋯” in the top-right corner to open the function panel and choose “Split View”.
 - **Desktop**: Right-click a document in the sidebar or an editor tab and choose “Open in right pane”.
 
@@ -578,7 +554,7 @@ If this happens, turn off forced dark mode for Pure Writer in your phone’s sys
 
 ### Why do I see “This is a Pro feature”? (Android) {#this-is-a-pro-feature-pop-ups}
 
-Pure Writer for Android has free features and Pure Writer Pro. If you use a Pro feature without Pro, such as preview and export, custom paper backgrounds, custom fonts, reading the current document aloud, Split View, inserting local images, switching back to the Material Design interface, or changing Fine-tuning and Markdown Options settings, you see “This is a Pro feature”; tap “OK” to see everything Pro includes and how to purchase it. Some of these dialogs have a “Try” button, and how the trial works varies by feature; for example, the preview page no longer offers a trial once you’ve exported something.
+Pure Writer for Android has free features and Pure Writer Pro. If you use a Pro feature without Pro, such as preview and export, custom paper backgrounds, custom fonts, reading the current document aloud, Split View, inserting local images, or changing Fine-tuning and Markdown Options settings, you see “This is a Pro feature”; tap “OK” to see everything Pro includes and how to purchase it. Some of these dialogs have a “Try” button, and how the trial works varies by feature; for example, the preview page no longer offers a trial once you’ve exported something.
 
 If you’ve already paid and still see this message, open the “Pure Writer Pro” page (tap “⋯” in the top-right corner, then tap the crown icon at the bottom left of the panel) and check your membership status. If you purchased through Google Play, make sure Google Play works on your device and that you’re signed in with the Google account you purchased with (see [Why does Pro sometimes become inactive after I bought it on Google Play?](#pure-writer-pro-is-lost-but-i-have-paid-for-it-on-google-play)).
 
@@ -640,7 +616,7 @@ Common reasons:
 
 ### Why does a new list item appear when I press Return?
 
-This is automatic list continuation: when a line starts with a list marker such as “- ” or “1. ”, pressing Return adds the next item automatically. Starting with Android 33.0.0, iOS 1.0.23, and Desktop 7.0.0, you can turn it off separately for each kind of document:
+This is automatic list continuation: when a line starts with a list marker such as “- ” or “1. ”, pressing Return adds the next item automatically. You can turn it off separately for each kind of document:
 
 - **Plain text documents**: “Settings › Fine-tuning › Continue lists in plain text” (the group is called “Advanced Options” on iOS and “Advanced options” on desktop);
 - **Markdown documents**: “Settings › Markdown Options › Continue lists automatically”.
@@ -651,12 +627,12 @@ Both are on by default, except in languages such as Russian and Spanish, where d
 
 When you export to a text file, Markdown documents are exported as .md and plain text documents as .txt. To export a TXT file, switch the document to plain text first:
 
-- **Android**: Tap the button in the top-right corner that shows `M↓` and choose “Switch to plain text mode” from the menu. In the Material Design interface, tap the `M↓` icon on the top bar to switch directly.
+- **Android**: Tap the button in the top-right corner that shows `M↓` and choose “Switch to plain text mode” from the menu.
 - **iOS**: Tap the button in the top-right corner that shows `M↓` and choose “Switch to Plain Text” from the menu.
 
 Until you’ve connected a cloud drive, this button may show as a cloud with a red dot; tapping it opens the same menu.
 
-Switching to plain text keeps the Markdown marks in the document. With Android 33.0.0 and iOS 1.0.23 or later, saving or sharing a single document as TXT removes references to local images.
+Switching to plain text keeps the Markdown marks in the document. On Android and iOS, saving or sharing a single document as TXT removes references to local images.
 
 ### Can I use Markdown and LaTeX in Pure Writer? {#use-markdown--latex-in-the-app}
 
@@ -664,7 +640,7 @@ Yes. Each document can be switched between plain text and Markdown (see [What is
 
 - **Android**: Supports Markdown, some HTML tags (such as underline, `<u>text</u>`), and LaTeX formulas, both inline and on their own lines (see [Formulas](#formulas) for how to write them). To see the rendered result, tap the `M↓` button next to “+” in the bottom-right corner to switch between editing and preview.
 - **iOS**: Markdown syntax is highlighted while you edit; images, LaTeX formulas, tables, and some HTML tags are rendered in preview and export. To see the rendered result, tap the `M↓` button next to “+” in the bottom-right corner to switch between editing and preview.
-- **Desktop** (5.4.0 or later): Open “Editor and Preview” at the right end of the tab bar to see the formatted result as you write. The preview supports images, tables, LaTeX formulas, and some HTML tags.
+- **Desktop**: Open “Editor and Preview” at the right end of the tab bar to see the formatted result as you write. The preview supports images, tables, LaTeX formulas, and some HTML tags.
 
 When you paste Markdown content into a blank plain text document, Pure Writer asks whether to switch it to Markdown.
 
@@ -684,7 +660,7 @@ All three apps keep the original Markdown marks visible while you edit. Open the
 
 - **Android**: The editor shows the Markdown source, and you can switch to preview at any time to see the rendered result.
 - **iOS**: Markdown syntax is highlighted while you edit, so headings, emphasis, code, quotes, and links stand out, but the marks stay visible. Images, formulas, and tables are shown formatted in the preview.
-- **Desktop** (5.4.0 or later): Click “Editor and Preview” at the right end of the tab bar. The formatted preview beside the editor updates as you write.
+- **Desktop**: Click “Editor and Preview” at the right end of the tab bar. The formatted preview beside the editor updates as you write.
 
 ### The app takes a long time to open {#it-takes-too-much-time-to-open-the-app}
 
@@ -705,7 +681,7 @@ Please don’t uninstall and reinstall Pure Writer because of this. On iOS, dele
 Pure Writer saves your text as plain text, and its editor doesn’t support rich text: you can’t make text bold the way you can in a word processor. Rich text would make the editor far more complex, and the more complex it is, the more likely things go wrong, so Pure Writer focuses on plain text writing and has no plans to support rich text editing for now.
 
 - **Make text bold**: Switch the document to Markdown, mark the text with `**bold**`, then open the preview to see the result. On Android and iOS, you can also copy Markdown text as rich text or HTML to paste it into another app.
-- **Insert images**: Starting with Android 33.0.0, iOS 1.0.23, and Desktop 7.0.0, you can insert local images in both plain text and Markdown documents. In plain text documents, the images appear right in the editor. See [Insert images](#insert-images) for instructions for each app.
+- **Insert images**: You can insert local images in both plain text and Markdown documents. In plain text documents, the images appear right in the editor. See [Insert images](#insert-images) for instructions for each app.
 
 If you’d like to try Markdown, you can read the [Markdown tutorial](/zh-hans/markdown/) written by the developer (in Chinese), or the [Pure Writer Markdown User Guide](#pure-writer-markdown-user-guide) in this manual.
 
@@ -948,7 +924,7 @@ Turn on cloud sync, and keep the following in mind:
 
 1. Connect all your devices to the same account of the same cloud drive, turn on cloud sync on all of them, and update them to the latest version.
 2. Before switching to another device, let the device you were writing on finish syncing; on the other device, wait until it has received the latest content before you start writing. When needed, you can sync once by hand:
-   - **Android**: tap the button in the top-right corner that shows the document’s format and choose “Sync to Cloud Now” (in the Material Design interface, tap ⊕ in the bottom-right corner, then tap the sync button);
+   - **Android**: tap the button in the top-right corner that shows the document’s format and choose “Sync to Cloud Now”;
    - **iOS**: “Sync Now” in “Settings › Backup & Cloud Sync › Cloud Sync”; when there are changes not yet synced, the menu of the button in the top-right corner of the editor also has “Sync to Cloud Now”;
    - **Desktop**: click “Cloud sync” at the bottom of the window.
 3. Try not to edit the same document on two devices at the same time. When the same document was changed on two devices, the later change is usually kept; the version that was replaced can usually be found in that document’s History.
@@ -958,7 +934,7 @@ Without cloud sync, you can only restore the latest backup by hand each time you
 
 ### Why am I asked to update Pure Writer on my other devices?
 
-When you sync with OneDrive, Dropbox, or AliyunDrive, starting with Pure Writer for iOS 1.0.6, Pure Writer for Android 31.0.0, and Pure Writer Desktop 5.0.0, cloud sync became incremental: usually only the changes are uploaded. Earlier versions can’t read the new sync data, so:
+With OneDrive, Dropbox, or AliyunDrive, cloud sync is incremental: usually only the changes are uploaded. Earlier versions can’t read this sync data, so:
 
 - when a new version starts syncing the new way while other devices are also syncing, it tells you once that cloud sync has been upgraded and that Pure Writer on your other devices also needs to be updated to the latest version to keep syncing;
 - devices not yet updated may ask you to update, or fail to sync.
@@ -1037,9 +1013,9 @@ If you use cloud sync on several devices, switch first on the device with the la
 
 Markdown is a way of marking formatting in plain text: you still write plain text, using symbols such as `#` and `*` to mark headings, bold text, and other formatting, and the text is shown neatly formatted when you preview or export it. In Pure Writer, you can choose plain text or Markdown for each document separately.
 
-- **Android**: Tap the button in the top-right corner that shows `TXT` and choose “Switch to Markdown mode” from the menu; the button changes to `M↓` (in the Material Design interface, tap the `TXT` icon on the top bar to switch directly). In a Markdown document, tap the `M↓` icon at the left end of the shortcut bar to open the Markdown panel, and tap the `M↓` button next to “+” in the bottom-right corner to switch between editing and preview. “Preview & export…” also shows the formatted result.
+- **Android**: Tap the button in the top-right corner that shows `TXT` and choose “Switch to Markdown mode” from the menu; the button changes to `M↓`. In a Markdown document, tap the `M↓` icon at the left end of the shortcut bar to open the Markdown panel, and tap the `M↓` button next to “+” in the bottom-right corner to switch between editing and preview. “Preview & export…” also shows the formatted result.
 - **iOS**: Tap the button in the top-right corner that shows `TXT` and choose “Switch to Markdown”. In a Markdown document, tap the leftmost button on the shortcut bar to open the “Markdown Panel”. While you edit, headings, emphasis, code, quotes, and links are colored, and the marks stay visible; if you don’t want this, turn off “Highlight Markdown Syntax While Editing” in “Settings › Markdown Options”. Tap the `M↓` button next to “+” in the bottom-right corner to switch between editing and preview. “Preview & Save as PDF, Long Image, DOCX, EPUB…” also shows the formatted result.
-- **Desktop**: Click the button that shows “Plain text” in the status bar at the bottom of the window and choose “Markdown”; you can also right-click a document in the sidebar, or the editor’s tab, and choose “Switch to Markdown”. In 5.4.0 or later, you can open “Editor and Preview” at the right end of the tab bar.
+- **Desktop**: Click the button that shows “Plain text” in the status bar at the bottom of the window and choose “Markdown”; you can also right-click a document in the sidebar, or the editor’s tab, and choose “Switch to Markdown”. You can then open “Editor and Preview” at the right end of the tab bar.
 
 The examples below describe the Markdown preview in all three apps and export on Android and iOS. Differences between the apps are noted where relevant.
 
@@ -1155,7 +1131,7 @@ On Android, a paragraph that starts with such a tag is displayed as HTML: Markdo
 
 #### Insert images {#insert-images}
 
-Starting with Android 33.0.0, iOS 1.0.23, and Desktop 7.0.0, you can insert local images in both plain text and Markdown documents.
+You can insert local images in both plain text and Markdown documents.
 
 - **Android**: In a plain text document, tap the image button at the far left of the shortcut bar. In either format, you can choose “Insert image” from the editing menu, paste an image, insert one from your keyboard app, or drag one in from another app. The image item in the Markdown panel lets you enter a link to an online image or pick an image from Image Assets or your device. Inserting and replacing local images are Pure Writer Pro features. The 10 free tries are shared across both formats. Images you’ve already inserted and online image addresses you enter manually are unaffected.
 - **iOS**: In a plain text document, tap the image button at the far left of the shortcut bar. In either format, when no text is selected, you can choose “Insert Image” from the editing menu, or paste an image directly. In the Markdown panel, tap “Image” to choose an image from Photos, Files, or Image Assets, or enter a link. Pure Writer for iOS displays only online images with `https` addresses.
@@ -1170,8 +1146,6 @@ Touch and hold an image on Android or iOS, or right-click it on desktop, to view
 Images have smooth, rounded corners by default. Choose “Adjust corners” on Android or “Adjust Corners” on iOS from the image menu, or open “Image corners” or “Image Corners” from the main Settings screen. On desktop, choose “Adjust corners…” from the image menu or “Image corners…” just below “Suggest compression when inserting” in the Settings menu. You can change the radius and smoothness, or set the radius to 0 for square corners. This setting applies to all documents on this device, including previews and the long images, sets of short images, and PDFs you export on Android or iOS.
 
 In a **Markdown document**, open the preview to view images. On all three platforms, the editor shows only the image markup. To write the markup yourself, use `![image description](image address)`. You can leave the description empty and put an Image Assets path or an online image link in parentheses. To set the display width, use an HTML tag such as `<img src="image address" width="300">`. Previews and mobile exports load online images from their addresses, so choose a source you trust.
-
-If you open a plain text document with images in an older version, you’ll see text such as `![](Assets/…)`. The document’s text stays intact. Update to the versions listed above and any images already on the device will display.
 
 To back up or sync images, connect a supported cloud drive. See [Which cloud services can I back up to?](#which-cloud-services-can-i-back-up-to). Images inserted with a local path on the phone in early Android versions won’t sync. Use “Move Markdown images into Image Assets” on the Image Assets page to bring them into Image Assets.
 
@@ -1230,7 +1204,7 @@ The Markdown panel on Android offers both unchecked and checked items. The panel
 
 #### In-page links {#in-page-links}
 
-In the Markdown preview of all three apps, tapping a link that points to a heading takes you to that heading in the text (on iOS, this needs 1.0.13 or later). Write the link address as `#` followed by the heading text, with its spaces and punctuation removed and its letters in lowercase:
+In the Markdown preview of all three apps, tapping a link that points to a heading takes you to that heading in the text. Write the link address as `#` followed by the heading text, with its spaces and punctuation removed and its letters in lowercase:
 
 ```md
 # Title 1
@@ -1328,7 +1302,7 @@ For images in either plain text or Markdown documents, check the following.
 - Pure Writer for Android doesn’t sync images when using Google Drive or WebDAV.
 - Images inserted with a local path on the phone in early versions of Pure Writer for Android aren’t synced; first bring them into Image Assets with “Move Markdown images into Image Assets”.
 - Pure Writer for iOS shows only online images whose addresses start with `https`.
-- If you see image markup in a Markdown document, open the preview to view the image. If a plain text document shows `![](Assets/…)` where the image should be, check that the device is running a [version that supports images in plain text](#insert-images).
+- If you see image markup in a Markdown document, open the preview to view the image. If a plain text document shows `![](Assets/…)` where the image should be, update Pure Writer to the latest version.
 
 If images don’t show after you restore a backup on a new device, see also [Why don’t images in my documents show up after I restore a backup?](#why-dont-images-in-markdown-documents-show-after-i-restore-a-backup)
 
@@ -1366,7 +1340,6 @@ Please update Pure Writer on every device to the latest version. When the same d
 
 - Make sure the installer matches your computer: the Windows installer is x64 only, and macOS has separate installers for Apple silicon and Intel.
 - If Pure Writer doesn’t open after installing, allow it to access folders under “Ransomware protection” (Controlled folder access) in Windows Security.
-- If Pure Writer for Windows v2.1.9 is still on your computer, uninstall it first in Settings › Apps › Installed apps, then install the new version.
 - If you see “Pure Writer has not finished quitting from last time”, wait a moment and open it again. If it still won’t open, end the Pure Writer process that’s still running in Task Manager (Windows) or Activity Monitor (macOS), then open it again; content already saved on your computer isn’t affected.
 
 If that doesn’t solve the problem, please email [writer@drakeet.com](mailto:writer@drakeet.com) and include your system version and the name of the installer.
@@ -1378,7 +1351,7 @@ Please check the following in order:
 - Both sides use the same cloud drive and are signed in to the same cloud drive account. Pure Writer for Android can’t sync with Pure Writer Desktop when it uses Google Drive or WebDAV; switch to OneDrive, Dropbox, or AliyunDrive. “Back Up to iCloud” on iOS is for backups only and can’t be used to sync.
 - Both sides have “Cloud sync” turned on. When “Cloud sync mode” on Android is set to manual, you need to tap the sync button next to “+” in the bottom-right corner to sync.
 - Pure Writer is updated to the latest version on every device. When another device has a newer version, Pure Writer Desktop shows “Update Pure Writer to Continue”; syncing pauses until you update, and the content on this computer isn’t affected.
-- If you use a proxy app, update Pure Writer Desktop to 7.0.3 or later; from that version on, it follows the system’s proxy settings to connect.
+- If you use a proxy app, check the system’s proxy settings: Pure Writer Desktop follows them to connect.
 - Your network connection works and your cloud drive sign-in hasn’t expired. When you’re asked to reconnect or sign in to your cloud drive again, click “Sign out” in the “Backup and sync” window, then sign in to the same account again.
 - Your device’s time is correct. If you see “Device time is incorrect”, turn on automatic date and time in your system settings.
 
@@ -1390,10 +1363,4 @@ Pure Writer Desktop downloads updates automatically in the background. When the 
 
 ### Can I write Markdown in Pure Writer Desktop?
 
-Yes. First, switch the document to Markdown (see [What is Markdown?](#whats-markdown)). In 5.4.0 or later, click “Editor and Preview” at the right end of the tab bar to see the formatted result as you write, or click “Editor Only” to return to the editor. In 7.0.0 or later, choose “Preview Only” to read the document.
-
-### Can I still use “Connect to old desktop app” in Pure Writer for Android?
-
-“Connect to old desktop app” in the menu of the format button in the top-right corner of Pure Writer for Android, and “Automatically connect to old desktop app” in Fine-tuning, are only for the old desktop app, an early test version. It needed your phone and computer on the same Wi-Fi network, and you entered the IP address shown on your phone into the computer to edit the current document in real time. That version is no longer maintained.
-
-Today’s Pure Writer Desktop syncs through a cloud drive, doesn’t need an IP address, and doesn’t use these two options; see [How does Pure Writer Desktop sync with my phone?](#connect-to-desktop) to set it up.
+Yes. First, switch the document to Markdown (see [What is Markdown?](#whats-markdown)). Then click “Editor and Preview” at the right end of the tab bar to see the formatted result as you write, choose “Preview Only” to read the document, or click “Editor Only” to return to the editor.
