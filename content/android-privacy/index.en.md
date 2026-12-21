@@ -1,7 +1,7 @@
 ---
 title: Privacy Policy
 description: Pure Writer does not collect your private information. This policy covers what the Android app queries, its permissions, third-party SDKs, backups, membership status sync, Fanhuaji conversion, and account cancellation.
-lastmod: 2026-11-30
+lastmod: 2026-12-21
 url: android/privacy/
 ---
 
@@ -22,6 +22,7 @@ url: android/privacy/
   Google 审核 OAuth 应用时会核对首页上有没有隐私政策的链接，所以英文首页要一直保留指向本页的链接。
   「will show a」之后的断段是旧页原样（两个段落），末尾三个日期在旧页里各占一行，这里用行尾的反斜杠写成换行。
   结构按全站写法统一（docs/content.md 第八节）：标题 h1、章节 h2、小节 h3；正文与锚点不变。
+  2026-12 会员状态的一节补充标记里的付费方式类别与桌面版的匿名计数，更新日期随之改动。
 -->
 
 # Pure Writer Privacy Policy {#pure-writer-privacy-policy}
@@ -72,7 +73,7 @@ If you register a Pure Writer account in the app (this is not necessary), your p
 
 ## Membership Status Sync {#membership-status-sync}
 
-If you turn on cloud sync and connect Dropbox, OneDrive, or Aliyun Drive, your membership status is synced across your devices so that Pure Writer Desktop can confirm your benefits. The membership status marker is stored with your sync data in your own cloud drive; with Aliyun Drive, the sync index is kept by Pure Writer's index service. When this device has Pure Writer Pro, Pure Writer sends the Pure Writer server an irreversible digest computed from your cloud drive account identifier to obtain a time-limited token. This request contains none of your purchase records or documents, and the server does not store the digest.
+If you turn on cloud sync and connect Dropbox, OneDrive, or Aliyun Drive, your membership status is synced across your devices so that Pure Writer Desktop can confirm your benefits. The membership status marker is stored with your sync data in your own cloud drive; with Aliyun Drive, the sync index is kept by Pure Writer's index service. The marker also notes the type of payment (such as Alipay or Google Play). Pure Writer Desktop uses it to count anonymously whether its messages about Pro are useful; the counts don't include your account, a device identifier, or your documents. When this device has Pure Writer Pro, Pure Writer sends the Pure Writer server an irreversible digest computed from your cloud drive account identifier to obtain a time-limited token. This request contains none of your purchase records or documents, and the server does not store the digest.
 
 ## Fanhuaji Conversion {#fanhuaji-conversion}
 
@@ -102,6 +103,6 @@ If you have any questions about this policy, or encounter any problems and sugge
 
 <p class="meta">Published Date: July 1, 2017<br>
 Effective Date: July 1, 2017<br>
-Update Date: November 30, 2026</p>
+Update Date: December 21, 2026</p>
 
 <p class="company">Drakeet Co., Ltd.</p>

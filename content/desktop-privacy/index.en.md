@@ -1,7 +1,7 @@
 ---
 title: Desktop Privacy Policy
 description: Pure Writer desktop does not collect your private information. This policy covers the error logs, usage statistics and device information it reports, the folder it creates, cloud backups and cloud drive accounts, Aliyun Drive, membership status, update checks, Fanhuaji conversion, and how to contact us.
-lastmod: 2026-11-29
+lastmod: 2026-12-21
 url: desktop/privacy/
 ---
 
@@ -24,6 +24,7 @@ url: desktop/privacy/
   2026-11-08 末尾的署名由 Drakeet, Inc. 改为 Drakeet Co., Ltd.（全站的署名：简体中文写苏州小白迷雾科技有限公司，其余语言写 Drakeet Co., Ltd.），更新日期随之改动。
   末尾三个日期在旧页里各占一行（Typora 导出的段落保留换行），这里用行尾的反斜杠写成换行，保持同样的显示。
   结构按全站写法统一（docs/content.md 第八节）：标题 h1、章节 h2、小节 h3；正文与锚点不变。
+  2026-12 会员状态的一节补充标记里的付费方式类别与桌面版的匿名计数，更新日期随之改动。
 -->
 
 # Pure Writer desktop Privacy Policy {#pure-writer-desktop-privacy-policy}
@@ -68,7 +69,9 @@ With Aliyun Drive, cloud sync keeps its sync index on our server instead of in y
 
 ## Membership Status {#membership-status}
 
-When cloud sync is on, Pure Writer desktop reads the membership status markers in your sync data to confirm your benefits. It makes no network requests of its own for this, and the result is stored only on your computer.
+When cloud sync is on, Pure Writer desktop reads the membership status markers in your sync data to confirm your benefits. The result is stored only on your computer.
+
+To learn whether its messages about Pro are useful, Pure Writer desktop sends our server an anonymous count when you've seen one of these messages, when you then get Pro on the same phone, or when you then turn off cloud sync. Each count contains only which of these happened, the type of payment (such as Alipay, Google Play or the App Store), and which message you last saw. Unlike the requests described above, it doesn't include the device identifier, your computer's name or any other device information, nor your cloud drive account or your documents.
 
 ## Checking for Updates {#checking-for-updates}
 
@@ -88,6 +91,6 @@ If you have any questions about this policy, or encounter any problems and sugge
 
 <p class="meta">Published Date: Dec 11, 2024<br>
 Effective Date: Dec 11, 2024<br>
-Update Date: Nov 29, 2026</p>
+Update Date: Dec 21, 2026</p>
 
 <p class="company">Drakeet Co., Ltd.</p>
