@@ -207,7 +207,12 @@ route {
 	#      core     /、/index、/index.html；/ios、/ios/privacy、/ios/support 与 .html 写法  首页与 iOS 三页：五种核心语言
 	#      desktop  /desktop、/desktop2、/desktop2_en、/desktop_en 与 .html 写法；         桌面版下载页：五种核心语言加 ru
 	#               Windows 安装包写进「已安装的应用」的坏链接 /desktop2(_en)JpAbortIfPureWriterRunning…（2.1）
-	#      zh       /desktop2_zh、/desktop_zh 与 .html 写法                                  只在 zh-hk 与 zh-hant 之间协商，默认 zh-hant
+	#      zh       /desktop2_zh、/desktop_zh、/wiki_zh、/backups_zh 与 .html 写法            只在 zh-hk 与 zh-hant 之间协商，默认 zh-hant
+	#      hans     /backups 与 .html 写法                                                  繁体去 zh-hk 或 zh-hant，其余一律 zh-hans
+	#      intl     /wiki_en、/backups_en 与 .html 写法                                      日文去 ja，其余一律 en
+	#    后三种只在地址本来的语言附近细分，不做五种语言的全面协商：Android 按 App 的界面语言选好了打开哪一个（帮助入口：简体 /wiki，
+	#    其他中文 /wiki_zh，非中文 /wiki_en；备份教程入口对所有中文界面都打开 /backups），浏览器的语言与 App 的界面语言可以不同，
+	#    照浏览器全面协商会把中文界面的用户带到英文页。/wiki 只在简体环境打开，仍在第 6 段确定性跳到简体。
 	#    依赖方：Android「需要更新」对话框、iOS 示例文章与 App 内链接、App Store Connect 的营销、隐私与支持网址、
 	#    已安装桌面版的「检查更新」、rebase-server、包管理器的清单（Homebrew、Scoop、AUR、winget）、Android 文案。
 	map {vars.clean_path} {entry} {entry_page} {
@@ -217,6 +222,11 @@ route {
 		~^/(?:desktop|desktop2|desktop2_en|desktop_en)(?:\.html)?$ desktop desktop/
 		~^/desktop2(?:_en)?JpAbortIfPureWriterRunning desktop desktop/
 		~^/(?:desktop2_zh|desktop_zh)(?:\.html)?$ zh desktop/
+		~^/wiki_zh(?:\.html)?$ zh manual/
+		~^/wiki_en(?:\.html)?$ intl manual/
+		~^/backups(?:\.html)?$ hans backups/
+		~^/backups_zh(?:\.html)?$ zh backups/
+		~^/backups_en(?:\.html)?$ intl backups/
 	}
 
 	# ?lang= 的值：原始查询串里第一个 lang 参数（lang=…）的值，不解码。下面 query_without_lang 去掉的正是这一个，取值与去掉
@@ -246,6 +256,8 @@ route {
 		~^core:(zh-hans|zh-hant|zh-hk|en|ja)$ ${1}
 		~^desktop:(zh-hans|zh-hant|zh-hk|en|ja|ru)$ ${1}
 		~^zh:(zh-hk|zh-hant)$ ${1}
+		~^hans:(zh-hans|zh-hk|zh-hant)$ ${1}
+		~^intl:(en|ja)$ ${1}
 	}
 
 	# 各入口按 Accept-Language 协商的结果，以及请求根本不带 Accept-Language 时的默认语言。
@@ -253,6 +265,8 @@ route {
 		core {al_core} zh-hans
 		desktop {al_desktop} zh-hans
 		zh {al_zh} zh-hant
+		hans {al_hans} zh-hans
+		intl {al_intl} en
 	}
 
 	# core：Accept-Language 里第一个以 zh、ja、en 开头的标签（这正是第一个规范化后受支持的标签），再按同一套规则规范化；
@@ -268,6 +282,17 @@ route {
 		~(?i)^ja ja
 		~(?i)^en en
 		~(?i)^ru ru
+		default en
+	}
+
+	# hans 与 intl：都看 core 取到的那一个标签（第一个以 zh、ja、en 开头的），只认自己细分的那几种，其余落到默认语言。
+	map {al_core} {al_hans} {
+		zh-hk zh-hk
+		zh-hant zh-hant
+		default zh-hans
+	}
+	map {al_core} {al_intl} {
+		ja ja
 		default en
 	}
 
@@ -325,7 +350,7 @@ route {
 			header Vary "Accept-Language"
 			redir * /{entry_lang_default}/{entry_page}{query_without_lang} 301
 		}
-		# 2) 按 Accept-Language 协商（都不受支持时，core 与 desktop 落到 en，zh 落到 zh-hant）。
+		# 2) 按 Accept-Language 协商（都不受支持时，core、desktop 与 intl 落到 en，zh 落到 zh-hant，hans 落到 zh-hans）。
 		handle {
 			header Cache-Control "no-store"
 			header Vary "Accept-Language"
@@ -336,8 +361,7 @@ route {
 	# ==================================================================================================================
 	# 6. 单语言旧地址：按 4.4 的表确定性 301，.html 写法同样处理，查询串原样带上（4.5）。先带一天的缓存，写错的映射修正后
 	#    最多一天就从用户浏览器里消失；稳定一两个月后再加长。依赖方（第三节）：
-	#      /wiki*                Android 帮助入口（按地区分别打开）
-	#      /backups*             Android 备份教程入口（_zh、_en 是 2019—2023 年的版本在用）、外部 README
+	#      /wiki                 Android 帮助入口，简体环境打开（/wiki_zh、/wiki_en 与 /backups* 在第 5 段协商）
 	#      /warning              Android 检测到篡改时打开的提示页，存量极大
 	#      /privacy*             应用商店与 Google OAuth 同意屏幕登记的隐私政策；_individual 是 2023 年给华为用过的旧地址
 	#      /home_en              Google OAuth 同意屏幕登记的应用首页
@@ -351,11 +375,6 @@ route {
 	#                                                                上有对应的首页、隐私政策与使用条款，跳到那里
 	map {vars.clean_path} {legacy_target} {
 		~^/wiki(?:\.html)?$ /zh-hans/manual/
-		~^/wiki_zh(?:\.html)?$ /zh-hant/manual/
-		~^/wiki_en(?:\.html)?$ /en/manual/
-		~^/backups(?:\.html)?$ /zh-hans/backups/
-		~^/backups_zh(?:\.html)?$ /zh-hant/backups/
-		~^/backups_en(?:\.html)?$ /en/backups/
 		~^/warning(?:\.html)?$ /zh-hans/genuine/
 		~^/(?:privacy|privacy_individual)(?:\.html)?$ /zh-hans/android/privacy/
 		~^/privacy_en(?:\.html)?$ /en/android/privacy/

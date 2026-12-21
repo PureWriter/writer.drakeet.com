@@ -182,7 +182,9 @@
 /ja/manual/	-	200	-	text/html	-	rel=canonical href=https://writer.drakeet.com/ja/manual/>
 /zh-hans/backups/	-	200	-	text/html	-	rel=canonical href=https://writer.drakeet.com/zh-hans/backups/>
 /zh-hant/backups/	-	200	-	text/html	-	rel=canonical href=https://writer.drakeet.com/zh-hant/backups/>
+/zh-hk/backups/	-	200	-	text/html	-	rel=canonical href=https://writer.drakeet.com/zh-hk/backups/>
 /en/backups/	-	200	-	text/html	-	rel=canonical href=https://writer.drakeet.com/en/backups/>
+/ja/backups/	-	200	-	text/html	-	rel=canonical href=https://writer.drakeet.com/ja/backups/>
 /zh-hans/markdown/	-	200	-	text/html	-	rel=canonical href=https://writer.drakeet.com/zh-hans/markdown/>
 /zh-hans/protections/	-	200	-	text/html	-	rel=canonical href=https://writer.drakeet.com/zh-hans/protections/>
 /zh-hans/genuine/	-	200	-	text/html	-	rel=canonical href=https://writer.drakeet.com/zh-hans/genuine/>
@@ -511,18 +513,39 @@
 /wiki	Accept-Language: en-US	301	/zh-hans/manual/	-	Cache-Control == max-age=86400	-
 /wiki.html	-	301	/zh-hans/manual/	-	Cache-Control == max-age=86400	-
 /wiki?from=android&lang=en	-	301	/zh-hans/manual/?from=android&lang=en	-	Cache-Control == max-age=86400	-
-/wiki_zh	-	301	/zh-hant/manual/	-	Cache-Control == max-age=86400	-
+# /wiki_zh 与 /wiki_en 在本来的语言附近细分：前者只在 zh-hk 与 zh-hant 之间协商，后者日文去 ja、其余一律 en（site.caddy 第 5 段）。
+/wiki_zh	-	301	/zh-hant/manual/	-	Cache-Control == no-store | Vary: Accept-Language	-
+/wiki_zh	Accept-Language: zh-HK	302	/zh-hk/manual/	-	Cache-Control == no-store | Vary: Accept-Language	-
+/wiki_zh	Accept-Language: zh-TW	302	/zh-hant/manual/	-	-	-
+/wiki_zh	Accept-Language: en-US	302	/zh-hant/manual/	-	-	-
+/wiki_zh?lang=zh-HK	-	301	/zh-hk/manual/	-	Cache-Control == max-age=86400	-
 /wiki_zh.html	-	301	/zh-hant/manual/	-	-	-
-/wiki_en	-	301	/en/manual/	-	Cache-Control == max-age=86400	-
-/wiki_en.html	Accept-Language: zh-CN	301	/en/manual/	-	-	-
+/wiki_en	-	301	/en/manual/	-	Cache-Control == no-store | Vary: Accept-Language	-
+/wiki_en	Accept-Language: ja-JP, en-US;q=0.9	302	/ja/manual/	-	Cache-Control == no-store | Vary: Accept-Language	-
+/wiki_en	Accept-Language: en-US, ja;q=0.9	302	/en/manual/	-	-	-
+/wiki_en	Accept-Language: fr-FR, ja;q=0.5	302	/ja/manual/	-	-	-
+/wiki_en	Accept-Language: ko-KR	302	/en/manual/	-	Cache-Control == no-store | Vary: Accept-Language	-
+/wiki_en	Accept-Language:	302	/en/manual/	-	-	-
+/wiki_en?lang=ja	-	301	/ja/manual/	-	Cache-Control == max-age=86400	-
+/wiki_en?lang=zh-Hant&a=1	Accept-Language: ja	302	/ja/manual/?a=1	-	-	-
+/wiki_en.html	Accept-Language: zh-CN	302	/en/manual/	-	-	-
 # 旧地址区分大小写，与旧站的文件名一致：/Wiki 不是 /wiki，按未知路径 404。
 /Wiki	-	404	-	text/html	Cache-Control == no-store	<html lang=mul>
-# 自动备份与云备份教程：Android 备份教程入口（_zh 与 _en 是 2019—2023 年的版本在用）、外部 README。
-/backups	-	301	/zh-hans/backups/	-	Cache-Control == max-age=86400	-
+# 自动备份与云备份教程：Android 备份教程入口（/backups 对所有中文界面打开，_zh 与 _en 是 2019—2023 年的版本在用）、外部 README。
+# /backups 只把繁体分出去，其余一律简体；_zh、_en 同 /wiki_zh、/wiki_en。
+/backups	-	301	/zh-hans/backups/	-	Cache-Control == no-store | Vary: Accept-Language	-
+/backups	Accept-Language: zh-CN	302	/zh-hans/backups/	-	Cache-Control == no-store | Vary: Accept-Language	-
+/backups	Accept-Language: zh-HK	302	/zh-hk/backups/	-	Cache-Control == no-store | Vary: Accept-Language	-
+/backups	Accept-Language: zh-Hant-TW	302	/zh-hant/backups/	-	-	-
+/backups	Accept-Language: en-US, zh-TW;q=0.8	302	/zh-hans/backups/	-	-	-
+/backups	Accept-Language: ja	302	/zh-hans/backups/	-	-	-
+/backups?lang=zh-Hant	-	301	/zh-hant/backups/	-	Cache-Control == max-age=86400	-
 /backups.html	-	301	/zh-hans/backups/	-	-	-
-/backups_zh	-	301	/zh-hant/backups/	-	Cache-Control == max-age=86400	-
+/backups_zh	-	301	/zh-hant/backups/	-	Cache-Control == no-store | Vary: Accept-Language	-
+/backups_zh	Accept-Language: zh-MO	302	/zh-hk/backups/	-	-	-
 /backups_zh?from=android	-	301	/zh-hant/backups/?from=android	-	-	-
-/backups_en	-	301	/en/backups/	-	Cache-Control == max-age=86400	-
+/backups_en	-	301	/en/backups/	-	Cache-Control == no-store | Vary: Accept-Language	-
+/backups_en	Accept-Language: ja	302	/ja/backups/	-	-	-
 /backups_en.html	-	301	/en/backups/	-	-	-
 # 请使用正版：Android 检测到篡改时打开的提示页，存量极大。
 /warning	-	301	/zh-hans/genuine/	-	Cache-Control == max-age=86400	-

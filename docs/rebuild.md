@@ -104,8 +104,8 @@
 | `/desktop2_zh`、`/desktop_zh` | rebase-server 与 Android 繁体文案，台湾与香港用户都会用到 | 只在 zh-hant 与 zh-hk 两者之间协商 |
 | `/desktop2_ru` | rebase-server、俄语用户的通知 | 301 到俄文桌面页 |
 | `/ios/privacy`、`/ios/support`（含 `?lang=`，可能是 iOS 30 种界面语言中的任何一种） | iOS App 内链接；App Store Connect 的隐私政策网址与支持网址 | 协商；`?lang=` 是页面支持的语言时 301，其余视为没有传 |
-| `/wiki`、`/wiki_zh`、`/wiki_en` | Android 帮助入口（按地区分别打开） | 301 到对应语言的使用手册 |
-| `/backups`、`/backups_zh`、`/backups_en` | Android 备份教程入口（`_zh` 与 `_en` 是 2019—2023 年的版本在用）、外部 README | 301 |
+| `/wiki`、`/wiki_zh`、`/wiki_en` | Android 帮助入口（简体环境打开 `/wiki`，其他中文 `/wiki_zh`，非中文 `/wiki_en`） | `/wiki` 301 到简体手册；`/wiki_zh` 在 zh-hant 与 zh-hk 之间协商；`/wiki_en` 日文去 ja，其余 en |
+| `/backups`、`/backups_zh`、`/backups_en` | Android 备份教程入口（现行版本对所有中文界面都打开 `/backups`，`_zh` 与 `_en` 是 2019—2023 年的版本在用）、外部 README | `/backups` 繁体去各自的版本、其余简体；`_zh`、`_en` 同上一行 |
 | `/warning` | Android 检测到篡改时打开的提示页，存量极大 | 301 |
 | `/privacy`、`/privacy_en`、`/privacy_individual` | 应用商店与 Google OAuth 同意屏幕很可能登记了前两个（仓库里无法核实）；第三个是 2023 年给华为用过的旧地址 | 301 到 Android 隐私政策 |
 | `/home_en` | Google OAuth 同意屏幕登记的应用首页（据旧页正文） | 301 到英文首页 |
@@ -194,7 +194,7 @@ scripts/             构建、预览、检查、部署与回滚
 | 俄文（仅桌面版下载页） | `ru` | `ru` | `ru` | `ru_RU` | `_ru` |
 
 - **hreflang 与 og:locale 由一个 head partial 统一输出**，取值来自 `hugo.toml` 里每种语言的参数。不用 Hugo 内置模板的输出：内置模板会把 html lang 的取值（例如 `zh-Hant-TW`）原样当作 hreflang，与本表不一致。
-- **只有繁体（台湾）版本、没有香港版本的页面**（例如备份教程），hreflang 标 `zh-Hant`，香港用户也会匹配到它，不另做重复页面。
+- **只有繁体（台湾）版本、没有香港版本的页面**（例如「请使用正版」），hreflang 标 `zh-Hant`，香港用户也会匹配到它，不另做重复页面。
 - **html lang 的写法**：用 `zh-Hant-TW`、`zh-Hant-HK` 这种带文字代码的写法，CSS 的 `:lang(zh-Hant)` 能同时匹配台湾与香港，繁体字体规则只需写一次。
 - **x-default 指向该页的英文版**；没有英文版的页面不写 x-default，只有一种语言的页面不输出 hreflang。之所以不指向协商入口：Googlebot 抓取时不带语言头，在入口处会落到简体中文页；那样一来，所有「没有匹配语言」的搜索者在结果里看到的都是中文摘要。
 
@@ -224,7 +224,7 @@ scripts/             构建、预览、检查、部署与回滚
 | 首页 | zh-hans、zh-hant、zh-hk、en、ja | `/<语言>/` | `/`、`/index(.html)`、`/home_en`（英）、`/dorakito`（日）、`/cn/`（简） |
 | 桌面版下载 | 同上，加 ru | `/<语言>/desktop/` | `/desktop`、`/desktop2*`、`/desktop_*` |
 | 使用手册 | zh-hans、zh-hant、zh-hk、en、ja（香港繁体与日文 2026-12 补上） | `/<语言>/manual/` | `/wiki`、`/wiki_zh`、`/wiki_en` |
-| 自动备份与云备份教程 | zh-hans、zh-hant、en | `/<语言>/backups/` | `/backups`、`/backups_zh`、`/backups_en` |
+| 自动备份与云备份教程 | zh-hans、zh-hant、zh-hk、en、ja（香港繁体与日文 2026-12 补上） | `/<语言>/backups/` | `/backups`、`/backups_zh`、`/backups_en` |
 | Markdown 教程 | zh-hans | `/zh-hans/markdown/` | `/markdown` |
 | 保护机制 | zh-hans | `/zh-hans/protections/` | `/protections` |
 | 请使用正版 | zh-hans、zh-hant、en、ja（后三种 2026-11-13 新增，面向搜索「mod apk」「破解版」的读者；`/warning` 仍只跳到简体页） | `/<语言>/genuine/` | `/warning` |
@@ -288,7 +288,17 @@ scripts/             构建、预览、检查、部署与回滚
 
 `/desktop2_zh`、`/desktop_zh` 用同一套规则，只是候选语言限定为 zh-hk 与 zh-hant，默认 zh-hant。
 
-**单语言旧地址**：按 4.4 的表确定性地 301。`_zh` 到 zh-hant，与旧站一致；网盘授权页例外，见 4.6。
+**手册与备份教程的旧入口**（2026-12 起，香港繁体与日文的译本补齐之后）也走协商，只在地址本来的语言附近细分：
+
+- `/wiki_zh`、`/backups_zh`：与 `/desktop2_zh` 相同，zh-hk 或 zh-hant，默认 zh-hant；
+- `/wiki_en`、`/backups_en`：第一个受支持的语言是日文时去 ja，其余一律 en；
+- `/backups`：第一个受支持的语言是繁体时去 zh-hk 或 zh-hant，其余一律 zh-hans；
+- `/wiki`：不协商，确定性地去 zh-hans。
+
+不做五种语言的全面协商，是因为 Android 已经按 App 的界面语言选好了打开哪一个地址，浏览器的语言与 App 的界面语言可以不同：手机系统是英文、App 用中文的人，
+照浏览器全面协商会被带到英文页。`/wiki` 只在简体环境下打开，没有要细分的语言。
+
+**单语言旧地址**：按 4.4 的表确定性地 301。网盘授权页例外，见 4.6。
 
 **301 的缓存**：先带 `Cache-Control: max-age=86400`，稳定一两个月后再加长。这样写错的映射修正后，最多一天就从用户浏览器里消失。
 

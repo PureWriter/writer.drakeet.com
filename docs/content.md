@@ -15,7 +15,7 @@
 | 首页 | `content/_index.<语言>.html` | zh-hans、zh-hant、zh-hk、en、ja | `/<语言>/` |
 | 桌面版下载 | `content/desktop/` | 同上，加 ru | `/<语言>/desktop/` |
 | 使用手册 | `content/manual/` | zh-hans、zh-hant、zh-hk、en、ja | `/<语言>/manual/` |
-| 自动备份与云备份教程 | `content/backups/` | zh-hans、zh-hant、en | `/<语言>/backups/` |
+| 自动备份与云备份教程 | `content/backups/` | zh-hans、zh-hant、zh-hk、en、ja | `/<语言>/backups/` |
 | Markdown 教程 | `content/markdown/` | zh-hans | `/zh-hans/markdown/` |
 | 保护机制 | `content/protections/` | zh-hans | `/zh-hans/protections/` |
 | 请使用正版 | `content/genuine/` | zh-hans、zh-hant、en、ja | `/<语言>/genuine/`（旧地址 `/warning` 只跳到简体页） |
@@ -95,8 +95,8 @@ python3 -I scripts/compare-text.py <旧页.html> /tmp/site-<页面>/<语言>/<�
 | `/desktop`、`desktop?lang=<x>`、`/desktop2`、`/desktop2_en`、`/desktop_en` | `/<语言>/desktop/` |
 | `/desktop2_zh`、`/desktop_zh` | `/zh-hant/desktop/` |
 | `/desktop2_ru` | `/ru/desktop/` |
-| `/wiki`、`/wiki_zh`、`/wiki_en` | `/zh-hans/manual/`、`/zh-hant/manual/`、`/en/manual/` |
-| `/backups`、`/backups_zh`、`/backups_en` | `/zh-hans/backups/`、`/zh-hant/backups/`、`/en/backups/` |
+| `/wiki`、`/wiki_zh`、`/wiki_en` | `/zh-hans/manual/`、`/zh-hant/manual/`（香港去 `/zh-hk/manual/`）、`/en/manual/`（日文去 `/ja/manual/`） |
+| `/backups`、`/backups_zh`、`/backups_en` | `/zh-hans/backups/`（繁体去各自的版本）、`/zh-hant/backups/`（香港去 `/zh-hk/backups/`）、`/en/backups/`（日文去 `/ja/backups/`） |
 | `/markdown`、`/protections`、`/warning` | `/zh-hans/markdown/`、`/zh-hans/protections/`、`/zh-hans/genuine/` |
 | `/privacy`、`/privacy_en` | `/zh-hans/android/privacy/`、`/en/android/privacy/` |
 | `/ios/privacy?lang=<x>`、`/ios/support?lang=<x>` | `/<语言>/ios/privacy/`、`/<语言>/ios/support/` |

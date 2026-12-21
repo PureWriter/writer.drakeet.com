@@ -99,11 +99,11 @@ Pure Writer for iOS also has “Back Up to iCloud”. When iCloud is available o
 
 - It can be used together with a cloud drive.
 - Backups in iCloud can be restored only in Pure Writer for iOS, not on Android or desktop.
-- It’s only for restoring and doesn’t sync what you’re editing. Images in Markdown documents aren’t saved with it either; they’re saved with your cloud drive backups.
+- It’s only for restoring and doesn’t sync what you’re editing. Images in your documents aren’t saved with it either; they’re saved with your cloud drive backups.
 
 ### Still using WebDAV or Google Drive? (Android)
 
-Under “Cloud connection type” on Android, WebDAV and Google Drive are marked as not supported in new versions: new versions released after October 31, 2027 won’t support them. Versions already installed aren’t affected and won’t stop working. With them, images in Markdown documents aren’t saved with cloud backup and cloud sync, and you can’t sync with Pure Writer for iOS or Pure Writer Desktop.
+Under “Cloud connection type” on Android, WebDAV and Google Drive are marked as not supported in new versions: new versions released after October 31, 2027 won’t support them. Versions already installed aren’t affected and won’t stop working. With them, images in your documents aren’t saved with cloud backup and cloud sync, and you can’t sync with Pure Writer for iOS or Pure Writer Desktop.
 
 We recommend switching to OneDrive, Dropbox, or AliyunDrive:
 

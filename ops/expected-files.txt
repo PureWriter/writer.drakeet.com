@@ -138,6 +138,7 @@ img/og/zh-hans.<fingerprint>.jpg
 img/og/zh-hant.<fingerprint>.jpg
 indexnow.txt
 ja/404.html
+ja/backups/index.html
 ja/blog/distraction-free-writing-app/index.html
 ja/blog/getting-started/index.html
 ja/blog/index.html
@@ -210,6 +211,7 @@ zh-hant/ios/support/index.html
 zh-hant/manual/index.html
 zh-hant/sitemap.xml
 zh-hk/404.html
+zh-hk/backups/index.html
 zh-hk/desktop/index.html
 zh-hk/index.html
 zh-hk/ios/index.html
