@@ -14,7 +14,7 @@
 |---|---|---|---|
 | 首页 | `content/_index.<语言>.html` | zh-hans、zh-hant、zh-hk、en、ja | `/<语言>/` |
 | 桌面版下载 | `content/desktop/` | 同上，加 ru | `/<语言>/desktop/` |
-| 使用手册 | `content/manual/` | zh-hans、zh-hant、en | `/<语言>/manual/` |
+| 使用手册 | `content/manual/` | zh-hans、zh-hant、zh-hk、en、ja | `/<语言>/manual/` |
 | 自动备份与云备份教程 | `content/backups/` | zh-hans、zh-hant、en | `/<语言>/backups/` |
 | Markdown 教程 | `content/markdown/` | zh-hans | `/zh-hans/markdown/` |
 | 保护机制 | `content/protections/` | zh-hans | `/zh-hans/protections/` |

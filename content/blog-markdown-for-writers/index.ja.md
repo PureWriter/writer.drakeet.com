@@ -2,7 +2,7 @@
 title: マークダウンの書き方：文章を書く人のための基本と一覧 - 純純執筆
 description: マークダウン（Markdown）は、いくつかの記号でプレーンテキストに見出しや太字、箇条書きなどの書式を書き込む書き方です。文章を書く人向けに、基本の書き方の一覧と例、改行や空行、箇条書きの字下げなど、つまずきやすいところをまとめました。
 date: 2026-11-13
-lastmod: 2026-11-13
+lastmod: 2026-12-21
 url: blog/markdown-for-writers/
 jsonld: article
 ---
@@ -27,12 +27,12 @@ jsonld: article
     overflowPreviewAndExport
     「プレビュー / PDF・縦長画像・DOCX・EPUB として保存…」、settingsTitle「設定」、settingsMarkdownOptions「Markdown オプション」、
     settingsMarkdownSoftBreaks「単一の改行を改行として扱う」；
-  - Android（values-ja/strings.xml）：optionsForTheFewPeople「こだわりの設定」；「GFM line breaks / Soft break adds new line」是 values/strings.xml 里
+  - Android（values-ja/strings.xml）：markdownOptions「Markdown オプション」；「GFM line breaks / Soft break adds new line」是 values/strings.xml 里
     translatable="false" 的 titleGFMBreaks，日文界面同样显示英文原文；
   - 桌面版（res/Japanese.kt）：plainText「プレーンテキスト」（状态栏按钮显示的文字）。
-  Android 的顶栏、快捷输入栏、⊕ 旁的 M↓ 按钮与 iOS 编辑器右上角的按钮用描述的说法，写法与日文《使い方》一文一致
+  Android 与 iOS 右上角的格式按钮、快捷输入栏、「＋」旁的 M↓ 按钮用描述的说法，写法与日文《使い方》一文一致
   （トップバー、ショートカットバー）。「…」面板照日文 iOS 支持页的写法用符号表示。
-  手册没有日文版：链接到英文手册并注明（英語）；《Markdown 简明教程》只有简体中文，不链接。
+  手册链接指向日文手册；《Markdown 简明教程》只有简体中文，不链接。
   维护：手册改了相关说法，或三端的日文界面文字改了，这里跟着改。示例都放在行内代码或代码块里；改动示例后要重新构建，
   核对页面上显示的是原文，尤其注意正文里不要出现成对的半角波浪号（会被渲染成删除线）。
 -->
@@ -170,20 +170,20 @@ CommonMark の規則では、この 2 行は同じ段落で、表示すると 1 
 
 純純執筆（Pure Writer）は文章を書くためのテキストエディタで、本文はプレーンテキストで保存され、リッチテキストには対応していません。見出しや太字が必要なときは、文章ごとに Markdown へ切り替えます。
 
-- **Android 版**：トップバー右側の `TXT` アイコンをタップすると `M↓` に変わり、Markdown になります。右下の ⊕ の横にある小さな `M↓` ボタンで、編集とプレビューを切り替えます。
-- **iOS 版**：エディタ右上の、ふだんは文章の形式を表示しているボタンから「Markdown に切り替え」を選びます。編集中は見出しや強調などに色が付き、記号は見えたままです。仕上がりは「…」のパネルの「プレビュー / PDF・縦長画像・DOCX・EPUB として保存…」で確認します。
-- **パソコン版**：ウィンドウ下部のステータスバーにある「プレーンテキスト」をクリックし、「Markdown」を選びます。今のところプレビューはなく、スマートフォンに同期すればそちらでプレビューできます。
+- **Android 版**：右上の `TXT` と表示されているボタンをタップし、メニューの「Markdown モードに切り替え」を選ぶと `M↓` に変わり、Markdown になります。右下の「＋」の横にある `M↓` ボタンで、編集とプレビューを切り替えます。
+- **iOS 版**：右上の `TXT` と表示されているボタンをタップし、メニューの「Markdown に切り替え」を選びます。編集中は見出しや強調などに色が付き、記号は見えたままです。右下の「＋」の横にある `M↓` ボタンで、編集とプレビューを切り替えます。
+- **パソコン版**：ウィンドウ下部のステータスバーにある「プレーンテキスト」をクリックし、「Markdown」を選びます。5.4.0 以降は、タブバー右側の「エディタとプレビュー」で、書きながら仕上がりを確認できます。7.0.0 以降は「プレビューのみ」も選べます。
 
 3 つとも、記号を隠して仕上がりの見た目で編集する機能はありません。Android 版と iOS 版では、ショートカットバー左端の `M↓` ボタンで Markdown パネルを開き、見出しや表などを挿入できます（パソコン版にはありません）。
 
 一般的な説明と違う点もあります。
 
 - CommonMark を基本に、表、タスクリスト、取り消し線、LaTeX の数式、一部の HTML タグに対応。`==ハイライト==`、脚注、`<center>` タグには非対応で、中央揃えは `<p align="center">…</p>` と書きます。
-- 1 回の改行をそのまま改行として表示する設定が、最初からオンです。iOS 版は「設定 › Markdown オプション」の「単一の改行を改行として扱う」、Android 版は「こだわりの設定」の「GFM line breaks / Soft break adds new line」です。
+- 1 回の改行をそのまま改行として表示する設定が、最初からオンです。iOS 版とパソコン版は「設定 › Markdown オプション」の「単一の改行を改行として扱う」、Android 版は「Markdown オプション」の「GFM line breaks / Soft break adds new line」です（Android 版で変更するには純純執筆 Pro が必要です）。
 - 取り消し線になるのはチルダ 2 つだけで、半角のチルダ 1 つは範囲に使えます。
 - テキストファイルで書き出すと .md になります。.txt にしたいときは先にプレーンテキストに切り替えます（記号は消えません）。Android 版と iOS 版はプレビューの画面から PDF、DOCX、EPUB などでも保存できます（Android 版は純純執筆 Pro が必要）。
 
-書き方の詳細は、マニュアルの [Pure Writer Markdown User Guide](/en/manual/#pure-writer-markdown-user-guide)（英語）にあります。
+書き方の詳細は、[マニュアルの Markdown ガイド](/ja/manual/#pure-writer-markdown-user-guide)にあります。
 
 ## よくある質問 {#faq}
 

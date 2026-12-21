@@ -2,7 +2,7 @@
 title: 写日记用什么软件保密？怎么判断日记软件够不够私密 - 纯纯写作
 description: 写日记用什么软件保密？先看三件事：日记存在哪里，别人拿到您的手机时能不能直接打开，备份与导出的文件有没有保管好。本文列出日记泄露的常见途径与逐项自查的方法，并如实说明纯纯写作适不适合写日记。
 date: 2026-11-13
-lastmod: 2026-11-29
+lastmod: 2026-12-21
 url: blog/private-diary-app/
 jsonld: article
 ---
@@ -31,7 +31,7 @@ jsonld: article
     系统里的指纹被移除后锁定自动解除（WriterActivity.onStart）。设置项 2017 年的提交 f4e8c61cc 起就有，最新的发布标签 30.4.0 包含。
     iOS 版与桌面版的界面文字里没有找到对应的功能，文中不写它们「有」或「没有」，只建议使用系统的 App 锁定与锁屏密码。
   - 每日统计：iOS 版功能面板的「每日统计」（writer/Main/OverflowItems.swift，Localizable.xcstrings 的 overflowDailyStatistics、
-    dailyStatisticsHeatmap 等，提交 36b80736，标签 1.0 起包含）；Android 版「更多」面板的「每日统计」（res/layout/sheet_overflow.xml 的
+    dailyStatisticsHeatmap 等，提交 36b80736，标签 1.0 起包含）；Android 版右上角「⋯」面板的「每日统计」（res/layout/sheet_overflow.xml 的
     dailyTextView，打开 DailyActivity，提交 cdc8887f7，标签 20.2.1 起包含）。桌面版没有核实，不写。
   - 「从其他 App 导入」里的日记类来源 Day One、Apple 手记、Journey：iOS 版 ImportSourcesScreen（标签 1.0 起）、
     Android 版 ImportSourcesFragment（标签 30.1.0 起）、桌面版 ImportSourcesPanel（标签 4.5.0 起）都有这三项。
@@ -91,7 +91,7 @@ iPhone 可以在「设置 › 通知」中把「显示预览」改为「解锁�
 
 - **一本书写一年**：纯纯写作按书、卷、文章组织，例如一年一本书、每月一卷、每天一篇。
 - **插入日期**：Android 版与 iOS 版新建快捷输入项时，「内容」写 `${yyyy 年 M 月 d 日 EEEE HH 时 mm 分}`，点按就插入「2020 年 4 月 1 日 星期三 21 时 43 分」这样的当前时间，见[如何通过快捷输入项插入当前时间？](/zh-hans/manual/#如何通过快捷输入项插入当前时间)
-- **每日统计**：Android 版顶栏的「更多」（⋮）与 iOS 版顶栏右侧的「⋯」里有「每日统计」，用热力图显示每天写了多少，并列出写作天数与字数。
+- **每日统计**：Android 版与 iOS 版右上角的「⋯」里有「每日统计」，用热力图显示每天写了多少，并列出写作天数与字数。
 - **从其他 App 导入**：三端的「从其他 App 导入」可以导入文本文件与部分其他写作 App 的导出文件，来源里有 Day One、Apple 手记与 Journey。
 
 不太适合的情形：正文是纯文本，不能直接在正文里嵌入照片，配图要把文章切换为 Markdown；iOS 版需要 iOS 26 或 iPadOS 26 及以上版本；桌面版只能一键导出所有内容（TXT 与 MD 文件），还不能单独导出某一篇。

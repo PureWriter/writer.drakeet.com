@@ -2,7 +2,7 @@
 title: "Markdown for writers: what it is, and how it compares to plain text and Word - Pure Writer"
 description: "Markdown is a way to mark headings, emphasis and lists in plain text with a few ordinary symbols. How it compares to plain text and rich text in Word, the syntax a writer actually needs, and the line break and list rules that trip people up."
 date: 2026-11-13
-lastmod: 2026-11-13
+lastmod: 2026-12-21
 url: blog/markdown-for-writers/
 jsonld: article
 ---
@@ -22,9 +22,9 @@ jsonld: article
   - 其余（是什么、写法对照表、段落与换行、列表的空行与缩进、反斜杠、# 后的空格、--- 的陷阱）与主稿对应。
   通用知识的依据与主稿相同（CommonMark 与 GFM 规范，「2004 年由 John Gruber 提出」）。
   纯纯写作的事实与主稿相同，界面名称照英文使用手册（content/manual/index.en.md）：
-  「What is Markdown?」（the TXT icon、the small M↓ button next to ⊕、“Switch to Markdown”、
+  「What is Markdown?」（the TXT button in the top-right corner、the M↓ button next to “+”、“Switch to Markdown”、
   “Preview & Save as PDF, Long Image, DOCX, EPUB…”、the button that shows “Plain text” in the status bar）、
-  「Note」第 4、7 条（“Treat Single Newlines as Line Breaks”、“Settings › Markdown Options”、Fine-tuning 里的
+  「Note」第 4、7 条（“Treat Single Newlines as Line Breaks”、“Settings › Markdown Options”、Android 的 Markdown Options 里的
   “GFM line breaks / Soft break adds new line”）、「About the Markdown panel」、「Can Pure Writer render Markdown as I type?」、
   「Strikethrough and underline」、「Why don’t highlighting and some other syntax work?」、「Why can’t I center text with the <center> tag?」、
   「Why are documents exported as .md files?」、「Can I export to .docx, .epub, or other formats?」（Android 的
@@ -144,16 +144,16 @@ Put a backslash before a mark to show it as is: `\*` shows an asterisk, and `\#`
 
 Pure Writer is a plain text editor for writing. It doesn’t support rich text; for headings or bold, you switch a document to Markdown. Each document is switched on its own:
 
-- **Android**: Tap the `TXT` icon on the right of the top bar; it changes to `M↓`. Tap the small `M↓` button next to ⊕ in the bottom-right corner to switch between editing and preview.
-- **iOS**: Tap the button in the top-right corner of the editor (it normally shows the document’s format) and choose “Switch to Markdown”. Headings, emphasis and the like are colored as you edit, with the marks still visible; to see the formatted result, use “Preview & Save as PDF, Long Image, DOCX, EPUB…”.
-- **Desktop**: Click the button that shows “Plain text” in the status bar and choose “Markdown”. Pure Writer Desktop doesn’t render Markdown for now, so there’s no preview; once the document syncs to your phone, you can preview it there.
+- **Android**: Tap the button in the top-right corner that shows `TXT` and choose “Switch to Markdown mode” from the menu; the button changes to `M↓`. Tap the `M↓` button next to “+” in the bottom-right corner to switch between editing and preview.
+- **iOS**: Tap the button in the top-right corner that shows `TXT` and choose “Switch to Markdown” from the menu. Headings, emphasis and the like are colored as you edit, with the marks still visible; tap the `M↓` button next to “+” in the bottom-right corner to switch between editing and preview.
+- **Desktop**: Click the button that shows “Plain text” in the status bar and choose “Markdown”. From version 5.4.0 you can click “Editor and Preview” on the right of the tab bar to see the formatted result as you write, and from version 7.0.0 you can also choose “Preview Only”.
 
 None of the three hides the marks as you type. On Android and iOS, the `M↓` button at the left end of the shortcut bar opens the Markdown panel for inserting headings, lists, tables and more; the desktop version has no panel.
 
 Some details differ from the general rules above:
 
 - It’s based on CommonMark, plus tables, task lists, strikethrough, LaTeX formulas and a few HTML tags. `==highlighted text==`, footnotes and the `<center>` tag aren’t supported; to center text, use `<p align="center">…</p>`.
-- A single line break shows as a line break by default. The setting is “Treat Single Newlines as Line Breaks” in “Settings › Markdown Options” on iOS, and “GFM line breaks / Soft break adds new line” in Fine-tuning on Android.
+- A single line break shows as a line break by default. The setting is “Treat Single Newlines as Line Breaks” in “Settings › Markdown Options” on iOS and desktop, and “GFM line breaks / Soft break adds new line” in “Markdown Options” on Android (changing it requires Pure Writer Pro).
 - Markdown documents export as .md files; for .txt, switch to plain text first, which keeps the marks. Android and iOS can also save as PDF, DOCX or EPUB from the preview page (on Android, with Pure Writer Pro).
 
 For every mark and how it behaves in Pure Writer, see the [Pure Writer Markdown User Guide](/en/manual/#pure-writer-markdown-user-guide).

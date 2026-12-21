@@ -2,7 +2,7 @@
 title: 純純執筆（Pure Writer）の使い方ガイド - 純純執筆
 description: 純純執筆（Pure Writer）の使い方を、インストールしたばかりの方向けに使い始める順にまとめました。本と文章の作り方、ショートカットバー、Markdown、履歴、クラウドバックアップ、同期、書き出しの入り口を版ごとに紹介します。
 date: 2026-11-13
-lastmod: 2026-11-29
+lastmod: 2026-12-21
 url: blog/getting-started/
 jsonld: article
 ---
@@ -10,21 +10,21 @@ jsonld: article
 <!--
   博客文章：纯纯写作使用教程（日文版）。底本是简体母稿 index.zh-hans.md，为日本读者重写，不是逐句翻译。
   定位：回答「純純執筆 使い方」「Pure Writer 使い方」。写给刚装上纯纯写作的人的入门导览：按「第一次打开之后会依次用到什么」
-  编排成路线图，每一步只写做什么、入口在哪里，细节链接到英文手册的对应问答（官网没有日文手册，链接注明（英語））。不写价格与宣传语。
+  编排成路线图，每一步只写做什么、入口在哪里，细节链接到日文手册的对应问答。不写价格与宣传语。
   与简体母稿的差别：
   - 下载按日文首页：Android 版只给 Google Play，iOS 版给 App Store，桌面版给日文パソコン版页；
   - 删去「中国大陆的用户推荐使用阿里云盘」与支付宝；账号一问按英文手册「Is there a limit to the number of devices…」
     「Can I use a membership bought on one platform on another?」的意思写，不提支付宝；
   - 格式化选项的例子去掉「在汉字与英文之间插入空格」「简繁转换」，只留空行与段首缩进；「繁化姬」按英文手册
     「When your text is sent over the internet」的说法写明只在界面语言为中文时出现；
-  - Markdown 教程只有简体中文，改指英文手册的「Pure Writer Markdown User Guide」；备份教程改指英文版；
+  - Markdown 教程只有简体中文，改指手册的 Markdown 使用指南（/ja/manual/）；备份教程改指英文版；
   - 新增「困ったときは」里的日文 iOS 支持页链接。
   关于纯纯写作的事实取自简体使用手册（与简体母稿的出处相同，见母稿开头的注释），另有日文首页的「ダウンロード」一节、
   日文 iOS 版介绍页的「動作環境・無料体験・メンバーシップ」、日文パソコン版页。
   界面名称一律取自三端的日文资源，逐项出处：
   - Android（values-ja/strings.xml）：settings 設定；createNew 新しい文章（menu_sheet_overflow.xml）；category フォルダ；trash ゴミ箱；
     searchArticles 文章を検索 / 文章へすばやくジャンプ；createShortcutLabel ショートカットを作成；findReplace 検索と置換；redo やり直す；
-    spacingsAndMargins 行間・左右の余白；typewriterMode タイプライター；themesAndPapers テーマと背景；formatters「書式オプション\n一括整形」（「⋮」中的菜单项，两行；formatterAction 一括整形）；history 履歴；backupSettingTitle バックアップとクラウドの同期；
+    spacingsAndMargins 行間・左右の余白；typewriterMode タイプライター；themesAndPapers テーマと背景；formatters「書式オプション\n一括整形」（右上角「…」面板中的菜单项，两行；formatterAction 一括整形）；history 履歴；backupSettingTitle バックアップとクラウドの同期；
     cloudConnection クラウド接続タイプ；signIn ログイン；previewAndExport プレビュー ＆ エクスポート（PDF、長い画像、docx、epub）…；
     exportBook 本を一つのファイルにまとめて出力；
   - iOS（Localizable.xcstrings 的 ja）：settingsTitle 設定；sidebarNewArticle 新しい文章；overflowSearchArticles 文章を検索 / 目的の文章へすばやく移動；
@@ -33,17 +33,17 @@ jsonld: article
     overflowFormatters 書式オプション・ワンタップ整形；formattingOneTap ワンタップ整形；markdownSwitchToMarkdown Markdown に切り替え；
     overflowPreviewAndExport プレビュー / PDF・縦長画像・DOCX・EPUB として保存…；overflowHistory 履歴；backupTitle バックアップとクラウド同期；
     backupCloudDriveRow クラウドドライブ；backupICloudTitle iCloud にバックアップ；bookExportTitle まとめて書き出す；booksTrashName ゴミ箱；
-  - 桌面版（res/Japanese.kt）：settings 設定；insertNewTextBelow この下に新しい文章を挿入；toggleBottomDrawer ボトムバーの切り替え；
+  - 桌面版（res/Japanese.kt）：settings 設定；insertNewTextBelow この下に新しい文章を挿入；toggleBottomDrawer ショートカットバーの表示／非表示；
     redo やり直し；font フォント；paragraphSpacing 段落間隔；formatterOptionsTooltip 書式設定オプション（F5：一括整形）（顶栏按钮的提示文字；正文只引用前半，F5 快捷键手册没写，不提）；
     plainText プレーンテキスト；history 履歴；cloudBackupScreenTitle バックアップとクラウド同期；libraryExportMenu すべての内容を書き出す…。
-  Android 顶栏的「⋮」与 iOS 的「…」按日文 iOS 支持页的写法用符号表示，不引用名称。
+  Android 与 iOS 右上角的「…」（34.0.0 起两端相同）按日文 iOS 支持页的写法用符号表示，不引用名称。
   维护：手册改了相关说法（入口、菜单名、各端差异、导出格式、Pro 的范围），或三端的日文界面文字改了，这里跟着改。
   页内目录是手写的，各节的 id 写在标题后面，改标题时不必改 id。
 -->
 
 # 純純執筆（Pure Writer）の使い方ガイド
 
-純純執筆をインストールしたばかりの方に向けて、使い始めてから順に必要になる機能を並べました。各ステップでは何をするか、どこから操作するかだけを書き、詳しい説明は[ユーザーマニュアル](/en/manual/)（英語）に譲ります。Android 版、iOS 版、パソコン版で操作が異なるところは、版ごとに書き分けています。
+純純執筆をインストールしたばかりの方に向けて、使い始めてから順に必要になる機能を並べました。各ステップでは何をするか、どこから操作するかだけを書き、詳しい説明は[ユーザーマニュアル](/ja/manual/)に譲ります。Android 版、iOS 版、パソコン版で操作が異なるところは、版ごとに書き分けています。
 
 1. [ダウンロードとインストール](#install)
 2. [本、フォルダ、文章](#books)
@@ -65,7 +65,7 @@ jsonld: article
 
 ## 本、フォルダ、文章 {#books}
 
-- **本**：いちばん外側のまとまりで、たとえば長編小説 1 作、日記 1 冊です。書名をタップすると本の一覧が開き、ほかの本に切り替えられます。書名は Android 版では画面上部、iOS 版では画面下部、パソコン版ではウィンドウ左上にあります。
+- **本**：いちばん外側のまとまりで、たとえば長編小説 1 作、日記 1 冊です。書名をタップすると本の一覧が開き、ほかの本に切り替えられます。書名は Android 版と iOS 版では画面左下、パソコン版ではウィンドウ左上にあります。
 - **文章**：本の中の一つひとつの文章で、サイドバーの文章リストに並びます。
 - **フォルダ**：本の中のグループで、章ごとに文章をまとめられます。Android 版では、フォルダは手動で並べ替えているときだけ表示されます。
 
@@ -73,15 +73,15 @@ jsonld: article
 
 ## 最初の文章を書く {#first-article}
 
-新しい文章を作るには、Android 版は右下の ⊕ をタップしてメニューの「新しい文章」を、iOS 版は右下の「＋」をタップして「新しい文章」を選びます。パソコン版は、サイドバーの文章を右クリックして「この下に新しい文章を挿入」を選びます。文章は自動で保存されるので、保存の操作は要りません。
+新しい文章を作るには、Android 版は右下の「＋」をタップしてメニューの「新しい文章」を、iOS 版は右下の「＋」をタップして「新しい文章」を選びます。パソコン版は、サイドバーの文章を右クリックして「この下に新しい文章を挿入」を選びます。文章は自動で保存されるので、保存の操作は要りません。
 
-文章を探すには、Android 版は右上の「⋮」の「文章を検索 / 文章へすばやくジャンプ」、iOS 版は右上の「…」のパネルの「文章を検索 / 目的の文章へすばやく移動」を使います。パソコン版はトップバーの検索ボタンか Esc キーです。覚えている一文を入力すれば見つかります（[マニュアル](/en/manual/#search-articles--jump-to-articles-quickly)、英語）。
+文章を探すには、Android 版は右上の「…」のパネルの「文章を検索 / 文章へすばやくジャンプ」、iOS 版は同じパネルの「文章を検索 / 目的の文章へすばやく移動」を使います。パソコン版はトップバーの検索ボタンか Esc キーです。覚えている一文を入力すれば見つかります（[マニュアル](/ja/manual/#search-articles--jump-to-articles-quickly)）。
 
 ## 入力を快適にする {#input}
 
-- **ショートカットバー**：キーボードの上のバーに、人物名やかぎかっこ「」などのよく使う文字や、取り消し、やり直し、ワンタップ整形などの操作を置けます。追加するには、Android 版はバーの「⊕ ショートカットを作成」、iOS 版は「＋ ショートカット」をタップします。パソコン版はトップバーの「ボトムバーの切り替え」で表示し、内容はスマートフォンで編集して同期します（[マニュアル](/en/manual/#shortcut-bar)、英語）。
-- **検索と置換**：Android 版は「⋮」、iOS 版は「…」のパネルで「検索と置換」を選ぶと、文章をまたいで置換できます（Android 版の置換には純純執筆 Pro が必要です）。パソコン版は Ctrl+F（macOS では Command+F）で、現在の文章だけが対象です（[マニュアル](/en/manual/#find--replace-in-texts)、英語）。
-- **取り消しとやり直し**：iOS 版は、右上の文章の形式を表示しているボタンのメニューに「元に戻す」と「やり直す」があります。Android 版の「やり直す」は「⋮」のパネルの下部、パソコン版の「やり直し」は右クリックメニューにあり、キーボードショートカットも使えます（[マニュアル](/en/manual/#redo-content-that-was-mistakenly-undone)、英語）。
+- **ショートカットバー**：キーボードの上のバーに、人物名やかぎかっこ「」などのよく使う文字や、取り消し、やり直し、ワンタップ整形などの操作を置けます。追加するには、Android 版はバーの「⊕ ショートカットを作成」、iOS 版は「＋ ショートカット」をタップします。パソコン版はトップバー左側の「ショートカットバーの表示／非表示」で表示し、5.7.0 以降はバーの末尾から直接、追加や編集ができます（[マニュアル](/ja/manual/#shortcut-bar)）。
+- **検索と置換**：Android 版も iOS 版も、右上の「…」のパネルで「検索と置換」を選ぶと、文章をまたいで置換できます（Android 版の置換には純純執筆 Pro が必要です）。パソコン版は Ctrl+F（macOS では Command+F）で、現在の文章だけが対象です（[マニュアル](/ja/manual/#find--replace-in-texts)）。
+- **取り消しとやり直し**：Android 版と iOS 版は、編集中に左上の取り消しボタンを長押しすると、メニューから「やり直す」を選べます。パソコン版の「やり直し」は右クリックメニューにあり、キーボードショートカットも使えます（[マニュアル](/ja/manual/#redo-content-that-was-mistakenly-undone)）。
 
 ## 表示を整える {#layout}
 
@@ -97,19 +97,19 @@ jsonld: article
 
 純純執筆の本文はプレーンテキストで、文字を直接太字にはできません。全体を整えるには書式オプションを、見出しや太字が必要なときは Markdown を使います。
 
-**書式オプション**は、余分な空行を取り除く、段落の頭に字下げを入れる、といった整理を全体に一度で行います。よく使う整理をまとめて実行する「ワンタップ整形」（Android 版とパソコン版では「一括整形」）もあります。Android 版は「⋮」の「書式オプション」、iOS 版は「…」のパネルの「書式オプション・ワンタップ整形」、パソコン版はトップバーの「書式設定オプション」ボタンから使い、結果が気に入らなければ取り消せます。
+**書式オプション**は、余分な空行を取り除く、段落の頭に字下げを入れる、といった整理を全体に一度で行います。よく使う整理をまとめて実行する「ワンタップ整形」（Android 版とパソコン版では「一括整形」）もあります。Android 版は右上の「…」のパネルの「書式オプション」、iOS 版は同じパネルの「書式オプション・ワンタップ整形」、パソコン版はトップバーの「書式設定オプション」ボタンから使い、結果が気に入らなければ取り消せます。
 
 **Markdown** は `**太字**` や `# 見出し` のような記号で書式を示す書き方で、文章ごとに切り替えます。
 
-- **Android 版**：トップバー右側の `TXT` アイコンをタップします。右下の ⊕ の横にある小さな `M↓` ボタンでプレビューできます。
-- **iOS 版**：エディタ右上の文章の形式を表示しているボタンをタップし、「Markdown に切り替え」を選びます。仕上がりは「…」のパネルの「プレビュー / PDF・縦長画像・DOCX・EPUB として保存…」で確認します。
-- **パソコン版**：ウィンドウ下部のステータスバーにある「プレーンテキスト」をクリックし、「Markdown」を選びます。パソコン版には今のところプレビューがありません。
+- **Android 版**：右上の `TXT` と表示されているボタンをタップし、メニューの「Markdown モードに切り替え」を選びます。右下の「＋」の横にある `M↓` ボタンでプレビューできます。
+- **iOS 版**：右上の `TXT` と表示されているボタンをタップし、メニューの「Markdown に切り替え」を選びます。右下の「＋」の横にある `M↓` ボタンでプレビューできます。
+- **パソコン版**：ウィンドウ下部のステータスバーにある「プレーンテキスト」をクリックし、「Markdown」を選びます。5.4.0 以降は、タブバー右側の「エディタとプレビュー」で、書きながら仕上がりを確認できます。
 
-書き方は[マニュアルの Markdown ガイド](/en/manual/#pure-writer-markdown-user-guide)（英語）にあります。
+書き方は[マニュアルの Markdown ガイド](/ja/manual/#pure-writer-markdown-user-guide)にあります。
 
 ## 履歴で以前の原稿を取り戻す {#history}
 
-書き直しに失敗したり消しすぎたりしたときは、「履歴」でその文章が最近保存された版をプレビューし、元に戻せます。Android 版は「⋮」、iOS 版は「…」のパネルから、パソコン版はトップバーの「履歴」ボタンから開きます。履歴はその端末にだけ保存され、件数にも上限があるので、バックアップの代わりにはなりません（[マニュアル](/en/manual/#restore-the-content-of-an-article-back-to-an-earlier-revision-through-history)、英語）。
+書き直しに失敗したり消しすぎたりしたときは、「履歴」でその文章が最近保存された版をプレビューし、元に戻せます。Android 版も iOS 版も右上の「…」のパネルから、パソコン版はトップバーの「履歴」ボタンから開きます。履歴はその端末にだけ保存され、件数にも上限があるので、バックアップの代わりにはなりません（[マニュアル](/ja/manual/#restore-the-content-of-an-article-back-to-an-earlier-revision-through-history)）。
 
 ## 最初の日にクラウドバックアップを設定する {#backup}
 
@@ -130,11 +130,11 @@ jsonld: article
 - **Android 版・iOS 版**：1 つの文章は、Android 版は「プレビュー ＆ エクスポート（PDF、長い画像、docx、epub）…」、iOS 版は「プレビュー / PDF・縦長画像・DOCX・EPUB として保存…」から、TXT、MD、PDF、DOCX、EPUB、画像として保存できます。本をまるごと書き出すには、サイドバーのメニューで「本を一つのファイルにまとめて出力」（Android 版）、「まとめて書き出す」（iOS 版）を選びます（TXT、DOCX、EPUB）。Android 版のこの 2 つには純純執筆 Pro が必要です。
 - **パソコン版**：「バックアップとクラウド同期」ウィンドウの下にある「すべての内容を書き出す…」から、ゴミ箱以外のすべての本を 1 つの ZIP ファイルに書き出せます。本とフォルダごとにフォルダが分かれ、文章は TXT または MD ファイルになります。Markdown の文章で使っている画像も一緒に書き出されます。1 つの文章だけを書き出すことや、DOCX・EPUB での書き出しにはまだ対応していません。
 
-詳しくは[マニュアル](/en/manual/#is-it-possible-to-save-the-article-as-docx-or-epub)（英語）をご覧ください。
+詳しくは[マニュアル](/ja/manual/#is-it-possible-to-save-the-article-as-docx-or-epub)をご覧ください。
 
 ## 困ったときは {#help}
 
-[ユーザーマニュアル](/en/manual/)（英語）と[純純執筆 iOS 版 サポート](/ja/ios/support/)をご確認ください。解決しないときは、[writer@drakeet.com](mailto:writer@drakeet.com) までメールでお問い合わせください。
+[ユーザーマニュアル](/ja/manual/)と[純純執筆 iOS 版 サポート](/ja/ios/support/)をご確認ください。解決しないときは、[writer@drakeet.com](mailto:writer@drakeet.com) までメールでお問い合わせください。
 
 ## よくある質問 {#faq}
 
@@ -152,4 +152,4 @@ jsonld: article
 
 ### 純純執筆の文章はどこに保存されますか？
 
-文章と本体のバックアップは、端末の中に保存されます。クラウドドライブに接続すると、バックアップはご自身のクラウドドライブにアップロードされます。iOS 版は、システムの iCloud が使えるとき、初期設定で自動バックアップをご自身の iCloud にも保存します。ご自身で使う一部のオンライン機能（アプリの言語が中国語のときに表示される「繁化姬」の変換と、Android 版の AI 機能）を除き、文章が純純執筆のサーバーに送られることはありません（[マニュアル](/en/manual/#is-there-a-risk-of-articles-being-leaked-by-using-pure-writer)、英語）。
+文章と本体のバックアップは、端末の中に保存されます。クラウドドライブに接続すると、バックアップはご自身のクラウドドライブにアップロードされます。iOS 版は、システムの iCloud が使えるとき、初期設定で自動バックアップをご自身の iCloud にも保存します。ご自身で使う一部のオンライン機能（アプリの言語が中国語のときに表示される「繁化姬」の変換と、Android 版の AI 機能）を除き、文章が純純執筆のサーバーに送られることはありません（[マニュアル](/ja/manual/#is-there-a-risk-of-articles-being-leaked-by-using-pure-writer)）。

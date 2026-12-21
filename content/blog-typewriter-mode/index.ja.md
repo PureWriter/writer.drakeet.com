@@ -15,14 +15,14 @@ jsonld: article
   母稿「专注模式」一问改为「フォーカスモード」：日文里这个词在不同软件中所指不同，只写两种常见所指，不点名任何软件。
   纯纯写作的事实取自简体使用手册「打字机模式是什么？」「码字的时候只有一段/一行文字高亮是怎么回事？」
   「状态栏专注模式的简介与问题（Android 版）」与「何谓 Markdown？」下「注意事项」第 3 条，与简体母稿相同，没有增加说法。
-  界面名称一律取自三端的日文资源（官网没有日文手册）：
+  界面名称一律取自三端的日文资源，与日文手册一致：
   - Android（values-ja/strings.xml）：settings → 設定，typewriterMode → タイプライター（Android 的日文就是这四个字，不是「タイプライターモード」），
     optionsForTheFewPeople → こだわりの設定，typewriterModeMode0／1 → 段落モード／行モード，lowProfile → ステータスバーフォーカスモード，
     hideStatusBar → ステータスバーを非表示；
   - iOS（Localizable.xcstrings 的 ja）：settingsTitle → 設定，settingsTypewriterMode → タイプライターモード，
     settingsHideStatusBar → ステータスバーを非表示にする；
   - 桌面版（res/Japanese.kt）：settings → 設定，typewriterScrollMode → 現在編集している末行を画面中央に自動スクロール。
-  手册没有日文版，链接到英文手册并注明（英語），与日文首页的做法一致。
+  手册链接指向日文手册（2026-12-21 起有日文版，此前指向英文手册）。
   维护：手册改了上述各节的说法，或三端的日文界面文字改了，这里跟着改。
 -->
 
@@ -76,7 +76,7 @@ jsonld: article
 - **iOS 版**：「設定」の「タイプライターモード」でオン・オフします。ハイライトは段落単位で、プレーンテキストの文章にのみ有効です。Markdown の文章では働きません。
 - **パソコン版**：淡色表示の機能はありません。「設定」には「現在編集している末行を画面中央に自動スクロール」という別の項目があり、名前からわかるとおり、1 つ目の意味に近いものです。
 
-詳しくは、ユーザーマニュアルの「[What is typewriter mode?](/en/manual/#typewriter-mode)」（英語）をご覧ください。
+詳しくは、ユーザーマニュアルの「[タイプライターモードとは？](/ja/manual/#typewriter-mode)」をご覧ください。
 
 ## よくある質問 {#faq}
 

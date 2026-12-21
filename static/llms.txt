@@ -27,7 +27,7 @@ Pure Writer for iOS requires iOS 26 or iPadOS 26 or later. Every feature can be 
 
 ## Help
 
-- [User manual](https://writer.drakeet.com/en/manual/): also in [简体中文](https://writer.drakeet.com/zh-hans/manual/) and [繁體中文](https://writer.drakeet.com/zh-hant/manual/)
+- [User manual](https://writer.drakeet.com/en/manual/): also in [简体中文](https://writer.drakeet.com/zh-hans/manual/), [繁體中文（台灣）](https://writer.drakeet.com/zh-hant/manual/), [繁體中文（香港）](https://writer.drakeet.com/zh-hk/manual/) and [日本語](https://writer.drakeet.com/ja/manual/)
 - [Automatic and cloud backup tutorial](https://writer.drakeet.com/en/backups/): also in [简体中文](https://writer.drakeet.com/zh-hans/backups/) and [繁體中文](https://writer.drakeet.com/zh-hant/backups/)
 - [Markdown quick guide](https://writer.drakeet.com/zh-hans/markdown/) (Simplified Chinese only): switching a document to Markdown, previewing it, and the basic syntax; the user manual covers the full syntax
 - [How Pure Writer protects your writing](https://writer.drakeet.com/zh-hans/protections/) (Simplified Chinese only): autosave, undo, History, Trash, automatic local backups and cloud backups

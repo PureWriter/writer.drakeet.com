@@ -151,6 +151,7 @@ ja/index.html
 ja/ios/index.html
 ja/ios/privacy/index.html
 ja/ios/support/index.html
+ja/manual/index.html
 ja/sitemap.xml
 js/download.min.<fingerprint>.js
 llms-full.txt
@@ -214,4 +215,5 @@ zh-hk/index.html
 zh-hk/ios/index.html
 zh-hk/ios/privacy/index.html
 zh-hk/ios/support/index.html
+zh-hk/manual/index.html
 zh-hk/sitemap.xml

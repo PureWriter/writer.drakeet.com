@@ -194,7 +194,7 @@ scripts/             构建、预览、检查、部署与回滚
 | 俄文（仅桌面版下载页） | `ru` | `ru` | `ru` | `ru_RU` | `_ru` |
 
 - **hreflang 与 og:locale 由一个 head partial 统一输出**，取值来自 `hugo.toml` 里每种语言的参数。不用 Hugo 内置模板的输出：内置模板会把 html lang 的取值（例如 `zh-Hant-TW`）原样当作 hreflang，与本表不一致。
-- **只有繁体（台湾）版本、没有香港版本的页面**（例如使用手册），hreflang 标 `zh-Hant`，香港用户也会匹配到它，不另做重复页面。
+- **只有繁体（台湾）版本、没有香港版本的页面**（例如备份教程），hreflang 标 `zh-Hant`，香港用户也会匹配到它，不另做重复页面。
 - **html lang 的写法**：用 `zh-Hant-TW`、`zh-Hant-HK` 这种带文字代码的写法，CSS 的 `:lang(zh-Hant)` 能同时匹配台湾与香港，繁体字体规则只需写一次。
 - **x-default 指向该页的英文版**；没有英文版的页面不写 x-default，只有一种语言的页面不输出 hreflang。之所以不指向协商入口：Googlebot 抓取时不带语言头，在入口处会落到简体中文页；那样一来，所有「没有匹配语言」的搜索者在结果里看到的都是中文摘要。
 
@@ -223,7 +223,7 @@ scripts/             构建、预览、检查、部署与回滚
 |---|---|---|---|
 | 首页 | zh-hans、zh-hant、zh-hk、en、ja | `/<语言>/` | `/`、`/index(.html)`、`/home_en`（英）、`/dorakito`（日）、`/cn/`（简） |
 | 桌面版下载 | 同上，加 ru | `/<语言>/desktop/` | `/desktop`、`/desktop2*`、`/desktop_*` |
-| 使用手册 | zh-hans、zh-hant、en | `/<语言>/manual/` | `/wiki`、`/wiki_zh`、`/wiki_en` |
+| 使用手册 | zh-hans、zh-hant、zh-hk、en、ja（香港繁体与日文 2026-12 补上） | `/<语言>/manual/` | `/wiki`、`/wiki_zh`、`/wiki_en` |
 | 自动备份与云备份教程 | zh-hans、zh-hant、en | `/<语言>/backups/` | `/backups`、`/backups_zh`、`/backups_en` |
 | Markdown 教程 | zh-hans | `/zh-hans/markdown/` | `/markdown` |
 | 保护机制 | zh-hans | `/zh-hans/protections/` | `/protections` |
@@ -250,7 +250,7 @@ scripts/             构建、预览、检查、部署与回滚
 
 - 各语言首页保留本语言的旧锚点作为别名，例如简体的 `#ios`、`#download`，英文的 `#ios-en`、`#download-en`；
 - 下载页保留 `#download-*`；
-- 使用手册三种语言的标题锚点（简体 137、繁体 137、英文 108 个）原样保留。英文的写法是 Typora 生成的，迁移时逐个写进标题属性。
+- 使用手册三种语言的标题锚点（简体 137、繁体 137、英文 108 个）原样保留。英文的写法是 Typora 生成的，迁移时逐个写进标题属性。2026-12 补上的香港繁体与日文没有旧页，锚点分别沿用台湾繁体与英文的，换语言前缀就能跳到同一条。
 
 ### 4.5 旧地址的映射规则
 

@@ -2,7 +2,7 @@
 title: "How to use Pure Writer: a ten-minute tutorial - Pure Writer"
 description: "A Pure Writer tutorial for new users: books and documents, the shortcut bar, layout, Markdown, History, cloud backup, sync and export, with where to find each on Android, iOS and desktop."
 date: 2026-11-13
-lastmod: 2026-11-29
+lastmod: 2026-12-21
 url: blog/getting-started/
 jsonld: article
 ---
@@ -27,7 +27,7 @@ jsonld: article
   - 书、卷与文章：手册「Why do I still see the starting documents after restoring a backup on a new device?」（书籍列表的位置）、
     「Why can’t I create a folder, or where did my folders go? (Android)」「How do I insert a new document somewhere else?」，
     英文首页「Saving & Recovery」（Trash、Autosave）；
-  - 新建文章（Android 版）：⊕ 默认点按打开菜单（手册「How do I turn on advanced read-only mode? (Android)」）。
+  - 新建文章（Android 版）：右下角的「＋」默认点按打开菜单（手册「How do I turn on advanced read-only mode? (Android)」）。
     菜单项的英文界面文字是「New document」（Android values/strings.xml 的 createNew），英文手册里没有，所以不加引号引用，改用描述；
   - 文章保存在哪里：手册「Could my writing be stolen through Pure Writer?」，措辞跟随该节，不概括出更强的说法；
   - 「写作不需要纯纯写作账号」：英文版 iOS 隐私政策 2.2、英文版 Android 隐私政策（注册账号「this is not necessary」）、
@@ -61,7 +61,7 @@ Pure Writer is available for Android, iPhone and iPad, and desktop (Windows and 
 
 ## Books, folders and documents {#books}
 
-- **Book**: the top level, such as a novel or a journal. Tap or click the book name to open the book list and switch books; it’s at the top on Android, at the bottom on iOS, and in the top-left corner on desktop.
+- **Book**: the top level, such as a novel or a journal. Tap or click the book name to open the book list and switch books; it’s in the bottom-left corner on Android and iOS, and in the top-left corner on desktop.
 - **Document**: each piece of writing in a book, listed in the sidebar.
 - **Folder**: a group inside a book, for example for the chapters of one part. On Android, folders are shown only with manual sorting (“Manual order” under “Sort order” in the sidebar).
 
@@ -69,15 +69,15 @@ If you delete a document by mistake, you can restore it from the Trash.
 
 ## Write your first document {#first-article}
 
-To create a document on Android, tap ⊕ in the bottom-right corner and create a new document from the menu. On iOS, tap “+” in the bottom-right corner and choose “New Document”. On desktop, right-click a document in the sidebar and choose “New document below”. Documents are saved automatically as you edit, so there’s nothing to save by hand.
+To create a document on Android, tap “+” in the bottom-right corner and create a new document from the menu. On iOS, tap “+” in the bottom-right corner and choose “New Document”. On desktop, right-click a document in the sidebar and choose “New document below”. Documents are saved automatically as you edit, so there’s nothing to save by hand.
 
-To find a document later, type something you remember from it into search: on Android, “Find a document” in “More” (⋮) on the top bar; on iOS, “Search Documents / Quickly Jump to a Document” in the panel that “⋯” on the right of the top bar opens; on desktop, the search button on the top bar, or press Esc. See [How do I search for a document?](/en/manual/#search-articles--jump-to-articles-quickly)
+To find a document later, type something you remember from it into search: on Android, “Find a document”, and on iOS, “Search Documents / Quickly Jump to a Document”, in the panel that “⋯” in the top-right corner opens; on desktop, the search button on the top bar, or press Esc. See [How do I search for a document?](/en/manual/#search-articles--jump-to-articles-quickly)
 
 ## Make typing easier {#input}
 
-- **Shortcut bar**: a bar above the keyboard for text you use often, such as character names or a pair of quotation marks, and for actions such as undo and redo. To add a shortcut, tap “⊕ New text shortcut” on the shortcut bar on Android, or “+ Shortcut” on iOS. On desktop, the “Show/hide shortcut bar” button on the top bar shows the shortcuts, which you add and edit on your phone. See [How to use the shortcut bar](/en/manual/#shortcut-bar).
-- **Find and replace**: on Android, choose “Find & replace” from “More” (⋮); on iOS, choose “Find & Replace” in the panel that “⋯” opens. You can replace across documents (on Android, replacing requires Pure Writer Pro). On desktop, press Ctrl+F (Command+F on macOS); the find bar works on the current document only. See [How do I find and replace text?](/en/manual/#find--replace-in-texts)
-- **Undo and redo**: on iOS, tap the button in the top-right corner of the top bar that shows the document’s format, and choose “Undo” or “Redo”. On Android, “Redo” is at the bottom of the panel that “More” (⋮) opens. On desktop, “Redo” is in the editor’s right-click menu. See [How do I redo something I undid by mistake?](/en/manual/#redo-content-that-was-mistakenly-undone)
+- **Shortcut bar**: a bar above the keyboard for text you use often, such as character names or a pair of quotation marks, and for actions such as undo and redo. To add a shortcut, tap “⊕ New text shortcut” on the shortcut bar on Android, or “+ Shortcut” on iOS. On desktop, the “Show/hide shortcut bar” button on the left of the top bar shows the shortcuts, and from version 5.7.0 you can add and edit them right on the bar. See [How to use the shortcut bar](/en/manual/#shortcut-bar).
+- **Find and replace**: on Android, choose “Find & replace”, and on iOS, “Find & Replace”, in the panel that “⋯” in the top-right corner opens. You can replace across documents (on Android, replacing requires Pure Writer Pro). On desktop, press Ctrl+F (Command+F on macOS); the find bar works on the current document only. See [How do I find and replace text?](/en/manual/#find--replace-in-texts)
+- **Undo and redo**: on Android and iOS, touch and hold the undo button in the top-left corner while editing and choose “Redo”. On desktop, “Redo” is in the editor’s right-click menu. See [How do I redo something I undid by mistake?](/en/manual/#redo-content-that-was-mistakenly-undone)
 
 ## Adjust the layout {#layout}
 
@@ -93,19 +93,19 @@ Change the paper background (the background of the editor) in “Settings › Th
 
 Pure Writer saves your text as plain text, so you can’t make text bold directly. Use Formatting options to tidy up a whole document, and Markdown for headings, bold text and other formatting.
 
-**Formatting options** can, among other things, keep one blank line between paragraphs or remove extra blank lines, insert spaces between East Asian and Latin text, and add or remove first-line indents. One-tap formatting runs several common steps at once. On Android, choose “Formatting options” from “More” (⋮); on iOS, choose “Formatting Options & One-Tap Typesetting” in the “⋯” panel; on desktop, click the “Formatting options” button on the top bar. If you don’t like the result, you can undo it.
+**Formatting options** can, among other things, keep one blank line between paragraphs or remove extra blank lines, insert spaces between East Asian and Latin text, and add or remove first-line indents. One-tap formatting runs several common steps at once. On Android, choose “Reformat” in the panel that “⋯” in the top-right corner opens; on iOS, choose “Formatting Options & One-Tap Typesetting” there; on desktop, click the “Formatting options” button on the top bar. If you don’t like the result, you can undo it.
 
 **Markdown** marks formatting with plain text symbols, such as `**bold**` and `# Heading`. You can switch each document between plain text and Markdown:
 
-- **Android**: Tap the `TXT` icon on the right of the top bar. To preview, tap the small `M↓` button next to ⊕.
-- **iOS**: Tap the button in the top-right corner of the editor that shows the document’s format and choose “Switch to Markdown”. To preview, use “Preview & Save as PDF, Long Image, DOCX, EPUB…” in the “⋯” panel.
-- **Desktop**: Click “Plain text” in the status bar at the bottom of the window and choose “Markdown”. There’s no preview on desktop for now.
+- **Android**: Tap the button in the top-right corner that shows `TXT` and choose “Switch to Markdown mode” from the menu. To preview, tap the `M↓` button next to “+” in the bottom-right corner.
+- **iOS**: Tap the button in the top-right corner that shows `TXT` and choose “Switch to Markdown” from the menu. To preview, tap the `M↓` button next to “+” in the bottom-right corner.
+- **Desktop**: Click “Plain text” in the status bar at the bottom of the window and choose “Markdown”. From version 5.4.0 you can also click “Editor and Preview” on the right of the tab bar to see the formatted result as you write.
 
 To learn the basics, see the [Pure Writer Markdown User Guide](/en/manual/#pure-writer-markdown-user-guide) in the manual.
 
 ## Get back an earlier draft with History {#history}
 
-If you’ve deleted too much or made a mess of a document, open History to preview its recently saved versions and restore one. On Android, choose “History” from “More” (⋮); on iOS, choose it in the “⋯” panel; on desktop, click the “History” button on the top bar. History is stored only on your device and keeps a limited number of entries, so it’s no substitute for backups. See [How do I restore an earlier version of a document from History?](/en/manual/#restore-the-content-of-an-article-back-to-an-earlier-revision-through-history)
+If you’ve deleted too much or made a mess of a document, open History to preview its recently saved versions and restore one. On Android and iOS, choose it in the panel that “⋯” in the top-right corner opens; on desktop, click the “History” button on the top bar. History is stored only on your device and keeps a limited number of entries, so it’s no substitute for backups. See [How do I restore an earlier version of a document from History?](/en/manual/#restore-the-content-of-an-article-back-to-an-earlier-revision-through-history)
 
 ## Set up cloud backup on day one {#backup}
 
@@ -123,7 +123,7 @@ Connect each device to the same account of the same cloud drive and turn on clou
 
 ## Export {#export}
 
-- **Android and iOS**: Save a document as a TXT, MD, PDF, DOCX or EPUB file, or as images, from “Preview & export…” in “More” (⋮) on Android, or “Preview & Save as PDF, Long Image, DOCX, EPUB…” in the “⋯” panel on iOS. To export a whole book as TXT, DOCX or EPUB, choose “Export as one book” on Android or “Merge and Export Book” on iOS from the sidebar menu. On Android, both require Pure Writer Pro.
+- **Android and iOS**: Save a document as a TXT, MD, PDF, DOCX or EPUB file, or as images, from “Preview & export…” on Android, or “Preview & Save as PDF, Long Image, DOCX, EPUB…” on iOS, in the panel that “⋯” in the top-right corner opens. To export a whole book as TXT, DOCX or EPUB, choose “Export as one book” on Android or “Merge and Export Book” on iOS from the sidebar menu. On Android, both require Pure Writer Pro.
 - **Desktop**: Click “Export All Content…” at the bottom of the “Backup and sync” window to export every book except the Trash as one ZIP file. Books and folders are kept as folders, documents become TXT or MD files, and images used in Markdown documents are included. You can’t export a single document or export to DOCX or EPUB yet.
 
 See [Can I export to .docx, .epub, or other formats?](/en/manual/#is-it-possible-to-save-the-article-as-docx-or-epub)

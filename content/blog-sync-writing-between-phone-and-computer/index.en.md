@@ -2,7 +2,7 @@
 title: How to sync writing between your phone and computer - Pure Writer
 description: "To write on your phone and continue on your computer, use an online editor, a cloud drive folder or a writing app that syncs. How they compare, how to avoid overwrites, and how to set it up in Pure Writer."
 date: 2026-11-13
-lastmod: 2026-11-29
+lastmod: 2026-12-21
 url: blog/sync-writing-between-phone-and-computer/
 jsonld: article
 ---
@@ -68,7 +68,7 @@ Pure Writer for Android, iOS and desktop (Windows and macOS) syncs through your 
 - **Android**: In “Settings › Backup & cloud sync”, set “Cloud connection type” to the same cloud drive, sign in to the same account, then check “Cloud sync”.
 - **iOS**: In “Settings › Backup & Cloud Sync › Cloud Drive”, connect the same cloud drive account, then turn on “Cloud Sync”.
 
-Syncing doesn’t happen keystroke by keystroke: while you keep writing, Pure Writer syncs at intervals, and when you stop typing, hide the keyboard or leave the app, it starts syncing shortly after. Before switching devices, you can sync by hand: on desktop, click “Cloud sync” at the bottom of the window; on Android, tap the sync button at the bottom of the editor; on iOS, tap “Sync Now” in “Settings › Backup & Cloud Sync › Cloud Sync”. Please update Pure Writer to the latest version on every device, because earlier versions can’t read the new sync data.
+Syncing doesn’t happen keystroke by keystroke: while you keep writing, Pure Writer syncs at intervals, and when you stop typing, hide the keyboard or leave the app, it starts syncing shortly after. Before switching devices, you can sync by hand: on desktop, click “Cloud sync” at the bottom of the window; on Android, tap the button in the top-right corner that shows the document’s format and choose “Sync to Cloud Now”; on iOS, tap “Sync Now” in “Settings › Backup & Cloud Sync › Cloud Sync”. Please update Pure Writer to the latest version on every device, because earlier versions can’t read the new sync data.
 
 For more, see the [Pure Writer Backup & Sync FAQ](/en/manual/#pure-writer-backup--sync-faq) in the user manual.
 

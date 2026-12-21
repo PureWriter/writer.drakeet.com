@@ -1,7 +1,7 @@
 ---
 title: Automatic and Cloud Backup Tutorial - Pure Writer
 description: How to set up backups in Pure Writer for Android, iOS, and desktop. It covers where local automatic backups are kept, connecting OneDrive, Dropbox, or AliyunDrive for cloud backup, “Back Up to iCloud” on iOS, and restoring from a backup.
-lastmod: 2026-11-07
+lastmod: 2026-12-21
 ---
 
 <!--
@@ -45,8 +45,8 @@ So please set up at least one kind of cloud backup: connect your own cloud drive
 
 This tutorial explains how to set it up on Android, iOS, and desktop. The backup settings are in:
 
-- **Android**: “Settings › Backup & cloud sync”; the menu of the cloud icon in the top-right corner of the main screen also has this item;
-- **iOS**: Tap the button in the top-right corner of the editor (it usually shows the current document’s format) and choose “Backup & Cloud Sync”. You can also tap “⋯” on the right of the top bar, tap the gear in the top-right corner to open “Settings”, and choose “Backup & Cloud Sync”;
+- **Android**: “Settings › Backup & cloud sync”; you can also tap the button in the top-right corner that shows the document’s format (or a cloud icon) and choose “Backup & Cloud Sync” from the menu;
+- **iOS**: Tap the button in the top-right corner of the editor (it usually shows the current document’s format) and choose “Backup & Cloud Sync”. You can also tap “⋯” in the top-right corner, tap the gear in the top-right corner of the panel to open “Settings”, and choose “Backup & Cloud Sync”;
 - **Desktop**: Click the cloud icon in the top-right corner of the window to open the “Backup and sync” window.
 
 For more questions, see the [Pure Writer Backup & Sync FAQ](/en/manual/#pure-writer-backup--sync-faq) in the User Manual.
