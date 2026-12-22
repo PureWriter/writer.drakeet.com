@@ -1,97 +1,73 @@
 {
-  "version": "7.0.4",
-  "released": "2026-12-21",
+  "version": "7.1.0",
+  "released": "2026-12-22",
   "files": {
     "windows-x64": {
-      "name": "PureWriter-7.0.4-Windows-x64.exe",
-      "url": "https://kuromi.drakeet.cn/PureWriter-7.0.4-Windows-x64.exe",
-      "size": 91590960,
-      "sha256": "297bb2966a733bca271794189a174cc93ddb7501ab8672408c926cd9a5bd0180"
+      "name": "PureWriter-7.1.0-Windows-x64.exe",
+      "url": "https://kuromi.drakeet.cn/PureWriter-7.1.0-Windows-x64.exe",
+      "size": 91849016,
+      "sha256": "33021cea47f476b3e5968bea62fa019613ba51dd9082451814009e109d3c9453"
     },
     "macos-aarch64": {
-      "name": "PureWriter-7.0.4-macOS-aarch64.dmg",
-      "url": "https://kuromi.drakeet.cn/PureWriter-7.0.4-macOS-aarch64.dmg",
-      "size": 89572769,
-      "sha256": "8ecfcf9e74c6f5df59896fa1156ec6c4df0f7dd640e09ebeccee44ea57e8412c"
+      "name": "PureWriter-7.1.0-macOS-aarch64.dmg",
+      "url": "https://kuromi.drakeet.cn/PureWriter-7.1.0-macOS-aarch64.dmg",
+      "size": 89865097,
+      "sha256": "d4d05fee5f4c65b497c49acfe47554d029ffc88c89cb4e94d7d979742a2011d6"
     },
     "macos-x64": {
-      "name": "PureWriter-7.0.4-macOS-x64.dmg",
-      "url": "https://kuromi.drakeet.cn/PureWriter-7.0.4-macOS-x64.dmg",
-      "size": 90849429,
-      "sha256": "1c7d5a5595a95d0606110cdf47a4131b553ad13baa098f3e565ecd1f42d643ac"
+      "name": "PureWriter-7.1.0-macOS-x64.dmg",
+      "url": "https://kuromi.drakeet.cn/PureWriter-7.1.0-macOS-x64.dmg",
+      "size": 91135549,
+      "sha256": "e850f2c0e62c6fa60b2e644a68212070b3a6f7611258862c5258e081adacc574"
     }
   },
   "notes": {
     "zh-Hans": {
-      "version": "7.0.0",
+      "version": "7.1.0",
       "items": [
-        "纯文本文章也能插入图片了。您可以右键选择「插入图片…」，也可以粘贴或拖入。图片直接显示在编辑器里，随文字一起排版。连上网盘后，编辑器会自动下载当前看到的缺图，其他设备新插入的图片也会更快同步过来。",
-        "右键点击文章里的图片，可以查看、复制、替换、在图片资源或文件管理器中显示，也可以从文章中删除。您也可以把图文一起剪切、复制、粘贴或拖动。插入、替换和删除图片都可以一步撤销。",
-        "图片使用平滑圆角。您可以右键选择「调整圆角…」，或在设置菜单首页打开「图片圆角」，调整圆角大小和平滑度，Markdown 预览也会跟着变化。「图片资源」与「插入时提示压缩」也移到了设置菜单首页。",
-        "「导出所有内容」现在会带上纯文本文章里的图片。用「从其他 App 导入」导回时，图文都会保留。",
-        "纯文本和 Markdown 文章里的图片不再计入字数。",
-        "「少数派选项」新增「纯文本自动接续列表」，「Markdown 选项」新增「自动接续列表」，分别决定纯文本与 Markdown 文章按 Enter 时是否自动接续列表。界面语言为俄语、西班牙语等常以破折号开头写对话的语言时，纯文本文章默认不再自动接续列表，需要时可在「少数派选项」里打开。",
-        "Markdown 预览新增「仅预览」布局。您可以在标签栏右侧切换，腾出整个编辑区阅读文章。"
+        "新增设置窗口：所有设置分页排好，还可以直接搜索。点右上角的齿轮，选择「设置…」就能打开，也可以按 Ctrl+逗号（macOS 为 ⌘,）。齿轮菜单只留下最常用的几项，原来的其他设置都在设置窗口里。",
+        "可以在设置窗口的「编辑器」页选择字数统计的规则了。",
+        "使用「简洁列表模式」时，鼠标停在侧栏的文章上会显示时间和字数，标题太长时还会显示完整的标题。可以在设置窗口的「外观」页打开这个模式。"
       ]
     },
     "zh-Hant": {
-      "version": "7.0.0",
+      "version": "7.1.0",
       "items": [
-        "純文字文章也能插入圖片了。您可以按右鍵選擇「插入圖片…」，也可以貼上或拖入。圖片直接顯示在編輯器裡，和文字一起排版。連上雲端硬碟後，編輯器會自動下載畫面上缺少的圖片，其他裝置新插入的圖片也會更快同步過來。",
-        "在文章裡對圖片按右鍵，可以檢視、複製、替換、在圖片資源或檔案管理程式中顯示，也可以從文章中刪除。您也可以一起剪下、複製、貼上或拖曳圖片和文字。插入、替換及刪除圖片都能一次復原。",
-        "圖片採用平滑圓角。您可以按右鍵選擇「調整圓角…」，或在設定選單首頁開啟「圖片圓角」，調整圓角大小和平滑度，Markdown 預覽也會一起變更。「圖片資源」和「插入時提示壓縮」也移到了設定選單首頁。",
-        "「匯出所有內容」現在會一併匯出純文字文章裡的圖片。用「從其他 App 匯入」匯回時，圖片和文字都會保留。",
-        "純文字和 Markdown 文章中的圖片不再計入字數。",
-        "「少數派選項」新增「純文字自動接續列表」，「Markdown 選項」新增「自動接續列表」，分別決定純文字與 Markdown 文章按 Enter 時是否自動接續列表。介面語言為俄語、西班牙語等常以破折號開頭寫對話的語言時，純文字文章預設不再自動接續列表，需要時可在「少數派選項」裡開啟。",
-        "Markdown 預覽新增「僅預覽」版面配置。您可以在標籤列右側切換，使用整個編輯區閱讀文章。"
+        "新增設定視窗：所有設定分頁排好，還可以直接搜尋。點右上角的齒輪，選擇「設定…」即可開啟，也可以按 Ctrl+逗號（macOS 為 ⌘,）。齒輪選單只留下最常用的幾項，原本的其他設定都在設定視窗裡。",
+        "可以在設定視窗的「編輯器」頁選擇字數統計的規則了。",
+        "使用「簡潔列表模式」時，滑鼠停在側欄的文章上會顯示時間和字數，標題太長時還會顯示完整的標題。可以在設定視窗的「外觀」頁開啟這個模式。"
       ]
     },
     "zh-HK": {
-      "version": "7.0.0",
+      "version": "7.1.0",
       "items": [
-        "純文字文章現在也可以插入圖片。您可按右鍵選擇「插入圖片…」，亦可貼上或拖入圖片。圖片會直接在編輯器顯示，隨文字一起排列。連接雲端硬碟後，編輯器會自動下載畫面上缺少的圖片，其他裝置新插入的圖片亦會更快同步過來。",
-        "在文章內的圖片上按右鍵，可查看、複製、替換、在圖片資源或檔案管理員中顯示，亦可從文章刪除。您亦可將圖文一併剪下、複製、貼上或拖動。插入、替換及刪除圖片都可一次復原。",
-        "圖片採用平滑圓角。您可按右鍵選擇「調整圓角…」，或在設定選單首頁開啟「圖片圓角」，調校圓角的大小和平滑度，Markdown 預覽亦會一併更新。「圖片資源」及「插入時提示壓縮」亦已移到設定選單首頁。",
-        "「匯出所有內容」現在會一併匯出純文字文章內的圖片。使用「從其他 App 匯入」匯回後，圖文都會保留。",
-        "純文字及 Markdown 文章內的圖片不再計入字數。",
-        "「少數派選項」新增「純文字自動接續列表」，「Markdown 選項」新增「自動接續列表」，分別決定純文字及 Markdown 文章按 Enter 時是否自動接續列表。介面語言為俄語、西班牙語等常以破折號開頭寫對話的語言時，純文字文章預設不再自動接續列表，有需要時可在「少數派選項」中開啟。",
-        "Markdown 預覽新增「僅預覽」版面。您可在標籤欄右側切換，使用整個編輯區閱讀文章。"
+        "新增設置視窗：所有設置已分頁整理，亦可直接搜尋。按右上角的齒輪，選擇「設置…」即可開啟，亦可按 Ctrl+逗號（macOS 為 ⌘,）。齒輪選單只保留最常用的幾項，原有的其他設置都在設置視窗內。",
+        "現在可以在設置視窗的「編輯器」頁選擇字數統計的規則。",
+        "使用「簡潔列表模式」時，滑鼠停在側欄的文章上就會顯示時間和字數，標題太長時亦會顯示完整的標題。可以在設置視窗的「外觀」頁開啟這個模式。"
       ]
     },
     "en": {
-      "version": "7.0.0",
+      "version": "7.1.0",
       "items": [
-        "You can now add images to plain text documents. Right-click and choose “Insert image…”, paste an image, or drag one in. Images appear inline with your text. With a cloud drive connected, the editor automatically downloads missing images as they come into view, and images added on other devices sync sooner.",
-        "Right-click an image to view, copy, replace, or reveal it in Image Assets or your file manager, or to remove it from the document. You can also cut, copy, paste, and drag images together with text. Inserting, replacing, or removing an image can be undone in one step.",
-        "Images have smooth, rounded corners. Right-click an image and choose “Adjust corners…” or open “Image corners” in the main Settings menu to change the radius and smoothness. This also applies to the Markdown preview. “Image Assets” and “Suggest compression when inserting” have moved to the main Settings menu.",
-        "“Export All Content” now includes images in plain text documents. Both text and images are kept when you bring the export back with “Import from other apps”.",
-        "Images are no longer included in the word count for plain text or Markdown documents.",
-        "Added “Continue lists in plain text” under Advanced options and “Continue lists automatically” under Markdown options, so you can choose whether pressing Enter continues a list in plain text and Markdown documents. If the app’s language is Russian, Spanish, or another language in which dialogue often begins with a dash, plain text documents no longer continue lists by default; you can turn this on under Advanced options.",
-        "Markdown preview has a new “Preview Only” layout. Switch to it at the right of the tab bar to read in the full editor area."
+        "New Settings window: every setting is sorted into pages, and you can search them all. Click the gear in the top-right corner and choose “Settings…”, or press Ctrl+Comma (⌘, on macOS). The gear menu now keeps only the items used most; everything else has moved to the Settings window.",
+        "You can now choose how words are counted on the “Editor” page of the Settings window.",
+        "With “Compact document list” turned on, hover over a document in the sidebar to see its dates and word count, plus the full title if it is cut off. You can turn it on from the “Appearance” page of the Settings window."
       ]
     },
     "ja": {
-      "version": "7.0.0",
+      "version": "7.1.0",
       "items": [
-        "プレーンテキストの文章にも画像を挿入できるようになりました。右クリックして「画像を挿入…」を選ぶか、画像を貼り付けるか、ドラッグしてください。画像はエディタ内で文字と一緒に並びます。クラウドドライブに接続していると、画面内にある未ダウンロードの画像を自動で取得し、ほかのデバイスで追加した画像もより早く同期されます。",
-        "文章内の画像を右クリックすると、表示、コピー、置き換え、画像アセットやファイルマネージャーでの表示、文章からの削除ができます。画像と文字をまとめて切り取り、コピー、貼り付け、ドラッグすることもできます。画像の挿入、置き換え、削除は一度の操作で取り消せます。",
-        "画像の角が滑らかに丸くなりました。右クリックメニューの「角丸を調整…」か、設定メニューの最上位にある「画像の角丸」から、半径と滑らかさを調整できます。Markdown プレビューにも反映されます。「画像アセット」と「挿入時に圧縮を提案」も設定メニューの最上位に移動しました。",
-        "「すべての内容を書き出す」で、プレーンテキストの文章にある画像も書き出されるようになりました。「ほかの App から読み込む」で書き出したファイルを読み込むと、文字も画像も保持されます。",
-        "プレーンテキストと Markdown の文章で、画像は文字数に含まれなくなりました。",
-        "「詳細オプション」に「プレーンテキストでリストを自動継続」、「Markdown オプション」に「リストを自動継続」を追加しました。プレーンテキストと Markdown の文章で、Enter を押したときにリストを自動で続けるかどうかをそれぞれ設定できます。ロシア語やスペイン語など、会話文をダッシュで始めることが多い言語を表示言語にしている場合、プレーンテキストの文章では初期設定でリストを自動で続けなくなりました。必要なときは「詳細オプション」でオンにできます。",
-        "Markdown プレビューに「プレビューのみ」が加わりました。タブバーの右側で切り替えると、エディタ領域全体で文章を読めます。"
+        "設定ウィンドウを追加しました。すべての設定をページごとに整理し、検索もできます。右上の歯車から「設定…」を選ぶか、Ctrl+カンマ（macOS は ⌘,）で開きます。歯車のメニューにはよく使う項目だけを残し、ほかの設定は設定ウィンドウに移しました。",
+        "設定ウィンドウの「エディタ」ページで、文字数の数え方を選べるようになりました。",
+        "「シンプルリストモード」では、サイドバーの文章にマウスを重ねると日時と文字数が表示されます。長くて途中で切れたタイトルも、全体が表示されます。設定ウィンドウの「外観」ページでオンにできます。"
       ]
     },
     "ru": {
-      "version": "7.0.0",
+      "version": "7.1.0",
       "items": [
-        "Теперь в документы с простым текстом можно вставлять изображения. Нажмите правой кнопкой мыши и выберите «Вставить изображение…», вставьте его из буфера обмена или перетащите в редактор. Изображения отображаются прямо в тексте. При подключённом облачном хранилище редактор автоматически загружает недостающие изображения, когда они появляются на экране. Изображения, добавленные на других устройствах, синхронизируются быстрее.",
-        "Нажмите на изображение правой кнопкой мыши, чтобы просмотреть, скопировать, заменить, показать его в библиотеке изображений или в файловом менеджере либо убрать из документа. Текст вместе с изображениями можно вырезать, копировать, вставлять и перетаскивать. Вставку, замену и удаление изображения можно отменить за один шаг.",
-        "У изображений теперь плавно скруглённые углы. Радиус и плавность можно настроить через «Настроить углы…» в контекстном меню или через «Углы изображений» в главном меню настроек. Это касается и предпросмотра Markdown. «Библиотека изображений» и «Предлагать сжатие при вставке» тоже перенесены в главное меню настроек.",
-        "«Экспорт всего содержимого» теперь включает изображения из документов с простым текстом. Если загрузить экспорт обратно через «Импорт из других приложений», сохранятся и текст, и изображения.",
-        "Изображения больше не учитываются при подсчёте слов в документах с простым текстом и Markdown.",
-        "Добавлены параметры «Продолжать списки в простом тексте» в разделе «Расширенные параметры» и «Автоматически продолжать списки» в разделе «Параметры Markdown»: они определяют, продолжает ли нажатие Enter список в документах с простым текстом и в документах Markdown. Если язык приложения — русский, испанский или другой язык, в котором реплики диалога обычно начинаются с тире, в документах с простым текстом списки по умолчанию больше не продолжаются; включить это можно в разделе «Расширенные параметры».",
-        "У предпросмотра Markdown появился режим «Только предпросмотр». Выберите его справа на панели вкладок, чтобы читать документ во всей области редактора."
+        "Новое окно настроек: все параметры разложены по страницам, и по ним можно искать. Нажмите на шестерёнку справа вверху и выберите «Настройки…» или нажмите Ctrl+запятая (⌘, в macOS). В меню шестерёнки остались только самые нужные пункты, всё остальное — в окне настроек.",
+        "Теперь способ подсчёта слов можно выбрать на странице «Редактор» в окне настроек.",
+        "В режиме «Компактный список» наведите указатель на документ на боковой панели, чтобы увидеть даты и число слов, а также полное название, если оно не помещается. Включить режим можно на странице «Оформление» в окне настроек."
       ]
     }
   }
