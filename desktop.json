@@ -1,73 +1,73 @@
 {
-  "version": "7.1.0",
-  "released": "2026-12-22",
+  "version": "7.2.0",
+  "released": "2026-12-23",
   "files": {
     "windows-x64": {
-      "name": "PureWriter-7.1.0-Windows-x64.exe",
-      "url": "https://kuromi.drakeet.cn/PureWriter-7.1.0-Windows-x64.exe",
-      "size": 91849016,
-      "sha256": "33021cea47f476b3e5968bea62fa019613ba51dd9082451814009e109d3c9453"
+      "name": "PureWriter-7.2.0-Windows-x64.exe",
+      "url": "https://kuromi.drakeet.cn/PureWriter-7.2.0-Windows-x64.exe",
+      "size": 91939120,
+      "sha256": "d7d4946745022fb06d028b48b759925ee89adb9fe9e2bd762c2b7544743d63ef"
     },
     "macos-aarch64": {
-      "name": "PureWriter-7.1.0-macOS-aarch64.dmg",
-      "url": "https://kuromi.drakeet.cn/PureWriter-7.1.0-macOS-aarch64.dmg",
-      "size": 89865097,
-      "sha256": "d4d05fee5f4c65b497c49acfe47554d029ffc88c89cb4e94d7d979742a2011d6"
+      "name": "PureWriter-7.2.0-macOS-aarch64.dmg",
+      "url": "https://kuromi.drakeet.cn/PureWriter-7.2.0-macOS-aarch64.dmg",
+      "size": 89912580,
+      "sha256": "e5e0775cf6789d5f74a2e6107856b0fefc55707afd6b1a136b11cca800a065f0"
     },
     "macos-x64": {
-      "name": "PureWriter-7.1.0-macOS-x64.dmg",
-      "url": "https://kuromi.drakeet.cn/PureWriter-7.1.0-macOS-x64.dmg",
-      "size": 91135549,
-      "sha256": "e850f2c0e62c6fa60b2e644a68212070b3a6f7611258862c5258e081adacc574"
+      "name": "PureWriter-7.2.0-macOS-x64.dmg",
+      "url": "https://kuromi.drakeet.cn/PureWriter-7.2.0-macOS-x64.dmg",
+      "size": 91183278,
+      "sha256": "83d0402be1d24bd693c9ea80235601420e5aae91845aff76fccc193253900edb"
     }
   },
   "notes": {
     "zh-Hans": {
-      "version": "7.1.0",
+      "version": "7.2.0",
       "items": [
-        "新增设置窗口：所有设置分页排好，还可以直接搜索。点右上角的齿轮，选择「设置…」就能打开，也可以按 Ctrl+逗号（macOS 为 ⌘,）。齿轮菜单只留下最常用的几项，原来的其他设置都在设置窗口里。",
-        "可以在设置窗口的「编辑器」页选择字数统计的规则了。",
-        "使用「简洁列表模式」时，鼠标停在侧栏的文章上会显示时间和字数，标题太长时还会显示完整的标题。可以在设置窗口的「外观」页打开这个模式。"
+        "可以把 TXT 或 Markdown 文件直接拖进来了：拖到编辑区，会加到当前文章的下方；拖到侧栏，会加到插入线所指的位置。加进来的是副本，之后的修改不会影响原文件。",
+        "把文件夹拖进正文，会在松手的位置插入它的完整路径。",
+        "右键菜单新增「转换大小写」：把选中的文字，或鼠标点到的单词，整个变成大写或小写。也可以按 Ctrl+Shift+U（macOS 为 ⌘⇧U）来回切换。"
       ]
     },
     "zh-Hant": {
-      "version": "7.1.0",
+      "version": "7.2.0",
       "items": [
-        "新增設定視窗：所有設定分頁排好，還可以直接搜尋。點右上角的齒輪，選擇「設定…」即可開啟，也可以按 Ctrl+逗號（macOS 為 ⌘,）。齒輪選單只留下最常用的幾項，原本的其他設定都在設定視窗裡。",
-        "可以在設定視窗的「編輯器」頁選擇字數統計的規則了。",
-        "使用「簡潔列表模式」時，滑鼠停在側欄的文章上會顯示時間和字數，標題太長時還會顯示完整的標題。可以在設定視窗的「外觀」頁開啟這個模式。"
+        "可以把 TXT 或 Markdown 檔案直接拖進來了：拖到編輯區，會加到目前文章的下方；拖到側欄，會加到插入線所指的位置。加進來的是副本，之後的修改不會影響原始檔案。",
+        "把資料夾拖進正文，會在放開的位置插入它的完整路徑。",
+        "右鍵選單新增「轉換大小寫」：把選取的文字，或滑鼠點到的單字，整個變成大寫或小寫。也可以按 Ctrl+Shift+U（macOS 為 ⌘⇧U）來回切換。"
       ]
     },
     "zh-HK": {
-      "version": "7.1.0",
+      "version": "7.2.0",
       "items": [
-        "新增設置視窗：所有設置已分頁整理，亦可直接搜尋。按右上角的齒輪，選擇「設置…」即可開啟，亦可按 Ctrl+逗號（macOS 為 ⌘,）。齒輪選單只保留最常用的幾項，原有的其他設置都在設置視窗內。",
-        "現在可以在設置視窗的「編輯器」頁選擇字數統計的規則。",
-        "使用「簡潔列表模式」時，滑鼠停在側欄的文章上就會顯示時間和字數，標題太長時亦會顯示完整的標題。可以在設置視窗的「外觀」頁開啟這個模式。"
+        "現在可以直接拖入 TXT 或 Markdown 檔案：拖到編輯區，會加到目前文章的下方；拖到側欄，會加到插入線所指的位置。加入的是副本，之後的修改不會影響原檔案。",
+        "把資料夾拖入正文，會在放開的位置插入它的完整路徑。",
+        "右鍵選單新增「轉換大小寫」：把選取的文字，或滑鼠點到的單字，整個變成大寫或小寫。亦可按 Ctrl+Shift+U（macOS 為 ⌘⇧U）來回切換。"
       ]
     },
     "en": {
-      "version": "7.1.0",
+      "version": "7.2.0",
       "items": [
-        "New Settings window: every setting is sorted into pages, and you can search them all. Click the gear in the top-right corner and choose “Settings…”, or press Ctrl+Comma (⌘, on macOS). The gear menu now keeps only the items used most; everything else has moved to the Settings window.",
-        "You can now choose how words are counted on the “Editor” page of the Settings window.",
-        "With “Compact document list” turned on, hover over a document in the sidebar to see its dates and word count, plus the full title if it is cut off. You can turn it on from the “Appearance” page of the Settings window."
+        "You can now drag TXT and Markdown files straight in. Drop one on the editor to add it below the current document, or on the sidebar to add it where the insertion line appears. Files are added as copies, so editing them here won’t change the originals.",
+        "Drag a folder into the text to insert its full path where you drop it.",
+        "New “Change case” in the right-click menu turns the selected text, or the word you clicked, into uppercase or lowercase. You can also press Ctrl+Shift+U (⌘⇧U on macOS) to switch between the two."
       ]
     },
     "ja": {
-      "version": "7.1.0",
+      "version": "7.2.0",
       "items": [
-        "設定ウィンドウを追加しました。すべての設定をページごとに整理し、検索もできます。右上の歯車から「設定…」を選ぶか、Ctrl+カンマ（macOS は ⌘,）で開きます。歯車のメニューにはよく使う項目だけを残し、ほかの設定は設定ウィンドウに移しました。",
-        "設定ウィンドウの「エディタ」ページで、文字数の数え方を選べるようになりました。",
-        "「シンプルリストモード」では、サイドバーの文章にマウスを重ねると日時と文字数が表示されます。長くて途中で切れたタイトルも、全体が表示されます。設定ウィンドウの「外観」ページでオンにできます。"
+        "TXT や Markdown のファイルを直接ドラッグして追加できるようになりました。編集エリアにドロップすると現在の文章の下に、サイドバーにドロップすると挿入線の位置に追加されます。追加されるのはコピーなので、ここで編集しても元のファイルは変わりません。",
+        "フォルダを本文にドラッグすると、ドロップした位置にそのフルパスが挿入されます。",
+        "右クリックメニューに「大文字・小文字を変換」を追加しました。選択した文字、またはクリックした単語を、まとめて大文字か小文字に変換します。Ctrl+Shift+U（macOS は ⌘⇧U）で切り替えることもできます。"
       ]
     },
     "ru": {
-      "version": "7.1.0",
+      "version": "7.2.0",
       "items": [
-        "Новое окно настроек: все параметры разложены по страницам, и по ним можно искать. Нажмите на шестерёнку справа вверху и выберите «Настройки…» или нажмите Ctrl+запятая (⌘, в macOS). В меню шестерёнки остались только самые нужные пункты, всё остальное — в окне настроек.",
-        "Теперь способ подсчёта слов можно выбрать на странице «Редактор» в окне настроек.",
-        "В режиме «Компактный список» наведите указатель на документ на боковой панели, чтобы увидеть даты и число слов, а также полное название, если оно не помещается. Включить режим можно на странице «Оформление» в окне настроек."
+        "Файлы TXT и Markdown теперь можно перетаскивать прямо в приложение. В редакторе файл добавится под текущим документом, на боковой панели — в месте, отмеченном линией. Добавляются копии, поэтому изменения здесь не затронут исходные файлы.",
+        "Перетащите папку в текст, чтобы вставить полный путь к ней в том месте, где вы её отпустите.",
+        "Новый пункт «Изменить регистр» в контекстном меню: он делает выделенный текст или слово, по которому вы щёлкнули, полностью прописным или строчным. Переключать регистр можно и клавишами Ctrl+Shift+U (⌘⇧U в macOS)."
       ]
     }
   }
