@@ -512,7 +512,7 @@ To turn off advanced read-only mode, open the menu of “+” in the bottom-righ
 
 Tap “⋯” in the top-right corner to open the function panel and choose “Lock Document”. Once a document is locked, you can still scroll, select, copy, and have it read aloud, but its title and text can’t be changed.
 
-- To keep editing, tap the pencil button at the bottom of the editor, or choose “Unlock Document” in the function panel.
+- To keep editing, tap the lock button at the bottom of the editor, or choose “Unlock Document” in the function panel.
 - After you’ve locked a plain text document once, a lock button stays at the bottom of the editor so it’s easy to use again; on iPhone Duo, every plain text document has this button, and the function panel no longer lists this item.
 - A Markdown document is shown as a preview while it’s locked.
 
