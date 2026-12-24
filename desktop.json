@@ -1,24 +1,24 @@
 {
-  "version": "7.2.0",
-  "released": "2026-12-23",
+  "version": "7.2.1",
+  "released": "2026-12-24",
   "files": {
     "windows-x64": {
-      "name": "PureWriter-7.2.0-Windows-x64.exe",
-      "url": "https://kuromi.drakeet.cn/PureWriter-7.2.0-Windows-x64.exe",
-      "size": 91939120,
-      "sha256": "d7d4946745022fb06d028b48b759925ee89adb9fe9e2bd762c2b7544743d63ef"
+      "name": "PureWriter-7.2.1-Windows-x64.exe",
+      "url": "https://kuromi.drakeet.cn/PureWriter-7.2.1-Windows-x64.exe",
+      "size": 91961136,
+      "sha256": "8deb10b272591fa90a81205d00374c00d2c87db13542b7d60ccd081d75094336"
     },
     "macos-aarch64": {
-      "name": "PureWriter-7.2.0-macOS-aarch64.dmg",
-      "url": "https://kuromi.drakeet.cn/PureWriter-7.2.0-macOS-aarch64.dmg",
-      "size": 89912580,
-      "sha256": "e5e0775cf6789d5f74a2e6107856b0fefc55707afd6b1a136b11cca800a065f0"
+      "name": "PureWriter-7.2.1-macOS-aarch64.dmg",
+      "url": "https://kuromi.drakeet.cn/PureWriter-7.2.1-macOS-aarch64.dmg",
+      "size": 89930343,
+      "sha256": "841e93c13d8f0ff53b174c3bf20df177bdbf5f28e03709ca91a1f75fbd474345"
     },
     "macos-x64": {
-      "name": "PureWriter-7.2.0-macOS-x64.dmg",
-      "url": "https://kuromi.drakeet.cn/PureWriter-7.2.0-macOS-x64.dmg",
-      "size": 91183278,
-      "sha256": "83d0402be1d24bd693c9ea80235601420e5aae91845aff76fccc193253900edb"
+      "name": "PureWriter-7.2.1-macOS-x64.dmg",
+      "url": "https://kuromi.drakeet.cn/PureWriter-7.2.1-macOS-x64.dmg",
+      "size": 91206410,
+      "sha256": "3b90a69a814552a6d9227f84868e7670ccdaedba1b40f74a18ff08cc75ab0834"
     }
   },
   "notes": {
