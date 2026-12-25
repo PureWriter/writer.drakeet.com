@@ -1,73 +1,73 @@
 {
-  "version": "7.2.1",
-  "released": "2026-12-24",
+  "version": "7.3.0",
+  "released": "2026-12-25",
   "files": {
     "windows-x64": {
-      "name": "PureWriter-7.2.1-Windows-x64.exe",
-      "url": "https://kuromi.drakeet.cn/PureWriter-7.2.1-Windows-x64.exe",
-      "size": 91961136,
-      "sha256": "8deb10b272591fa90a81205d00374c00d2c87db13542b7d60ccd081d75094336"
+      "name": "PureWriter-7.3.0-Windows-x64.exe",
+      "url": "https://kuromi.drakeet.cn/PureWriter-7.3.0-Windows-x64.exe",
+      "size": 91981624,
+      "sha256": "8e044a4219e8536b0e90297f7bad73ccad740c8efcd39825be25a1fe54621c96"
     },
     "macos-aarch64": {
-      "name": "PureWriter-7.2.1-macOS-aarch64.dmg",
-      "url": "https://kuromi.drakeet.cn/PureWriter-7.2.1-macOS-aarch64.dmg",
-      "size": 89930343,
-      "sha256": "841e93c13d8f0ff53b174c3bf20df177bdbf5f28e03709ca91a1f75fbd474345"
+      "name": "PureWriter-7.3.0-macOS-aarch64.dmg",
+      "url": "https://kuromi.drakeet.cn/PureWriter-7.3.0-macOS-aarch64.dmg",
+      "size": 90002749,
+      "sha256": "c726645da474f9cc56c8c6c9f9b6801612095f32d974c34eee830da823e4d462"
     },
     "macos-x64": {
-      "name": "PureWriter-7.2.1-macOS-x64.dmg",
-      "url": "https://kuromi.drakeet.cn/PureWriter-7.2.1-macOS-x64.dmg",
-      "size": 91206410,
-      "sha256": "3b90a69a814552a6d9227f84868e7670ccdaedba1b40f74a18ff08cc75ab0834"
+      "name": "PureWriter-7.3.0-macOS-x64.dmg",
+      "url": "https://kuromi.drakeet.cn/PureWriter-7.3.0-macOS-x64.dmg",
+      "size": 91228372,
+      "sha256": "98b80635de337754812290d24c193f4720f0b97268daa1c2f6c98ce4b5e0f712"
     }
   },
   "notes": {
     "zh-Hans": {
-      "version": "7.2.0",
+      "version": "7.3.0",
       "items": [
-        "可以把 TXT 或 Markdown 文件直接拖进来了：拖到编辑区，会加到当前文章的下方；拖到侧栏，会加到插入线所指的位置。加进来的是副本，之后的修改不会影响原文件。",
-        "把文件夹拖进正文，会在松手的位置插入它的完整路径。",
-        "右键菜单新增「转换大小写」：把选中的文字，或鼠标点到的单词，整个变成大写或小写。也可以按 Ctrl+Shift+U（macOS 为 ⌘⇧U）来回切换。"
+        "可以在侧栏里直接新建卷了：在列表下方的空白处点右键，或打开「⋮」菜单，选择「新建卷」。新卷会加在书的末尾。",
+        "新建文章或卷之后，侧栏会自动滚到它。点侧栏、书籍列表下方的空白处，不再打开最后一篇文章或最后一本书。",
+        "修复 Windows 显示缩放为 125%、150% 等时，编辑区底部残留旧文字、「新建快捷项」窗口无法填写的问题。"
       ]
     },
     "zh-Hant": {
-      "version": "7.2.0",
+      "version": "7.3.0",
       "items": [
-        "可以把 TXT 或 Markdown 檔案直接拖進來了：拖到編輯區，會加到目前文章的下方；拖到側欄，會加到插入線所指的位置。加進來的是副本，之後的修改不會影響原始檔案。",
-        "把資料夾拖進正文，會在放開的位置插入它的完整路徑。",
-        "右鍵選單新增「轉換大小寫」：把選取的文字，或滑鼠點到的單字，整個變成大寫或小寫。也可以按 Ctrl+Shift+U（macOS 為 ⌘⇧U）來回切換。"
+        "可以在側欄裡直接新建卷了：在列表下方的空白處按右鍵，或開啟「⋮」選單，選擇「新建卷」。新卷會加在書的末尾。",
+        "新增文章或卷之後，側欄會自動捲到它。點側欄、書籍列表下方的空白處，不再開啟最後一篇文章或最後一本書。",
+        "修正 Windows 顯示縮放為 125%、150% 等時，編輯區底部殘留舊文字、「新增快捷項」視窗無法填寫的問題。"
       ]
     },
     "zh-HK": {
-      "version": "7.2.0",
+      "version": "7.3.0",
       "items": [
-        "現在可以直接拖入 TXT 或 Markdown 檔案：拖到編輯區，會加到目前文章的下方；拖到側欄，會加到插入線所指的位置。加入的是副本，之後的修改不會影響原檔案。",
-        "把資料夾拖入正文，會在放開的位置插入它的完整路徑。",
-        "右鍵選單新增「轉換大小寫」：把選取的文字，或滑鼠點到的單字，整個變成大寫或小寫。亦可按 Ctrl+Shift+U（macOS 為 ⌘⇧U）來回切換。"
+        "現在可以在側欄直接新建卷：在列表下方的空白處按右鍵，或開啟「⋮」選單，選擇「新建卷」。新卷會加在書的末尾。",
+        "新增文章或卷之後，側欄會自動捲到該處。按側欄、書籍列表下方的空白處，不再開啟最後一篇文章或最後一本書。",
+        "修正 Windows 顯示縮放為 125%、150% 等時，編輯區底部殘留舊文字、「新增快捷項」視窗無法填寫的問題。"
       ]
     },
     "en": {
-      "version": "7.2.0",
+      "version": "7.3.0",
       "items": [
-        "You can now drag TXT and Markdown files straight in. Drop one on the editor to add it below the current document, or on the sidebar to add it where the insertion line appears. Files are added as copies, so editing them here won’t change the originals.",
-        "Drag a folder into the text to insert its full path where you drop it.",
-        "New “Change case” in the right-click menu turns the selected text, or the word you clicked, into uppercase or lowercase. You can also press Ctrl+Shift+U (⌘⇧U on macOS) to switch between the two."
+        "You can now create a folder right from the sidebar: right-click the empty space below the list, or open the ⋮ menu, and choose “New folder”. It is added at the end of the book.",
+        "The sidebar now scrolls to a document or folder you’ve just created. Clicking the empty space below the sidebar or the book list no longer opens the last document or book.",
+        "Fixed old text lingering at the bottom of the editor, and the “New shortcut” window being impossible to fill in, when Windows display scaling is set to values such as 125% or 150%."
       ]
     },
     "ja": {
-      "version": "7.2.0",
+      "version": "7.3.0",
       "items": [
-        "TXT や Markdown のファイルを直接ドラッグして追加できるようになりました。編集エリアにドロップすると現在の文章の下に、サイドバーにドロップすると挿入線の位置に追加されます。追加されるのはコピーなので、ここで編集しても元のファイルは変わりません。",
-        "フォルダを本文にドラッグすると、ドロップした位置にそのフルパスが挿入されます。",
-        "右クリックメニューに「大文字・小文字を変換」を追加しました。選択した文字、またはクリックした単語を、まとめて大文字か小文字に変換します。Ctrl+Shift+U（macOS は ⌘⇧U）で切り替えることもできます。"
+        "サイドバーから直接フォルダを作成できるようになりました。リストの下の空白を右クリックするか、「⋮」メニューを開いて「新しいフォルダを作成」を選びます。フォルダは本の末尾に追加されます。",
+        "文章やフォルダを作成すると、サイドバーがその位置まで自動でスクロールするようになりました。サイドバーや本の一覧の下の空白をクリックしても、最後の文章や本が開くことはなくなりました。",
+        "Windows の表示スケールが 125% や 150% などのとき、編集エリアの下端に古い文字が残る問題と、「ショートカットを追加」ウィンドウに入力できない問題を修正しました。"
       ]
     },
     "ru": {
-      "version": "7.2.0",
+      "version": "7.3.0",
       "items": [
-        "Файлы TXT и Markdown теперь можно перетаскивать прямо в приложение. В редакторе файл добавится под текущим документом, на боковой панели — в месте, отмеченном линией. Добавляются копии, поэтому изменения здесь не затронут исходные файлы.",
-        "Перетащите папку в текст, чтобы вставить полный путь к ней в том месте, где вы её отпустите.",
-        "Новый пункт «Изменить регистр» в контекстном меню: он делает выделенный текст или слово, по которому вы щёлкнули, полностью прописным или строчным. Переключать регистр можно и клавишами Ctrl+Shift+U (⌘⇧U в macOS)."
+        "Папку теперь можно создать прямо на боковой панели: щёлкните правой кнопкой пустое место под списком или откройте меню ⋮ и выберите «Новая папка». Папка добавится в конец книги.",
+        "Боковая панель теперь прокручивается к только что созданному документу или папке. Щелчок по пустому месту под боковой панелью или списком книг больше не открывает последний документ или книгу.",
+        "Исправлено: при масштабе экрана Windows 125 %, 150 % и подобных внизу редактора оставался старый текст, а окно «Новая быстрая кнопка» нельзя было заполнить."
       ]
     }
   }
