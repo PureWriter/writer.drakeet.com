@@ -1,73 +1,61 @@
 {
-  "version": "7.3.0",
-  "released": "2026-12-25",
+  "version": "7.4.0",
+  "released": "2026-12-27",
   "files": {
     "windows-x64": {
-      "name": "PureWriter-7.3.0-Windows-x64.exe",
-      "url": "https://kuromi.drakeet.cn/PureWriter-7.3.0-Windows-x64.exe",
-      "size": 91981624,
-      "sha256": "8e044a4219e8536b0e90297f7bad73ccad740c8efcd39825be25a1fe54621c96"
+      "name": "PureWriter-7.4.0-Windows-x64.exe",
+      "url": "https://kuromi.drakeet.cn/PureWriter-7.4.0-Windows-x64.exe",
+      "size": 92006192,
+      "sha256": "3164a3634b2c64a5210920ca112d00a1debe5e2dbe2f63ef1d44b351f5f56a91"
     },
     "macos-aarch64": {
-      "name": "PureWriter-7.3.0-macOS-aarch64.dmg",
-      "url": "https://kuromi.drakeet.cn/PureWriter-7.3.0-macOS-aarch64.dmg",
-      "size": 90002749,
-      "sha256": "c726645da474f9cc56c8c6c9f9b6801612095f32d974c34eee830da823e4d462"
+      "name": "PureWriter-7.4.0-macOS-aarch64.dmg",
+      "url": "https://kuromi.drakeet.cn/PureWriter-7.4.0-macOS-aarch64.dmg",
+      "size": 89990401,
+      "sha256": "20d8cdcd2bd47988444df421f2bb85e1237332488ced847620e186d19602da80"
     },
     "macos-x64": {
-      "name": "PureWriter-7.3.0-macOS-x64.dmg",
-      "url": "https://kuromi.drakeet.cn/PureWriter-7.3.0-macOS-x64.dmg",
-      "size": 91228372,
-      "sha256": "98b80635de337754812290d24c193f4720f0b97268daa1c2f6c98ce4b5e0f712"
+      "name": "PureWriter-7.4.0-macOS-x64.dmg",
+      "url": "https://kuromi.drakeet.cn/PureWriter-7.4.0-macOS-x64.dmg",
+      "size": 91257472,
+      "sha256": "b3f031cf3769578b098d6f0b2e114b82af09b9baec185f776dece143b969f379"
     }
   },
   "notes": {
     "zh-Hans": {
-      "version": "7.3.0",
+      "version": "7.4.0",
       "items": [
-        "可以在侧栏里直接新建卷了：在列表下方的空白处点右键，或打开「⋮」菜单，选择「新建卷」。新卷会加在书的末尾。",
-        "新建文章或卷之后，侧栏会自动滚到它。点侧栏、书籍列表下方的空白处，不再打开最后一篇文章或最后一本书。",
-        "修复 Windows 显示缩放为 125%、150% 等时，编辑区底部残留旧文字、「新建快捷项」窗口无法填写的问题。"
+        "Markdown 新增高亮文字：写成 ==文字==，在预览里就像用荧光笔划过。想换颜色，就在开头加一个彩色圆点，例如 ==🔴文字==，可以用 🔴 🟠 🟡 🟢 🔵 🟣。"
       ]
     },
     "zh-Hant": {
-      "version": "7.3.0",
+      "version": "7.4.0",
       "items": [
-        "可以在側欄裡直接新建卷了：在列表下方的空白處按右鍵，或開啟「⋮」選單，選擇「新建卷」。新卷會加在書的末尾。",
-        "新增文章或卷之後，側欄會自動捲到它。點側欄、書籍列表下方的空白處，不再開啟最後一篇文章或最後一本書。",
-        "修正 Windows 顯示縮放為 125%、150% 等時，編輯區底部殘留舊文字、「新增快捷項」視窗無法填寫的問題。"
+        "Markdown 可以用螢光標示文字了。寫成 ==文字==，在預覽裡就像用螢光筆畫過一樣。想換顏色，在文字前加上彩色圓點就好，例如 ==🔴文字==。可以用 🔴 🟠 🟡 🟢 🔵 🟣。"
       ]
     },
     "zh-HK": {
-      "version": "7.3.0",
+      "version": "7.4.0",
       "items": [
-        "現在可以在側欄直接新建卷：在列表下方的空白處按右鍵，或開啟「⋮」選單，選擇「新建卷」。新卷會加在書的末尾。",
-        "新增文章或卷之後，側欄會自動捲到該處。按側欄、書籍列表下方的空白處，不再開啟最後一篇文章或最後一本書。",
-        "修正 Windows 顯示縮放為 125%、150% 等時，編輯區底部殘留舊文字、「新增快捷項」視窗無法填寫的問題。"
+        "Markdown 現已支援螢光標示。把文字寫成 ==文字==，在預覽中就像用螢光筆劃過一樣。要更改顏色，可在文字前加上彩色圓點，例如 ==🔴文字==。可用的顏色有 🔴 🟠 🟡 🟢 🔵 🟣。"
       ]
     },
     "en": {
-      "version": "7.3.0",
+      "version": "7.4.0",
       "items": [
-        "You can now create a folder right from the sidebar: right-click the empty space below the list, or open the ⋮ menu, and choose “New folder”. It is added at the end of the book.",
-        "The sidebar now scrolls to a document or folder you’ve just created. Clicking the empty space below the sidebar or the book list no longer opens the last document or book.",
-        "Fixed old text lingering at the bottom of the editor, and the “New shortcut” window being impossible to fill in, when Windows display scaling is set to values such as 125% or 150%."
+        "Highlight text in Markdown: write ==text== and the preview shows it as if marked with a highlighter. To change the color, start it with a colored dot, as in ==🔴text==. You can use 🔴 🟠 🟡 🟢 🔵 🟣."
       ]
     },
     "ja": {
-      "version": "7.3.0",
+      "version": "7.4.0",
       "items": [
-        "サイドバーから直接フォルダを作成できるようになりました。リストの下の空白を右クリックするか、「⋮」メニューを開いて「新しいフォルダを作成」を選びます。フォルダは本の末尾に追加されます。",
-        "文章やフォルダを作成すると、サイドバーがその位置まで自動でスクロールするようになりました。サイドバーや本の一覧の下の空白をクリックしても、最後の文章や本が開くことはなくなりました。",
-        "Windows の表示スケールが 125% や 150% などのとき、編集エリアの下端に古い文字が残る問題と、「ショートカットを追加」ウィンドウに入力できない問題を修正しました。"
+        "Markdown で文字をハイライトできるようになりました。「==文字==」と書くと、プレビューで蛍光ペンを引いたように表示されます。色を変えるには、「==🔴文字==」のように文字の先頭に色付きの丸を付けます。🔴 🟠 🟡 🟢 🔵 🟣 が使えます。"
       ]
     },
     "ru": {
-      "version": "7.3.0",
+      "version": "7.4.0",
       "items": [
-        "Папку теперь можно создать прямо на боковой панели: щёлкните правой кнопкой пустое место под списком или откройте меню ⋮ и выберите «Новая папка». Папка добавится в конец книги.",
-        "Боковая панель теперь прокручивается к только что созданному документу или папке. Щелчок по пустому месту под боковой панелью или списком книг больше не открывает последний документ или книгу.",
-        "Исправлено: при масштабе экрана Windows 125 %, 150 % и подобных внизу редактора оставался старый текст, а окно «Новая быстрая кнопка» нельзя было заполнить."
+        "В Markdown теперь можно выделять текст цветом. Напишите ==текст==, и в предпросмотре он будет выглядеть так, словно по нему прошлись маркером. Чтобы сменить цвет, поставьте перед текстом цветной кружок, например ==🔴текст==. Можно использовать 🔴 🟠 🟡 🟢 🔵 🟣."
       ]
     }
   }
