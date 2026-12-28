@@ -1,61 +1,61 @@
 {
-  "version": "7.4.0",
-  "released": "2026-12-27",
+  "version": "7.5.0",
+  "released": "2026-12-28",
   "files": {
     "windows-x64": {
-      "name": "PureWriter-7.4.0-Windows-x64.exe",
-      "url": "https://kuromi.drakeet.cn/PureWriter-7.4.0-Windows-x64.exe",
-      "size": 92006192,
-      "sha256": "3164a3634b2c64a5210920ca112d00a1debe5e2dbe2f63ef1d44b351f5f56a91"
+      "name": "PureWriter-7.5.0-Windows-x64.exe",
+      "url": "https://kuromi.drakeet.cn/PureWriter-7.5.0-Windows-x64.exe",
+      "size": 94107448,
+      "sha256": "05d5643d6da8eb166c740f0b0325488c852a330bfabb7659bc7f4722b5c871ba"
     },
     "macos-aarch64": {
-      "name": "PureWriter-7.4.0-macOS-aarch64.dmg",
-      "url": "https://kuromi.drakeet.cn/PureWriter-7.4.0-macOS-aarch64.dmg",
-      "size": 89990401,
-      "sha256": "20d8cdcd2bd47988444df421f2bb85e1237332488ced847620e186d19602da80"
+      "name": "PureWriter-7.5.0-macOS-aarch64.dmg",
+      "url": "https://kuromi.drakeet.cn/PureWriter-7.5.0-macOS-aarch64.dmg",
+      "size": 91772692,
+      "sha256": "97615b568a0c251fbdd53424c93849f83fa0e64c8674dbb5f3b92a947700e879"
     },
     "macos-x64": {
-      "name": "PureWriter-7.4.0-macOS-x64.dmg",
-      "url": "https://kuromi.drakeet.cn/PureWriter-7.4.0-macOS-x64.dmg",
-      "size": 91257472,
-      "sha256": "b3f031cf3769578b098d6f0b2e114b82af09b9baec185f776dece143b969f379"
+      "name": "PureWriter-7.5.0-macOS-x64.dmg",
+      "url": "https://kuromi.drakeet.cn/PureWriter-7.5.0-macOS-x64.dmg",
+      "size": 93305280,
+      "sha256": "a0e123adf707ba8215cdc7bf1943bfa742f635dd24334951c9ae4285de14d714"
     }
   },
   "notes": {
     "zh-Hans": {
-      "version": "7.4.0",
+      "version": "7.5.0",
       "items": [
-        "Markdown 新增高亮文字：写成 ==文字==，在预览里就像用荧光笔划过。想换颜色，就在开头加一个彩色圆点，例如 ==🔴文字==，可以用 🔴 🟠 🟡 🟢 🔵 🟣。"
+        "更多格式的图片现在可以直接显示了，包括从手机同步过来的照片。"
       ]
     },
     "zh-Hant": {
-      "version": "7.4.0",
+      "version": "7.5.0",
       "items": [
-        "Markdown 可以用螢光標示文字了。寫成 ==文字==，在預覽裡就像用螢光筆畫過一樣。想換顏色，在文字前加上彩色圓點就好，例如 ==🔴文字==。可以用 🔴 🟠 🟡 🟢 🔵 🟣。"
+        "更多格式的圖片現在可以直接顯示了，包括從手機同步過來的照片。"
       ]
     },
     "zh-HK": {
-      "version": "7.4.0",
+      "version": "7.5.0",
       "items": [
-        "Markdown 現已支援螢光標示。把文字寫成 ==文字==，在預覽中就像用螢光筆劃過一樣。要更改顏色，可在文字前加上彩色圓點，例如 ==🔴文字==。可用的顏色有 🔴 🟠 🟡 🟢 🔵 🟣。"
+        "更多格式的圖片現已可以直接顯示，包括由手機同步過來的相片。"
       ]
     },
     "en": {
-      "version": "7.4.0",
+      "version": "7.5.0",
       "items": [
-        "Highlight text in Markdown: write ==text== and the preview shows it as if marked with a highlighter. To change the color, start it with a colored dot, as in ==🔴text==. You can use 🔴 🟠 🟡 🟢 🔵 🟣."
+        "More image formats now display directly, including photos synced from your phone."
       ]
     },
     "ja": {
-      "version": "7.4.0",
+      "version": "7.5.0",
       "items": [
-        "Markdown で文字をハイライトできるようになりました。「==文字==」と書くと、プレビューで蛍光ペンを引いたように表示されます。色を変えるには、「==🔴文字==」のように文字の先頭に色付きの丸を付けます。🔴 🟠 🟡 🟢 🔵 🟣 が使えます。"
+        "スマートフォンから同期した写真など、より多くの形式の画像をそのまま表示できるようになりました。"
       ]
     },
     "ru": {
-      "version": "7.4.0",
+      "version": "7.5.0",
       "items": [
-        "В Markdown теперь можно выделять текст цветом. Напишите ==текст==, и в предпросмотре он будет выглядеть так, словно по нему прошлись маркером. Чтобы сменить цвет, поставьте перед текстом цветной кружок, например ==🔴текст==. Можно использовать 🔴 🟠 🟡 🟢 🔵 🟣."
+        "Теперь отображаются изображения ещё большего числа форматов, включая фотографии, синхронизированные с телефона."
       ]
     }
   }
