@@ -1,61 +1,67 @@
 {
-  "version": "7.5.0",
-  "released": "2026-12-28",
+  "version": "7.5.1",
+  "released": "2026-12-31",
   "files": {
     "windows-x64": {
-      "name": "PureWriter-7.5.0-Windows-x64.exe",
-      "url": "https://kuromi.drakeet.cn/PureWriter-7.5.0-Windows-x64.exe",
-      "size": 94107448,
-      "sha256": "05d5643d6da8eb166c740f0b0325488c852a330bfabb7659bc7f4722b5c871ba"
+      "name": "PureWriter-7.5.1-Windows-x64.exe",
+      "url": "https://kuromi.drakeet.cn/PureWriter-7.5.1-Windows-x64.exe",
+      "size": 94111536,
+      "sha256": "c87c71938fe594f6819395a303361d870c4c845143f9d8080067aa6fbee24bac"
     },
     "macos-aarch64": {
-      "name": "PureWriter-7.5.0-macOS-aarch64.dmg",
-      "url": "https://kuromi.drakeet.cn/PureWriter-7.5.0-macOS-aarch64.dmg",
-      "size": 91772692,
-      "sha256": "97615b568a0c251fbdd53424c93849f83fa0e64c8674dbb5f3b92a947700e879"
+      "name": "PureWriter-7.5.1-macOS-aarch64.dmg",
+      "url": "https://kuromi.drakeet.cn/PureWriter-7.5.1-macOS-aarch64.dmg",
+      "size": 91776156,
+      "sha256": "73c792eee40b0663047368b7ce3168f16850d13f5ec0d972266e550bb251aec6"
     },
     "macos-x64": {
-      "name": "PureWriter-7.5.0-macOS-x64.dmg",
-      "url": "https://kuromi.drakeet.cn/PureWriter-7.5.0-macOS-x64.dmg",
-      "size": 93305280,
-      "sha256": "a0e123adf707ba8215cdc7bf1943bfa742f635dd24334951c9ae4285de14d714"
+      "name": "PureWriter-7.5.1-macOS-x64.dmg",
+      "url": "https://kuromi.drakeet.cn/PureWriter-7.5.1-macOS-x64.dmg",
+      "size": 93311522,
+      "sha256": "840a63a64f3f4519c57e4a79b6e984cae3a9fbaa9209236eb5d95301e8e9efa1"
     }
   },
   "notes": {
     "zh-Hans": {
-      "version": "7.5.0",
+      "version": "7.5.1",
       "items": [
-        "更多格式的图片现在可以直接显示了，包括从手机同步过来的照片。"
+        "修复 OneDrive 上传较大的备份时可能不完整的问题，建议升级后重新备份一次。",
+        "修复关掉最后一个标签后，再点侧栏里的那篇文章打不开的问题。"
       ]
     },
     "zh-Hant": {
-      "version": "7.5.0",
+      "version": "7.5.1",
       "items": [
-        "更多格式的圖片現在可以直接顯示了，包括從手機同步過來的照片。"
+        "修正 OneDrive 上傳較大的備份時可能不完整的問題，建議升級後重新備份一次。",
+        "修正關閉最後一個標籤後，再點側欄中的那篇文章無法開啟的問題。"
       ]
     },
     "zh-HK": {
-      "version": "7.5.0",
+      "version": "7.5.1",
       "items": [
-        "更多格式的圖片現已可以直接顯示，包括由手機同步過來的相片。"
+        "修正 OneDrive 上傳較大的備份時可能不完整的問題，建議升級後重新備份一次。",
+        "修正關閉最後一個標籤後，再按側欄中的該篇文章無法開啟的問題。"
       ]
     },
     "en": {
-      "version": "7.5.0",
+      "version": "7.5.1",
       "items": [
-        "More image formats now display directly, including photos synced from your phone."
+        "Fixed larger backups sometimes being incomplete after uploading to OneDrive. We recommend making a new backup once you’ve updated.",
+        "Fixed a document not reopening when you clicked it in the sidebar after closing the last tab."
       ]
     },
     "ja": {
-      "version": "7.5.0",
+      "version": "7.5.1",
       "items": [
-        "スマートフォンから同期した写真など、より多くの形式の画像をそのまま表示できるようになりました。"
+        "サイズの大きいバックアップを OneDrive にアップロードすると、不完全になることがある問題を修正しました。アップデート後に、もう一度バックアップすることをおすすめします。",
+        "最後のタブを閉じたあと、サイドバーでその文章をクリックしても開かない問題を修正しました。"
       ]
     },
     "ru": {
-      "version": "7.5.0",
+      "version": "7.5.1",
       "items": [
-        "Теперь отображаются изображения ещё большего числа форматов, включая фотографии, синхронизированные с телефона."
+        "Исправлено: большие резервные копии могли загружаться в OneDrive не полностью. После обновления рекомендуем создать резервную копию заново.",
+        "Исправлено: после закрытия последней вкладки документ не открывался снова по щелчку в боковой панели."
       ]
     }
   }
