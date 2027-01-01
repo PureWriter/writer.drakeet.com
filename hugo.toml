@@ -70,6 +70,7 @@ timeZone = "Asia/Shanghai"
 #   dataKey       desktop.json 里 notes 的键，也是旧站 ?lang= 用的写法
 #   homeURL       顶部「回到首页」的目标；不写就是本语言的首页。俄文没有首页，回到根地址由服务器按浏览器语言协商
 #   icp、gongan   备案号。只有带这两项的语言（简体中文）才输出页脚的版权与备案信息，市场差异由结构保证（4.3）
+#   footerName    页脚里只显示的公司名称（日语：日本公司的日文名）。不带备案号的语言里，只有写了它的才输出页脚
 [languages]
   [languages.zh-hans]
     weight = 1
@@ -121,6 +122,7 @@ timeZone = "Asia/Shanghai"
       hreflang = "ja"
       ogLocale = "ja_JP"
       dataKey = "ja"
+      footerName = "ドラキート株式会社"
   [languages.ru]
     weight = 6
     locale = "ru"
